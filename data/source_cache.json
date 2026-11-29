@@ -2,16 +2,25 @@
   "BBC中文": {
     "items": [
       {
-        "title": "台湾「九合一」选举BBC视像直播：蒋万安台北连任 蓝绿六都市长平分秋色",
-        "link": "https://www.bbc.com/zhongwen/articles/cwkgry00vk48o/trad?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-28T20:44:05+00:00",
+        "title": "英阿福克兰群岛争议再起 阿根廷叫停石油钻探遭驳回",
+        "link": "https://www.bbc.com/zhongwen/articles/c933grlrzr26o/trad?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-11-29T04:35:13+00:00",
         "source": "BBC",
         "via": "BBC",
         "category": "全球",
         "cached": false
       },
       {
-        "title": "台湾「九合一」地方选举顺利落幕：沈伯洋承认败选 蒋万安连任台北市长",
+        "title": "鞋盒内「一文不值」的中国老银元 以2.8万英镑拍卖成交",
+        "link": "https://www.bbc.com/zhongwen/articles/cqd017e13kp4o/trad?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-11-29T03:22:09+00:00",
+        "source": "BBC",
+        "via": "BBC",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "台湾「九合一」选举落幕：沈伯洋承认败选 蒋万安连任台北市长",
         "link": "https://www.bbc.com/zhongwen/articles/c34gnwwlvyqno/trad?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-11-28T18:21:05+00:00",
         "source": "BBC",
@@ -20,10 +29,19 @@
         "cached": false
       }
     ],
-    "last_success": "2026-11-29T01:16:40.453047+00:00"
+    "last_success": "2026-11-29T08:51:45.706250+00:00"
   },
   "RFI中文": {
     "items": [
+      {
+        "title": "台湾九合一选举后 北京称统一大势不可挡 陆委会吁尊重民意",
+        "link": "https://www.rfi.fr/cn/%E6%B8%AF%E6%BE%B3%E5%8F%B0/20261129-%E5%8F%B0%E6%B9%BE%E4%B9%9D%E5%90%88%E4%B8%80%E9%80%89%E4%B8%BE%E5%90%8E-%E5%8C%97%E4%BA%AC%E7%A7%B0%E7%BB%9F%E4%B8%80%E5%A4%A7%E5%8A%BF%E4%B8%8D%E5%8F%AF%E6%8C%A1-%E9%99%86%E5%A7%94%E4%BC%9A%E5%90%81%E5%B0%8A%E9%87%8D%E6%B0%91%E6%84%8F",
+        "published_at": "2026-11-29T08:36:07+00:00",
+        "source": "RFI",
+        "via": "RFI",
+        "category": "全球",
+        "cached": false
+      },
       {
         "title": "国民党守住双北 民进党夺走台中",
         "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261128-%E5%9B%BD%E6%B0%91%E5%85%9A%E5%AE%88%E4%BD%8F%E5%8F%8C%E5%8C%97-%E6%B0%91%E8%BF%9B%E5%85%9A%E5%A4%BA%E8%B5%B0%E5%8F%B0%E4%B8%AD",
@@ -97,7 +115,7 @@
         "cached": false
       }
     ],
-    "last_success": "2026-11-29T01:16:40.453047+00:00"
+    "last_success": "2026-11-29T08:51:45.706250+00:00"
   },
   "DW中文": {
     "items": [
@@ -111,10 +129,118 @@
         "cached": false
       }
     ],
-    "last_success": "2026-11-29T01:16:40.453047+00:00"
+    "last_success": "2026-11-29T08:51:45.706250+00:00"
   },
   "中央社国际": {
     "items": [
+      {
+        "title": "中国船只现踪 菲律宾指控「非法」从事研究",
+        "link": "https://www.cna.com.tw/news/aopl/202611290114.aspx",
+        "published_at": "2026-11-29T08:33:11+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "前三星工程师遭中国拘押 韩国情院否认提议以台湾情报换取获释",
+        "link": "https://www.cna.com.tw/news/aopl/202611290088.aspx",
+        "published_at": "2026-11-29T05:51:10+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "澳洲维多利亚州选举工党惨败 保守派睽违12年重掌政权",
+        "link": "https://www.cna.com.tw/news/aopl/202611290072.aspx",
+        "published_at": "2026-11-29T04:11:34+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "医疗环境恶化 世卫秘书长吁美国停止制裁古巴",
+        "link": "https://www.cna.com.tw/news/aopl/202611290068.aspx",
+        "published_at": "2026-11-29T03:41:25+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "医疗",
+        "cached": false
+      },
+      {
+        "title": "大马紧急警报系统全国测试 强化灾害预警能力",
+        "link": "https://www.cna.com.tw/news/aopl/202611290056.aspx",
+        "published_at": "2026-11-29T03:33:00+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "金正恩传近期可能访中国 南韩政府密切关注",
+        "link": "https://www.cna.com.tw/news/aopl/202611290054.aspx",
+        "published_at": "2026-11-29T03:24:56+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "美国大学入学考试主办单位遭骇 部分用户个资外泄",
+        "link": "https://www.cna.com.tw/news/aopl/202611290038.aspx",
+        "published_at": "2026-11-29T02:00:20+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "日媒：蓝守双北、绿扩版图 牵动北京对台战略",
+        "link": "https://www.cna.com.tw/news/aopl/202611290037.aspx",
+        "published_at": "2026-11-29T02:00:18+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "华邮：伊朗藉星链卫星网路服务攻击美军",
+        "link": "https://www.cna.com.tw/news/aopl/202611290036.aspx",
+        "published_at": "2026-11-29T01:51:16+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "洋流未能翻转台北 小笠原欣幸：沉默螺旋助蒋万安连任",
+        "link": "https://www.cna.com.tw/news/aopl/202611290031.aspx",
+        "published_at": "2026-11-29T01:32:05+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "川普家族支持加密货币暴跌约5成 政治挂钩数位资产风险受关注",
+        "link": "https://www.cna.com.tw/news/aopl/202611290030.aspx",
+        "published_at": "2026-11-29T01:30:02+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "立陶宛耶诞市集慈善义卖 台湾代表处献爱心",
+        "link": "https://www.cna.com.tw/news/aopl/202611290027.aspx",
+        "published_at": "2026-11-29T00:26:55+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
       {
         "title": "西班牙选前终场辩论 右翼领袖用词遭批大男人主义",
         "link": "https://www.cna.com.tw/news/aopl/202611290023.aspx",
@@ -186,30 +312,75 @@
         "via": "中央社",
         "category": "全球",
         "cached": false
-      },
-      {
-        "title": "尼坦雅胡提议轮替总理 艾森科特先任筹组团结政府",
-        "link": "https://www.cna.com.tw/news/aopl/202611290014.aspx",
-        "published_at": "2026-11-28T18:01:18+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "全球",
-        "cached": false
-      },
-      {
-        "title": "美国黑色星期五网购年增11% 实体店来客数减2.2%",
-        "link": "https://www.cna.com.tw/news/aopl/202611290012.aspx",
-        "published_at": "2026-11-28T17:04:13+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "全球",
-        "cached": false
       }
     ],
-    "last_success": "2026-11-29T01:16:40.453047+00:00"
+    "last_success": "2026-11-29T08:51:45.706250+00:00"
   },
   "中央社财经": {
     "items": [
+      {
+        "title": "台加造船工艺结合海洋科技 从游艇买卖迈向产业结盟",
+        "link": "https://www.cna.com.tw/news/afe/202611290106.aspx",
+        "published_at": "2026-11-29T07:54:53+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "OPEC+将展开艰难谈判 共商石油产量配额",
+        "link": "https://www.cna.com.tw/news/afe/202611290098.aspx",
+        "published_at": "2026-11-29T06:46:35+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "九合一选举落幕 工商协进会：盼中央地方携手拚经济",
+        "link": "https://www.cna.com.tw/news/afe/202611290087.aspx",
+        "published_at": "2026-11-29T05:48:08+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "全球虚拟资产市场展望 业者：迎机构化提升3趋势",
+        "link": "https://www.cna.com.tw/news/afe/202611290042.aspx",
+        "published_at": "2026-11-29T02:27:29+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "银行抢进VASP市场 看好保管、交换、移转3大商机",
+        "link": "https://www.cna.com.tw/news/afe/202611290039.aspx",
+        "published_at": "2026-11-29T02:06:22+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "台股选后动向 投顾：聚焦黄仁勋听证会、美利率决策",
+        "link": "https://www.cna.com.tw/news/afe/202611290035.aspx",
+        "published_at": "2026-11-29T01:49:14+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "台湾抢美无人机关税利多 业者：拚进核心供应链",
+        "link": "https://www.cna.com.tw/news/afe/202611290032.aspx",
+        "published_at": "2026-11-29T01:40:07+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
       {
         "title": "美国黑色星期五网购年增11% 实体店来客数减2.2%",
         "link": "https://www.cna.com.tw/news/aopl/202611290012.aspx",
@@ -220,22 +391,32 @@
         "cached": false
       }
     ],
-    "last_success": "2026-11-29T01:16:40.453047+00:00"
+    "last_success": "2026-11-29T08:51:45.706250+00:00"
   },
   "中央社科技": {
     "items": [],
-    "last_success": "2026-11-29T01:16:40.453047+00:00"
+    "last_success": "2026-11-29T08:51:45.706250+00:00"
   },
   "中央社健康": {
     "items": [],
-    "last_success": "2026-11-29T01:16:40.453047+00:00"
+    "last_success": "2026-11-29T08:51:45.706250+00:00"
   },
   "联合国健康": {
     "items": [],
-    "last_success": "2026-11-29T01:16:40.453047+00:00"
+    "last_success": "2026-11-29T08:51:45.706250+00:00"
   },
   "Bing中文国际": {
-    "items": [],
-    "last_success": "2026-11-29T01:16:40.453047+00:00"
+    "items": [
+      {
+        "title": "鞋盒内“一文不值”的中国老银元 以2.8万英镑拍卖成交",
+        "link": "https://www.bbc.com/zhongwen/articles/cqd017e13kp4o/simp",
+        "published_at": "2026-11-28T16:00:00+00:00",
+        "source": "BBC",
+        "via": "Bing News",
+        "category": "全球",
+        "cached": false
+      }
+    ],
+    "last_success": "2026-11-29T08:51:45.706250+00:00"
   }
 }
