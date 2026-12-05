@@ -1,7 +1,17 @@
 {
   "BBC中文": {
-    "items": [],
-    "last_success": "2026-12-04T21:40:07.121289+00:00"
+    "items": [
+      {
+        "title": "调查：越来越多非洲年轻人欲赴中国留学就业",
+        "link": "https://www.bbc.com/zhongwen/articles/cmy86yzz68jyo/trad?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-05T00:14:03+00:00",
+        "source": "BBC",
+        "via": "BBC",
+        "category": "全球",
+        "cached": false
+      }
+    ],
+    "last_success": "2026-12-05T03:07:11.894239+00:00"
   },
   "RFI中文": {
     "items": [
@@ -141,14 +151,185 @@
         "cached": false
       }
     ],
-    "last_success": "2026-12-04T21:40:07.121289+00:00"
+    "last_success": "2026-12-05T03:07:11.894239+00:00"
   },
   "DW中文": {
     "items": [],
-    "last_success": "2026-12-04T21:40:07.121289+00:00"
+    "last_success": "2026-12-05T03:07:11.894239+00:00"
   },
   "中央社国际": {
     "items": [
+      {
+        "title": "美军F-16战机坠毁荷莫兹海峡附近 川普称飞行员已获救",
+        "link": "https://www.cna.com.tw/news/aopl/202612050031.aspx",
+        "published_at": "2026-12-05T01:48:57+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "中资骇客据称利用AI入侵美国机构 中情局与FBI赫然在列",
+        "link": "https://www.cna.com.tw/news/aopl/202612050030.aspx",
+        "published_at": "2026-12-05T01:41:55+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "黄仁勋称曾携个人装置访中 未考虑遭监控问题",
+        "link": "https://www.cna.com.tw/news/aopl/202612050028.aspx",
+        "published_at": "2026-12-05T01:33:50+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "股神巴菲特低调下葬家乡奥玛哈 仅至亲送别",
+        "link": "https://www.cna.com.tw/news/aopl/202612050025.aspx",
+        "published_at": "2026-12-05T00:52:43+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "黄仁勋众院作证逐字稿出炉 回答「我不记得」138次",
+        "link": "https://www.cna.com.tw/news/aopl/202612050024.aspx",
+        "published_at": "2026-12-05T00:45:41+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "德国选择党叩关邦级执政权 萨克森安哈特邦长选举受瞩",
+        "link": "https://www.cna.com.tw/news/aopl/202612050023.aspx",
+        "published_at": "2026-12-05T00:45:39+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "川普出席台积电亚利桑那州扩厂动土 金色铲子带上空军一号[影]",
+        "link": "https://www.cna.com.tw/news/aopl/202612050022.aspx",
+        "published_at": "2026-12-05T00:45:37+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "辉达延后向美证管会提季度财报 股价重挫近8%",
+        "link": "https://www.cna.com.tw/news/aopl/202612050021.aspx",
+        "published_at": "2026-12-05T00:43:35+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "台积电美国投资仍为2650亿美元 川普喊价3650亿",
+        "link": "https://www.cna.com.tw/news/aopl/202612050019.aspx",
+        "published_at": "2026-12-05T00:16:30+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "黄仁勋闭门作证近12小时 美众院将公布逐字稿",
+        "link": "https://www.cna.com.tw/news/aopl/202612050017.aspx",
+        "published_at": "2026-12-05T00:12:26+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "利率攀升影响购屋能力 布鲁塞尔租屋市场压力倍增",
+        "link": "https://www.cna.com.tw/news/aopl/202612050016.aspx",
+        "published_at": "2026-12-04T23:56:24+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "美众院情报委员会主席：黄仁勋10日将出席闭门听证会",
+        "link": "https://www.cna.com.tw/news/aopl/202612050015.aspx",
+        "published_at": "2026-12-04T23:35:21+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "落实欧盟AI法 德国媒体订生成内容3级标示准则",
+        "link": "https://www.cna.com.tw/news/aopl/202612050014.aspx",
+        "published_at": "2026-12-04T23:22:19+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "川普盛赞台积电扩张计划 聚焦AI热潮带来就业提振经济",
+        "link": "https://www.cna.com.tw/news/aopl/202612050013.aspx",
+        "published_at": "2026-12-04T22:59:16+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "台积电美厂扩建动土典礼 科技巨头同台向魏哲家争取产能[影]",
+        "link": "https://www.cna.com.tw/news/aopl/202612050012.aspx",
+        "published_at": "2026-12-04T22:45:12+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "川普出席台积电扩厂典礼 魏哲家承诺在美打造最先进生态系[影]",
+        "link": "https://www.cna.com.tw/news/aopl/202612050010.aspx",
+        "published_at": "2026-12-04T21:43:06+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "川普称追加1000亿美元 台积电：对美投资仍为2650亿美元[影]",
+        "link": "https://www.cna.com.tw/news/aopl/202612050009.aspx",
+        "published_at": "2026-12-04T21:36:04+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "川普前国安顾问波顿遭判6个月徒刑 川普称罪有应得",
+        "link": "https://www.cna.com.tw/news/aopl/202612050007.aspx",
+        "published_at": "2026-12-04T20:54:59+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "川普出席台积电亚利桑那州扩厂动土 美晶片制造回流关键计划[影]",
+        "link": "https://www.cna.com.tw/news/aopl/202612050006.aspx",
+        "published_at": "2026-12-04T20:04:56+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
       {
         "title": "美消费者信心连2月回升 通货膨胀仍是最大隐忧",
         "link": "https://www.cna.com.tw/news/aopl/202612050005.aspx",
@@ -157,21 +338,111 @@
         "via": "中央社",
         "category": "全球",
         "cached": false
-      },
-      {
-        "title": "小飞机哈瓦那撒「独立宣言」传单 呼吁古巴人民争取权利",
-        "link": "https://www.cna.com.tw/news/aopl/202612050003.aspx",
-        "published_at": "2026-12-04T17:50:48+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "全球",
-        "cached": false
       }
     ],
-    "last_success": "2026-12-04T21:40:07.121289+00:00"
+    "last_success": "2026-12-05T03:07:11.894239+00:00"
   },
   "中央社财经": {
     "items": [
+      {
+        "title": "盘中零股新制7日上路 提前上午8时30分委托、9时开盘",
+        "link": "https://www.cna.com.tw/news/afe/202612050029.aspx",
+        "published_at": "2026-12-05T01:34:52+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "股神巴菲特低调下葬家乡奥玛哈 仅至亲送别",
+        "link": "https://www.cna.com.tw/news/aopl/202612050025.aspx",
+        "published_at": "2026-12-05T00:52:43+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "川普出席台积电亚利桑那州扩厂动土 金色铲子带上空军一号",
+        "link": "https://www.cna.com.tw/news/aopl/202612050022.aspx",
+        "published_at": "2026-12-05T00:45:37+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "辉达延后向美证管会提季度财报 股价重挫近8%",
+        "link": "https://www.cna.com.tw/news/aopl/202612050021.aspx",
+        "published_at": "2026-12-05T00:43:35+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "台积电美国投资仍为2650亿美元 川普喊价3650亿",
+        "link": "https://www.cna.com.tw/news/aopl/202612050019.aspx",
+        "published_at": "2026-12-05T00:16:30+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "利率攀升影响购屋能力 布鲁塞尔租屋市场压力倍增",
+        "link": "https://www.cna.com.tw/news/aopl/202612050016.aspx",
+        "published_at": "2026-12-04T23:56:24+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "台积电美厂扩建动土典礼 科技巨头同台向魏哲家争取产能",
+        "link": "https://www.cna.com.tw/news/aopl/202612050012.aspx",
+        "published_at": "2026-12-04T22:45:12+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "科技股领跌美股 比特币续挫10%",
+        "link": "https://www.cna.com.tw/news/afe/202612050011.aspx",
+        "published_at": "2026-12-04T22:03:09+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "川普称追加1000亿美元 台积电：对美投资仍为2650亿美元",
+        "link": "https://www.cna.com.tw/news/aopl/202612050009.aspx",
+        "published_at": "2026-12-04T21:36:04+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "股市受挫及年末交投清淡构成压力 油价跌",
+        "link": "https://www.cna.com.tw/news/afe/202612050008.aspx",
+        "published_at": "2026-12-04T21:23:02+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "川普出席台积电亚利桑那州扩厂动土 美晶片制造回流关键计划",
+        "link": "https://www.cna.com.tw/news/aopl/202612050006.aspx",
+        "published_at": "2026-12-04T20:04:56+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
       {
         "title": "美消费者信心连2月回升 通货膨胀仍是最大隐忧",
         "link": "https://www.cna.com.tw/news/aopl/202612050005.aspx",
@@ -200,19 +471,19 @@
         "cached": false
       }
     ],
-    "last_success": "2026-12-04T21:40:07.121289+00:00"
+    "last_success": "2026-12-05T03:07:11.894239+00:00"
   },
   "中央社科技": {
     "items": [],
-    "last_success": "2026-12-04T21:40:07.121289+00:00"
+    "last_success": "2026-12-05T03:07:11.894239+00:00"
   },
   "中央社健康": {
     "items": [],
-    "last_success": "2026-12-04T21:40:07.121289+00:00"
+    "last_success": "2026-12-05T03:07:11.894239+00:00"
   },
   "联合国健康": {
     "items": [],
-    "last_success": "2026-12-04T21:40:07.121289+00:00"
+    "last_success": "2026-12-05T03:07:11.894239+00:00"
   },
   "Bing中文国际": {
     "items": [],
