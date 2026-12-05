@@ -1,639 +1,112 @@
 {
   "BBC中文": {
-    "items": [
-      {
-        "title": "调查：越来越多非洲年轻人欲赴中国留学就业",
-        "link": "https://www.bbc.com/zhongwen/articles/cmy86yzz68jyo/trad?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-05T00:14:03+00:00",
-        "source": "BBC",
-        "via": "BBC",
-        "category": "全球",
-        "cached": false
-      }
-    ],
-    "last_success": "2026-12-05T11:48:40.625297+00:00"
+    "items": [],
+    "last_success": "2026-12-05T19:37:47.584579+00:00"
   },
   "RFI中文": {
     "items": [
       {
-        "title": "美官员称对中情局等机构系统入侵或为中国关联黑客使用AI工具所为",
-        "link": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261205-%E7%BE%8E%E5%AE%98%E5%91%98%E7%A7%B0%E5%AF%B9%E4%B8%AD%E6%83%85%E5%B1%80%E7%AD%89%E6%9C%BA%E6%9E%84%E7%B3%BB%E7%BB%9F%E5%85%A5%E4%BE%B5%E6%88%96%E4%B8%BA%E4%B8%AD%E5%9B%BD%E5%85%B3%E8%81%94%E9%BB%91%E5%AE%A2%E4%BD%BF%E7%94%A8ai%E5%B7%A5%E5%85%B7%E6%89%80%E4%B8%BA",
-        "published_at": "2026-12-05T10:31:17+00:00",
+        "title": "调查：中国与西欧几乎并列非洲青年海外首选",
+        "link": "https://www.rfi.fr/cn/%E9%9D%9E%E6%B4%B2/20261205-%E8%B0%83%E6%9F%A5-%E4%B8%AD%E5%9B%BD%E4%B8%8E%E8%A5%BF%E6%AC%A7%E5%87%A0%E4%B9%8E%E5%B9%B6%E5%88%97%E9%9D%9E%E6%B4%B2%E9%9D%92%E5%B9%B4%E6%B5%B7%E5%A4%96%E9%A6%96%E9%80%89",
+        "published_at": "2026-12-05T19:07:04+00:00",
         "source": "RFI",
         "via": "RFI",
         "category": "全球",
         "cached": false
       },
       {
-        "title": "美国F-16战斗机坠毁，特朗普说原因不明，伊朗说是被美国战斗机击落的",
-        "link": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261205-%E7%BE%8E%E5%9B%BDf-16%E6%88%98%E6%96%97%E6%9C%BA%E5%9D%A0%E6%AF%81%EF%BC%8C%E7%89%B9%E6%9C%97%E6%99%AE%E8%AF%B4%E4%BA%8B%E5%AE%9E%E5%8E%9F%E5%9B%A0%E4%B8%8D%E6%B8%85%E6%A5%9A%EF%BC%8C%E4%BC%8A%E6%9C%97%E8%AF%B4%E6%98%AF%E8%A2%AB%E7%BE%8E%E5%9B%BD%E6%88%98%E6%96%97%E6%9C%BA%E5%87%BB%E8%90%BD%E7%9A%84",
-        "published_at": "2026-12-05T09:38:23+00:00",
+        "title": "德国外长瓦德富尔访问巴基斯坦和中国",
+        "link": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261205-%E5%BE%B7%E5%9B%BD%E5%A4%96%E9%95%BF%E7%93%A6%E5%BE%B7%E5%AF%8C%E5%B0%94%E8%AE%BF%E9%97%AE%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E5%92%8C%E4%B8%AD%E5%9B%BD",
+        "published_at": "2026-12-05T18:59:42+00:00",
         "source": "RFI",
         "via": "RFI",
         "category": "全球",
         "cached": false
       },
       {
-        "title": "加拿大境内中国非法“海外警务站”死灰复燃 议员促仿效美国严肃处理",
-        "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261205-%E5%8A%A0%E6%8B%BF%E5%A4%A7%E5%A2%83%E5%86%85%E4%B8%AD%E5%9B%BD%E9%9D%9E%E6%B3%95-%E6%B5%B7%E5%A4%96%E8%AD%A6%E5%8A%A1%E7%AB%99-%E6%AD%BB%E7%81%B0%E5%A4%8D%E7%87%83-%E8%AE%AE%E5%91%98%E4%BF%83%E4%BB%BF%E6%95%88%E7%BE%8E%E5%9B%BD%E4%B8%A5%E8%82%83%E5%A4%84%E7%90%86",
-        "published_at": "2026-12-05T09:27:23+00:00",
+        "title": "中国高速公路隧道火灾致26人死亡",
+        "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261205-%E4%B8%AD%E5%9B%BD%E9%AB%98%E9%80%9F%E5%85%AC%E8%B7%AF%E9%9A%A7%E9%81%93%E7%81%AB%E7%81%BE%E8%87%B426%E4%BA%BA%E6%AD%BB%E4%BA%A1",
+        "published_at": "2026-12-05T18:38:23+00:00",
         "source": "RFI",
         "via": "RFI",
         "category": "全球",
         "cached": false
       },
       {
-        "title": "东京都知事认为中国留学生推日本人入铁轨与中国放映“抗日电影”有关",
-        "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261205-%E4%B8%9C%E4%BA%AC%E9%83%BD%E7%9F%A5%E4%BA%8B%E8%AE%A4%E4%B8%BA%E4%B8%AD%E5%9B%BD%E7%95%99%E5%AD%A6%E7%94%9F%E6%8E%A8%E6%97%A5%E6%9C%AC%E5%85%A5%E9%93%81%E8%BD%A8%E4%B8%8E%E4%B8%AD%E5%9B%BD%E6%94%BE%E6%98%A0-%E6%8A%97%E6%97%A5%E7%94%B5%E5%BD%B1-%E6%9C%89%E5%85%B3",
-        "published_at": "2026-12-05T09:23:13+00:00",
+        "title": "黄仁勋国会宣誓作证逾260次称“不记得”或“不知道”",
+        "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261205-%E9%BB%84%E4%BB%81%E5%8B%8B%E5%9B%BD%E4%BC%9A%E5%AE%A3%E8%AA%93%E4%BD%9C%E8%AF%81%E9%80%BE260%E6%AC%A1%E7%A7%B0-%E4%B8%8D%E8%AE%B0%E5%BE%97-%E6%88%96-%E4%B8%8D%E7%9F%A5%E9%81%93",
+        "published_at": "2026-12-05T18:22:16+00:00",
         "source": "RFI",
         "via": "RFI",
         "category": "全球",
         "cached": false
       },
       {
-        "title": "特朗普出席台积电亚利桑那州工厂五期动工仪式，黄仁勋最终或不会现身",
-        "link": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261204-%E7%89%B9%E6%9C%97%E6%99%AE%E5%87%BA%E5%B8%AD%E5%8F%B0%E7%A7%AF%E7%94%B5%E4%BA%9A%E5%88%A9%E6%A1%91%E9%82%A3%E5%B7%9E%E5%B7%A5%E5%8E%82%E4%BA%94%E6%9C%9F%E5%8A%A8%E5%B7%A5%E4%BB%AA%E5%BC%8F%EF%BC%8C%E9%BB%84%E4%BB%81%E5%8B%8B%E6%9C%80%E7%BB%88%E6%88%96%E4%B8%8D%E4%BC%9A%E7%8E%B0%E8%BA%AB",
-        "published_at": "2026-12-04T21:37:59+00:00",
+        "title": "欧委会将推出限制含关键原材料废金属出口等措施 减少对华依赖",
+        "link": "https://www.rfi.fr/cn/%E7%BB%8F%E8%B4%B8/20261205-%E6%AC%A7%E7%9B%9F%E5%B0%86%E6%8E%A8%E5%87%BA%E9%99%90%E5%88%B6%E5%90%AB%E5%85%B3%E9%94%AE%E5%8E%9F%E6%9D%90%E6%96%99%E5%BA%9F%E9%87%91%E5%B1%9E%E5%87%BA%E5%8F%A3%E7%AD%89%E6%8E%AA%E6%96%BD-%E5%87%8F%E5%B0%91%E5%AF%B9%E5%8D%8E%E4%BE%9D%E8%B5%96",
+        "published_at": "2026-12-05T17:54:17+00:00",
         "source": "RFI",
         "via": "RFI",
         "category": "全球",
         "cached": false
       },
       {
-        "title": "特朗普：英伟达完全依赖黄仁勋",
-        "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261204-%E7%89%B9%E6%9C%97%E6%99%AE-%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%AE%8C%E5%85%A8%E4%BE%9D%E8%B5%96%E9%BB%84%E4%BB%81%E5%8B%8B",
-        "published_at": "2026-12-04T20:57:10+00:00",
-        "source": "RFI",
-        "via": "RFI",
-        "category": "科技",
-        "cached": false
-      },
-      {
-        "title": "特朗普对前顾问博尔顿被定罪表示他是“人渣”",
-        "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261204-%E7%89%B9%E6%9C%97%E6%99%AE%E5%AF%B9%E5%89%8D%E9%A1%BE%E9%97%AE%E5%8D%9A%E5%B0%94%E9%A1%BF%E8%A2%AB%E5%AE%9A%E7%BD%AA%E8%A1%A8%E7%A4%BA%E4%BB%96%E6%98%AF-%E4%BA%BA%E6%B8%A3",
-        "published_at": "2026-12-04T20:54:51+00:00",
+        "title": "巴政府称俾路支省采矿项目遇袭事件已致8人死亡，包括3名外籍人士",
+        "link": "https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20261205-%E5%B7%B4%E6%94%BF%E5%BA%9C%E7%A7%B0%E4%BF%BE%E8%B7%AF%E6%94%AF%E7%9C%81%E9%87%87%E7%9F%BF%E9%A1%B9%E7%9B%AE%E9%81%87%E8%A2%AD%E4%BA%8B%E4%BB%B6%E5%B7%B2%E8%87%B48%E4%BA%BA%E6%AD%BB%E4%BA%A1%EF%BC%8C%E5%8C%85%E6%8B%AC3%E5%90%8D%E5%A4%96%E7%B1%8D%E4%BA%BA%E5%A3%AB",
+        "published_at": "2026-12-05T17:25:17+00:00",
         "source": "RFI",
         "via": "RFI",
         "category": "全球",
         "cached": false
       },
       {
-        "title": "胡德堡枪击案凶手将于周六被执行死刑",
-        "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261204-%E8%83%A1%E5%BE%B7%E5%A0%A1%E6%9E%AA%E5%87%BB%E6%A1%88%E5%87%B6%E6%89%8B%E5%B0%86%E4%BA%8E%E5%91%A8%E5%85%AD%E8%A2%AB%E6%89%A7%E8%A1%8C%E6%AD%BB%E5%88%91",
-        "published_at": "2026-12-04T20:49:52+00:00",
-        "source": "RFI",
-        "via": "RFI",
-        "category": "全球",
-        "cached": false
-      },
-      {
-        "title": "美法官批准肯尼迪中心关闭翻修两年",
-        "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261204-%E7%BE%8E%E6%B3%95%E5%AE%98%E6%89%B9%E5%87%86%E8%82%AF%E5%B0%BC%E8%BF%AA%E4%B8%AD%E5%BF%83%E5%85%B3%E9%97%AD%E7%BF%BB%E4%BF%AE%E4%B8%A4%E5%B9%B4",
-        "published_at": "2026-12-04T20:43:43+00:00",
-        "source": "RFI",
-        "via": "RFI",
-        "category": "全球",
-        "cached": false
-      },
-      {
-        "title": "中国：从工业霸主到军事霸主",
-        "link": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261204-%E4%B8%AD%E5%9B%BD-%E4%BB%8E%E5%B7%A5%E4%B8%9A%E9%9C%B8%E4%B8%BB%E5%88%B0%E5%86%9B%E4%BA%8B%E9%9C%B8%E4%B8%BB",
-        "published_at": "2026-12-04T20:38:55+00:00",
-        "source": "RFI",
-        "via": "RFI",
-        "category": "全球",
-        "cached": false
-      },
-      {
-        "title": "乌正努力避免农产品出口“灾难性”下滑",
-        "link": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261204-%E4%B9%8C%E6%AD%A3%E5%8A%AA%E5%8A%9B%E9%81%BF%E5%85%8D%E5%86%9C%E4%BA%A7%E5%93%81%E5%87%BA%E5%8F%A3-%E7%81%BE%E9%9A%BE%E6%80%A7-%E4%B8%8B%E6%BB%91",
-        "published_at": "2026-12-04T20:32:45+00:00",
-        "source": "RFI",
-        "via": "RFI",
-        "category": "全球",
-        "cached": false
-      },
-      {
-        "title": "被判刑后 萨科齐首次发声喊冤",
-        "link": "https://www.rfi.fr/cn/%E9%9D%9E%E6%B4%B2/20261204-%E8%A2%AB%E5%88%A4%E5%88%91%E5%90%8E-%E8%90%A8%E7%A7%91%E9%BD%90%E9%A6%96%E6%AC%A1%E5%8F%91%E5%A3%B0%E5%96%8A%E5%86%A4",
-        "published_at": "2026-12-04T20:28:46+00:00",
-        "source": "RFI",
-        "via": "RFI",
-        "category": "全球",
-        "cached": false
-      },
-      {
-        "title": "拉加德将出任世界经济论坛主席",
-        "link": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261204-%E6%8B%89%E5%8A%A0%E5%BE%B7%E5%B0%86%E5%87%BA%E4%BB%BB%E4%B8%96%E7%95%8C%E7%BB%8F%E6%B5%8E%E8%AE%BA%E5%9D%9B%E4%B8%BB%E5%B8%AD",
-        "published_at": "2026-12-04T20:25:27+00:00",
-        "source": "RFI",
-        "via": "RFI",
-        "category": "金融",
-        "cached": false
-      },
-      {
-        "title": "比特币自2024年8月以来首次跌破50,000美元",
-        "link": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261204-%E6%AF%94%E7%89%B9%E5%B8%81%E8%87%AA2024%E5%B9%B48%E6%9C%88%E4%BB%A5%E6%9D%A5%E9%A6%96%E6%AC%A1%E8%B7%8C%E7%A0%B450-000%E7%BE%8E%E5%85%83",
-        "published_at": "2026-12-04T20:23:00+00:00",
-        "source": "RFI",
-        "via": "RFI",
-        "category": "全球",
-        "cached": false
-      },
-      {
-        "title": "美众院情报委员会要求黄仁勋9日出席其全体成员保密听证会",
-        "link": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261204-%E7%BE%8E%E4%BC%97%E9%99%A2%E6%83%85%E6%8A%A5%E5%A7%94%E5%91%98%E4%BC%9A%E8%A6%81%E6%B1%82%E9%BB%84%E4%BB%81%E5%8B%8B9%E6%97%A5%E6%8E%A5%E5%8F%97%E5%85%B6%E5%85%A8%E4%BD%93%E6%88%90%E5%91%98%E4%BF%9D%E5%AF%86%E5%90%AC%E8%AF%81",
-        "published_at": "2026-12-04T18:29:17+00:00",
-        "source": "RFI",
-        "via": "RFI",
-        "category": "全球",
-        "cached": false
-      },
-      {
-        "title": "CBS调查：英伟达东南亚核心伙伴与中国官方及军方有关联",
-        "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261204-cbs%E8%B0%83%E6%9F%A5-%E8%8B%B1%E4%BC%9F%E8%BE%BE%E4%B8%9C%E5%8D%97%E4%BA%9A%E6%A0%B8%E5%BF%83%E4%BC%99%E4%BC%B4%E4%B8%8E%E4%B8%AD%E5%9B%BD%E5%AE%98%E6%96%B9%E5%8F%8A%E5%86%9B%E6%96%B9%E6%9C%89%E5%85%B3%E8%81%94",
-        "published_at": "2026-12-04T18:20:03+00:00",
-        "source": "RFI",
-        "via": "RFI",
-        "category": "科技",
-        "cached": false
-      },
-      {
-        "title": "中国据报10月曾测试用在轨卫星发射物体拦截地面发射导弹",
-        "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261204-%E4%B8%AD%E5%9B%BD%E6%8D%AE%E6%8A%A510%E6%9C%88%E6%9B%BE%E6%B5%8B%E8%AF%95%E7%94%A8%E5%9C%A8%E8%BD%A8%E5%8D%AB%E6%98%9F%E5%8F%91%E5%B0%84%E7%89%A9%E4%BD%93%E6%8B%A6%E6%88%AA%E5%9C%B0%E9%9D%A2%E5%8F%91%E5%B0%84%E5%AF%BC%E5%BC%B9",
-        "published_at": "2026-12-04T17:51:20+00:00",
-        "source": "RFI",
-        "via": "RFI",
-        "category": "全球",
-        "cached": false
-      },
-      {
-        "title": "美智库报告指中国2024年军备采购开支超越美国",
-        "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261204-%E7%BE%8E%E6%99%BA%E5%BA%93%E6%8A%A5%E5%91%8A%E6%8C%87%E4%B8%AD%E5%9B%BD2024%E5%B9%B4%E5%86%9B%E5%A4%87%E9%87%87%E8%B4%AD%E5%BC%80%E6%94%AF%E8%B6%85%E8%B6%8A%E7%BE%8E%E5%9B%BD",
-        "published_at": "2026-12-04T17:49:03+00:00",
-        "source": "RFI",
-        "via": "RFI",
-        "category": "全球",
-        "cached": false
-      },
-      {
-        "title": "涉华关键材料使用禁令将至 五角大楼在紧急案例中会给承包商豁免",
-        "link": "https://www.rfi.fr/cn/%E7%BB%8F%E8%B4%B8/20261204-%E6%B6%89%E5%8D%8E%E5%85%B3%E9%94%AE%E6%9D%90%E6%96%99%E4%BD%BF%E7%94%A8%E7%A6%81%E4%BB%A4%E5%B0%86%E8%87%B3-%E4%BA%94%E8%A7%92%E5%A4%A7%E6%A5%BC%E5%B0%86%E5%9C%A8%E7%B4%A7%E6%80%A5%E6%83%85%E5%86%B5%E4%B8%8B%E7%BB%99%E4%BA%88%E6%89%BF%E5%8C%85%E5%95%86%E8%B1%81%E5%85%8D",
-        "published_at": "2026-12-04T16:43:38+00:00",
+        "title": "德前副总理称访华期间酒店床边发现20年前的未公开合影",
+        "link": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261205-%E5%BE%B7%E5%89%8D%E5%89%AF%E6%80%BB%E7%90%86%E7%A7%B0%E8%AE%BF%E5%8D%8E%E6%9C%9F%E9%97%B4%E9%85%92%E5%BA%97%E5%BA%8A%E8%BE%B9%E5%8F%91%E7%8E%B020%E5%B9%B4%E5%89%8D%E7%9A%84%E6%9C%AA%E5%85%AC%E5%BC%80%E5%90%88%E5%BD%B1",
+        "published_at": "2026-12-05T16:25:16+00:00",
         "source": "RFI",
         "via": "RFI",
         "category": "全球",
         "cached": false
       }
     ],
-    "last_success": "2026-12-05T11:48:40.625297+00:00"
+    "last_success": "2026-12-05T19:37:47.584579+00:00"
   },
   "DW中文": {
-    "items": [
-      {
-        "title": "德国外长访华前喊话：用对俄影响力结束战争",
-        "link": "https://www.dw.com/zh/德国外长访华前喊话：用对俄影响力结束战争/a-80148797?maca=chi-rss-chi-all-1127-rdf",
-        "published_at": "2026-12-05T11:01:00+00:00",
-        "source": "DW",
-        "via": "DW",
-        "category": "全球",
-        "cached": false
-      },
-      {
-        "title": "以色列指伊朗研发化学武器 伊朗称其为新战争找借口",
-        "link": "https://www.dw.com/zh/以色列指伊朗研发化学武器-伊朗称其为新战争找借口/a-80143694?maca=chi-rss-chi-all-1127-rdf",
-        "published_at": "2026-12-05T08:06:00+00:00",
-        "source": "DW",
-        "via": "DW",
-        "category": "全球",
-        "cached": false
-      }
-    ],
-    "last_success": "2026-12-05T11:48:40.625297+00:00"
+    "items": [],
+    "last_success": "2026-12-05T19:37:47.584579+00:00"
   },
   "中央社国际": {
     "items": [
       {
-        "title": "甘比亚举行大选 现任总统巴罗被看好赢得第3任期",
-        "link": "https://www.cna.com.tw/news/aopl/202612050190.aspx",
-        "published_at": "2026-12-05T10:29:43+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "全球",
-        "cached": false
-      },
-      {
-        "title": "亚历山大大帝埃及陵墓疑发现新线索 学界吁审慎以对",
-        "link": "https://www.cna.com.tw/news/aopl/202612050189.aspx",
-        "published_at": "2026-12-05T10:29:41+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "全球",
-        "cached": false
-      },
-      {
-        "title": "诺鲁要求来自斐济旅客验HIV 未持证明须入境后受检",
-        "link": "https://www.cna.com.tw/news/aopl/202612050181.aspx",
-        "published_at": "2026-12-05T09:46:24+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "全球",
-        "cached": false
-      },
-      {
-        "title": "台积电美扩厂动土 魏哲家幽默要客户向在场设备制造商要产能",
-        "link": "https://www.cna.com.tw/news/aopl/202612050180.aspx",
-        "published_at": "2026-12-05T09:37:22+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "全球",
-        "cached": false
-      },
-      {
-        "title": "泰国南部超商遭炸弹攻击 3名蒙面嫌犯抢劫后引爆",
-        "link": "https://www.cna.com.tw/news/aopl/202612050155.aspx",
-        "published_at": "2026-12-05T08:46:27+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "全球",
-        "cached": false
-      },
-      {
-        "title": "巴基斯坦矿场遇袭引发交火 官员证实至少5死14伤",
-        "link": "https://www.cna.com.tw/news/aopl/202612050151.aspx",
-        "published_at": "2026-12-05T08:32:18+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "全球",
-        "cached": false
-      },
-      {
-        "title": "纽时：辉达、苹果仍仰赖台制晶片 台积电亚利桑那厂难改变现况",
-        "link": "https://www.cna.com.tw/news/aopl/202612050141.aspx",
-        "published_at": "2026-12-05T07:43:56+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "全球",
-        "cached": false
-      },
-      {
-        "title": "巴基斯坦矿场遇袭约30人遭挟持含澳公民 巴总理令优先营救人质",
-        "link": "https://www.cna.com.tw/news/aopl/202612050131.aspx",
-        "published_at": "2026-12-05T07:07:34+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "全球",
-        "cached": false
-      },
-      {
-        "title": "美移民执法人员德州开枪 无证移民中弹命危",
-        "link": "https://www.cna.com.tw/news/aopl/202612050128.aspx",
-        "published_at": "2026-12-05T07:03:28+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "全球",
-        "cached": false
-      },
-      {
-        "title": "采访侧记／川普替台积电「加码」1千亿 玩笑话与乌龙消息一线之隔",
-        "link": "https://www.cna.com.tw/news/aopl/202612050116.aspx",
-        "published_at": "2026-12-05T06:23:02+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "全球",
-        "cached": false
-      },
-      {
-        "title": "绿扁帽、国安顾问到联合国大使 瓦尔兹重返白宫任新闻秘书",
-        "link": "https://www.cna.com.tw/news/aopl/202612050111.aspx",
-        "published_at": "2026-12-05T06:00:51+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "全球",
-        "cached": false
-      },
-      {
-        "title": "越南移工赴台年达6.4万人 台湾文化相近超车日本成首选",
-        "link": "https://www.cna.com.tw/news/ahel/202612050102.aspx",
-        "published_at": "2026-12-05T05:33:32+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "全球",
-        "cached": false
-      },
-      {
-        "title": "黄仁勋众院闭门作证逐字稿 留下许多问题未解答",
-        "link": "https://www.cna.com.tw/news/aopl/202612050098.aspx",
-        "published_at": "2026-12-05T05:10:21+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "全球",
-        "cached": false
-      },
-      {
-        "title": "美国驻联大使瓦尔兹将出任白宫新闻秘书 曾误邀记者入敏感群组",
-        "link": "https://www.cna.com.tw/news/aopl/202612050093.aspx",
-        "published_at": "2026-12-05T04:48:10+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "全球",
-        "cached": false
-      },
-      {
-        "title": "加拿大企业巴基斯坦矿场遇袭 武装分子挟持人质含外国人",
-        "link": "https://www.cna.com.tw/news/aopl/202612050086.aspx",
-        "published_at": "2026-12-05T04:27:55+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "全球",
-        "cached": false
-      },
-      {
-        "title": "黄仁勋参院作证 称川普卢特尼克为主要政府联系窗口",
-        "link": "https://www.cna.com.tw/news/aopl/202612050076.aspx",
-        "published_at": "2026-12-05T03:58:33+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "全球",
-        "cached": false
-      },
-      {
-        "title": "相隔近10年 波兰总理7日访中",
-        "link": "https://www.cna.com.tw/news/acn/202612050075.aspx",
-        "published_at": "2026-12-05T03:54:31+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "全球",
-        "cached": false
-      },
-      {
-        "title": "黄仁勋众院作证逐字稿重点一次看 坦承存在晶片走私转运",
-        "link": "https://www.cna.com.tw/news/aopl/202612050074.aspx",
-        "published_at": "2026-12-05T03:45:29+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "全球",
-        "cached": false
-      },
-      {
-        "title": "黄仁勋称范斯曾致电 转达政府愿就回任执行长向董事会提供保证",
-        "link": "https://www.cna.com.tw/news/aopl/202612050071.aspx",
-        "published_at": "2026-12-05T03:34:22+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "全球",
-        "cached": false
-      },
-      {
-        "title": "日本退税新制上路首月 6大百货4家业绩下滑、旅客怨声载道",
-        "link": "https://www.cna.com.tw/news/aopl/202612050066.aspx",
-        "published_at": "2026-12-05T03:06:11+00:00",
+        "title": "英军情六处首长示警AI威胁升高 吁西方与中国建立危机热线",
+        "link": "https://www.cna.com.tw/news/aopl/202612060003.aspx",
+        "published_at": "2026-12-05T17:32:21+00:00",
         "source": "中央社",
         "via": "中央社",
         "category": "全球",
         "cached": false
       }
     ],
-    "last_success": "2026-12-05T11:48:40.625297+00:00"
+    "last_success": "2026-12-05T19:37:47.584579+00:00"
   },
   "中央社财经": {
-    "items": [
-      {
-        "title": "辉达重查出货 专家：台积电影响小、组装厂防库存",
-        "link": "https://www.cna.com.tw/news/afe/202612050183.aspx",
-        "published_at": "2026-12-05T09:57:28+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "金融",
-        "cached": false
-      },
-      {
-        "title": "台积电美扩厂动土 魏哲家幽默要客户向在场设备制造商要产能",
-        "link": "https://www.cna.com.tw/news/aopl/202612050180.aspx",
-        "published_at": "2026-12-05T09:37:22+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "金融",
-        "cached": false
-      },
-      {
-        "title": "中油：12/7起汽柴油价格不调整 累计吸收逾370亿元",
-        "link": "https://www.cna.com.tw/news/ahel/202612050177.aspx",
-        "published_at": "2026-12-05T09:15:15+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "金融",
-        "cached": false
-      },
-      {
-        "title": "鸿海前11月营收创高突破10兆 第4季估强劲成长",
-        "link": "https://www.cna.com.tw/news/afe/202612050152.aspx",
-        "published_at": "2026-12-05T08:33:20+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "金融",
-        "cached": false
-      },
-      {
-        "title": "中火燃煤机组4日全开？台电澄清：全天减发3091万度约3成",
-        "link": "https://www.cna.com.tw/news/afe/202612050133.aspx",
-        "published_at": "2026-12-05T07:17:39+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "金融",
-        "cached": false
-      },
-      {
-        "title": "输银3大核心业务成长 明年完成100亿元增资计划",
-        "link": "https://www.cna.com.tw/news/afe/202612050121.aspx",
-        "published_at": "2026-12-05T06:34:13+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "金融",
-        "cached": false
-      },
-      {
-        "title": "金融业看央行12月升息机率高 专家点出3大底气与挑战",
-        "link": "https://www.cna.com.tw/news/afe/202612050112.aspx",
-        "published_at": "2026-12-05T06:00:53+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "金融",
-        "cached": false
-      },
-      {
-        "title": "辉达内控风波 投顾：台股短线震荡长线看多",
-        "link": "https://www.cna.com.tw/news/afe/202612050106.aspx",
-        "published_at": "2026-12-05T05:41:40+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "金融",
-        "cached": false
-      },
-      {
-        "title": "台积电亚利桑那州厂扩建 专家：台湾研发、美国扩产互补模式成形",
-        "link": "https://www.cna.com.tw/news/afe/202612050105.aspx",
-        "published_at": "2026-12-05T05:39:38+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "金融",
-        "cached": false
-      },
-      {
-        "title": "泰国联手辉达培育AI开发人才 5万组免费API金钥开放申请",
-        "link": "https://www.cna.com.tw/news/afe/202612050100.aspx",
-        "published_at": "2026-12-05T05:21:25+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "金融",
-        "cached": false
-      },
-      {
-        "title": "公股银冲刺信用卡收益 聚焦高端商务、旅游族群",
-        "link": "https://www.cna.com.tw/news/afe/202612050091.aspx",
-        "published_at": "2026-12-05T04:44:06+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "金融",
-        "cached": false
-      },
-      {
-        "title": "科技疑虑引爆比特币抛售潮 MaiCoin吁理性区辨市场臆测",
-        "link": "https://www.cna.com.tw/news/afe/202612050083.aspx",
-        "published_at": "2026-12-05T04:14:48+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "金融",
-        "cached": false
-      },
-      {
-        "title": "抢稀土能源、并海外通路 台湾主权基金操盘战略与挑战一次看",
-        "link": "https://www.cna.com.tw/news/afe/202612050067.aspx",
-        "published_at": "2026-12-05T03:07:13+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "金融",
-        "cached": false
-      },
-      {
-        "title": "台北2大商场明年拚晋身百亿俱乐部 百货版图重组",
-        "link": "https://www.cna.com.tw/news/afe/202612050041.aspx",
-        "published_at": "2026-12-05T02:18:18+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "金融",
-        "cached": false
-      },
-      {
-        "title": "大立光11月营收49.79亿元年月双减 估12月动能下滑",
-        "link": "https://www.cna.com.tw/news/afe/202612050040.aspx",
-        "published_at": "2026-12-05T02:17:16+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "金融",
-        "cached": false
-      },
-      {
-        "title": "川普首访台积电美国厂 赞美国史上规模最大工业投资案",
-        "link": "https://www.cna.com.tw/news/aopl/202612050037.aspx",
-        "published_at": "2026-12-05T02:15:10+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "金融",
-        "cached": false
-      },
-      {
-        "title": "盘中零股新制7日上路 提前上午8时30分委托、9时开盘",
-        "link": "https://www.cna.com.tw/news/afe/202612050029.aspx",
-        "published_at": "2026-12-05T01:34:52+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "金融",
-        "cached": false
-      },
-      {
-        "title": "股神巴菲特低调下葬家乡奥玛哈 仅至亲送别",
-        "link": "https://www.cna.com.tw/news/aopl/202612050025.aspx",
-        "published_at": "2026-12-05T00:52:43+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "金融",
-        "cached": false
-      },
-      {
-        "title": "川普出席台积电亚利桑那州扩厂动土 金色铲子带上空军一号",
-        "link": "https://www.cna.com.tw/news/aopl/202612050022.aspx",
-        "published_at": "2026-12-05T00:45:37+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "金融",
-        "cached": false
-      },
-      {
-        "title": "辉达认内控缺失延后向证管会提季报 重新评估台湾出货",
-        "link": "https://www.cna.com.tw/news/aopl/202612050021.aspx",
-        "published_at": "2026-12-05T00:43:35+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "金融",
-        "cached": false
-      }
-    ],
-    "last_success": "2026-12-05T11:48:40.625297+00:00"
+    "items": [],
+    "last_success": "2026-12-05T19:37:47.584579+00:00"
   },
   "中央社科技": {
-    "items": [
-      {
-        "title": "黄仁勋风波牵动AI路线 矽谷掀开放权重模型保卫战",
-        "link": "https://www.cna.com.tw/news/ait/202612050160.aspx",
-        "published_at": "2026-12-05T09:02:37+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "科技",
-        "cached": false
-      },
-      {
-        "title": "纽时：辉达、苹果仍仰赖台制晶片 台积电亚利桑那厂难改变现况",
-        "link": "https://www.cna.com.tw/news/aopl/202612050141.aspx",
-        "published_at": "2026-12-05T07:43:56+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "科技",
-        "cached": false
-      },
-      {
-        "title": "AI威胁加密技术 Google、Mozilla拟淘汰旧标准",
-        "link": "https://www.cna.com.tw/news/ait/202612050092.aspx",
-        "published_at": "2026-12-05T04:47:08+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "科技",
-        "cached": false
-      }
-    ],
-    "last_success": "2026-12-05T11:48:40.625297+00:00"
+    "items": [],
+    "last_success": "2026-12-05T19:37:47.584579+00:00"
   },
   "中央社健康": {
     "items": [],
-    "last_success": "2026-12-05T11:48:40.625297+00:00"
+    "last_success": "2026-12-05T19:37:47.584579+00:00"
   },
   "联合国健康": {
     "items": [],
-    "last_success": "2026-12-05T11:48:40.625297+00:00"
+    "last_success": "2026-12-05T19:37:47.584579+00:00"
   },
   "Bing中文国际": {
-    "items": [
-      {
-        "title": "调查：越来越多非洲年轻人欲赴中国留学就业",
-        "link": "https://www.bbc.com/zhongwen/articles/cmy86yzz68jyo/simp",
-        "published_at": "2026-12-04T16:00:00+00:00",
-        "source": "BBC",
-        "via": "Bing News",
-        "category": "全球",
-        "cached": false
-      }
-    ],
-    "last_success": "2026-12-05T11:48:40.625297+00:00"
+    "items": [],
+    "last_success": "2026-12-05T19:37:47.584579+00:00"
   }
 }
