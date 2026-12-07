@@ -1,7 +1,44 @@
 {
   "BBC中文": {
-    "items": [],
-    "last_success": "2026-12-06T23:41:49.081542+00:00"
+    "items": [
+      {
+        "title": "伊朗宣布女性可骑摩托车，但须戴头巾",
+        "link": "https://www.bbc.com/zhongwen/articles/cwp9dv2p132jo/trad?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-07T03:44:40+00:00",
+        "source": "BBC",
+        "via": "BBC",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "马航MH370搜索重启，家属表示「仍抱希望」",
+        "link": "https://www.bbc.com/zhongwen/articles/cqp83dyz36mko/trad?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-07T03:16:17+00:00",
+        "source": "BBC",
+        "via": "BBC",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "「星球大战」：太空竞赛若演变成军备竞赛，对人类意味著什么？",
+        "link": "https://www.bbc.com/zhongwen/articles/cq98xk4y9dpro/trad?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-07T01:43:48+00:00",
+        "source": "BBC",
+        "via": "BBC",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "黄仁勋遭参议院严厉质询 美国科技巨头的考验或才刚开始",
+        "link": "https://www.bbc.com/zhongwen/articles/cqr7g3dxy3kyo/trad?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-07T00:24:29+00:00",
+        "source": "BBC",
+        "via": "BBC",
+        "category": "全球",
+        "cached": false
+      }
+    ],
+    "last_success": "2026-12-07T04:39:26.147973+00:00"
   },
   "RFI中文": {
     "items": [
@@ -150,14 +187,158 @@
         "cached": false
       }
     ],
-    "last_success": "2026-12-06T23:41:49.081542+00:00"
+    "last_success": "2026-12-07T04:39:26.147973+00:00"
   },
   "DW中文": {
     "items": [],
-    "last_success": "2026-12-06T23:41:49.081542+00:00"
+    "last_success": "2026-12-07T04:39:26.147973+00:00"
   },
   "中央社国际": {
     "items": [
+      {
+        "title": "泽伦斯基访伦敦寻求深化合作 将会英相柏南并出席峰会",
+        "link": "https://www.cna.com.tw/news/aopl/202612070071.aspx",
+        "published_at": "2026-12-07T03:42:27+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "美中回温日中煞车失灵 日本恐成东亚危机引爆点",
+        "link": "https://www.cna.com.tw/news/aopl/202612070067.aspx",
+        "published_at": "2026-12-07T03:31:19+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "诺鲁与北京建交引发担忧 中国寻求庇护者恐遭遣返",
+        "link": "https://www.cna.com.tw/news/aopl/202612070064.aspx",
+        "published_at": "2026-12-07T03:28:12+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "泷川雅美开车撞伤儿与警卫 夫防相小泉进次郎也被擦撞",
+        "link": "https://www.cna.com.tw/news/aopl/202612070049.aspx",
+        "published_at": "2026-12-07T03:16:41+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "川普反击取消文化 南加州森林改名纪念约翰韦恩",
+        "link": "https://www.cna.com.tw/news/aopl/202612070046.aspx",
+        "published_at": "2026-12-07T03:13:34+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "中国移民厨师命案掀纽约治安问题 川普：曼达尼来电就助打击犯罪",
+        "link": "https://www.cna.com.tw/news/aopl/202612070040.aspx",
+        "published_at": "2026-12-07T02:46:21+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "AI威胁加密系统 比特币近3年低点徘徊",
+        "link": "https://www.cna.com.tw/news/aopl/202612070039.aspx",
+        "published_at": "2026-12-07T02:44:19+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "英国台湾社群伦敦汇演 台日变装皇后、台英乐团展现自由多元",
+        "link": "https://www.cna.com.tw/news/acul/202612070027.aspx",
+        "published_at": "2026-12-07T01:53:53+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "传美司法部正调查黄乐 厘清是否违反外国代理人法",
+        "link": "https://www.cna.com.tw/news/aopl/202612070026.aspx",
+        "published_at": "2026-12-07T01:49:51+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "从军旅生涯走向以色列总理大位 艾森科特质朴作风赢民心",
+        "link": "https://www.cna.com.tw/news/aopl/202612070023.aspx",
+        "published_at": "2026-12-07T01:24:44+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "乌克兰总司令：遏止俄军顿巴斯攻势 兵力耗损下降25%",
+        "link": "https://www.cna.com.tw/news/aopl/202612070020.aspx",
+        "published_at": "2026-12-07T01:12:37+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "辉达先进晶片流入中国疑云 美议员质疑商务部监管",
+        "link": "https://www.cna.com.tw/news/aopl/202612070015.aspx",
+        "published_at": "2026-12-07T00:22:26+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "美军袭加勒比海船只 击毙两名毒品恐怖分子",
+        "link": "https://www.cna.com.tw/news/aopl/202612070014.aspx",
+        "published_at": "2026-12-07T00:17:24+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "台北爵士大乐队纽奥良跨界演出 港都夜雨幻化现代音符",
+        "link": "https://www.cna.com.tw/news/acul/202612070011.aspx",
+        "published_at": "2026-12-06T23:55:17+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "美司法部长不排除约谈黄仁勋 称由检察官决定",
+        "link": "https://www.cna.com.tw/news/aopl/202612070010.aspx",
+        "published_at": "2026-12-06T23:43:15+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "F-16坠荷莫兹海峡附近 美国军方：另一美军飞机「错误锁定」",
+        "link": "https://www.cna.com.tw/news/aopl/202612070009.aspx",
+        "published_at": "2026-12-06T22:57:10+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
       {
         "title": "以色列政局重大转折 艾森科特成功组阁寻求信任投票取代尼坦雅胡",
         "link": "https://www.cna.com.tw/news/aopl/202612070007.aspx",
@@ -193,30 +374,102 @@
         "via": "中央社",
         "category": "全球",
         "cached": false
-      },
-      {
-        "title": "法国玛琳．雷朋会晤梅洛尼 盼携手义大利、西班牙重塑欧洲",
-        "link": "https://www.cna.com.tw/news/aopl/202612070003.aspx",
-        "published_at": "2026-12-06T18:02:52+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "全球",
-        "cached": false
-      },
-      {
-        "title": "利雅德地标摩天大楼遭无人机袭击 初步未传人员受伤",
-        "link": "https://www.cna.com.tw/news/aopl/202612070002.aspx",
-        "published_at": "2026-12-06T16:56:48+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "全球",
-        "cached": false
       }
     ],
-    "last_success": "2026-12-06T23:41:49.081542+00:00"
+    "last_success": "2026-12-07T04:39:26.147973+00:00"
   },
   "中央社财经": {
     "items": [
+      {
+        "title": "中菲行：AI出货带动空运舱位吃紧 海运欧洲线承压",
+        "link": "https://www.cna.com.tw/news/afe/202612070061.aspx",
+        "published_at": "2026-12-07T03:25:06+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "基富通：TISA基金具低成本优势 时间复利助投资绩效",
+        "link": "https://www.cna.com.tw/news/afe/202612070060.aspx",
+        "published_at": "2026-12-07T03:20:04+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "台积电挫跌、千金股惨绿 台股重挫逾1600点失守年线",
+        "link": "https://www.cna.com.tw/news/afe/202612070044.aspx",
+        "published_at": "2026-12-07T03:07:30+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "AI威胁加密系统 比特币近3年低点徘徊",
+        "link": "https://www.cna.com.tw/news/aopl/202612070039.aspx",
+        "published_at": "2026-12-07T02:44:19+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "集保：股务事务电子通知服务用户突破200万人",
+        "link": "https://www.cna.com.tw/news/afe/202612070036.aspx",
+        "published_at": "2026-12-07T02:28:12+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "台股早盘重挫逾2000点掼破4万点大关 台积电跌逾4%",
+        "link": "https://www.cna.com.tw/news/afe/202612070022.aspx",
+        "published_at": "2026-12-07T01:22:42+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "新台币开盘贬0.9分 为32.99元",
+        "link": "https://www.cna.com.tw/news/afe/202612070019.aspx",
+        "published_at": "2026-12-07T01:06:35+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "台股开盘跌506.79点",
+        "link": "https://www.cna.com.tw/news/afe/202612070018.aspx",
+        "published_at": "2026-12-07T01:04:33+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "越南电动车浪潮席卷 台商参与供应链转型升级拓版图",
+        "link": "https://www.cna.com.tw/news/afe/202612070017.aspx",
+        "published_at": "2026-12-07T00:27:30+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "辉达重查出货、交易新制上路 法人：台股力守4万点",
+        "link": "https://www.cna.com.tw/news/afe/202612070013.aspx",
+        "published_at": "2026-12-07T00:01:21+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
       {
         "title": "美股23/5新制将起跑 台美市场全天候挂钩",
         "link": "https://www.cna.com.tw/news/afe/202612070008.aspx",
@@ -227,10 +480,28 @@
         "cached": false
       }
     ],
-    "last_success": "2026-12-06T23:41:49.081542+00:00"
+    "last_success": "2026-12-07T04:39:26.147973+00:00"
   },
   "中央社科技": {
     "items": [
+      {
+        "title": "AI密码学研究牵动国安 阿特曼称美政府有意介入监管",
+        "link": "https://www.cna.com.tw/news/ait/202612070045.aspx",
+        "published_at": "2026-12-07T03:08:32+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "科技",
+        "cached": false
+      },
+      {
+        "title": "防AI找出加密漏洞 传美国安局拟限制AI业者密码学研究",
+        "link": "https://www.cna.com.tw/news/ait/202612070012.aspx",
+        "published_at": "2026-12-06T23:55:19+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "科技",
+        "cached": false
+      },
       {
         "title": "诺贝尔医学奖得主谈AI：能为科学开启新起点、解锁重大发现",
         "link": "https://www.cna.com.tw/news/aopl/202612070006.aspx",
@@ -241,18 +512,46 @@
         "cached": false
       }
     ],
-    "last_success": "2026-12-06T23:41:49.081542+00:00"
+    "last_success": "2026-12-07T04:39:26.147973+00:00"
   },
   "中央社健康": {
     "items": [],
-    "last_success": "2026-12-06T23:41:49.081542+00:00"
+    "last_success": "2026-12-07T04:39:26.147973+00:00"
   },
   "联合国健康": {
     "items": [],
-    "last_success": "2026-12-06T23:41:49.081542+00:00"
+    "last_success": "2026-12-07T04:39:26.147973+00:00"
   },
   "Bing中文国际": {
-    "items": [],
-    "last_success": "2026-12-06T17:47:52.555905+00:00"
+    "items": [
+      {
+        "title": "伊朗宣布女性可骑摩托车，但须戴头巾",
+        "link": "https://www.bbc.com/zhongwen/articles/cwp9dv2p132jo/simp",
+        "published_at": "2026-12-06T16:00:00+00:00",
+        "source": "BBC",
+        "via": "Bing News",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "马航MH370搜索重启，家属表示“仍抱希望”",
+        "link": "https://www.bbc.com/zhongwen/articles/cqp83dyz36mko/simp",
+        "published_at": "2026-12-06T16:00:00+00:00",
+        "source": "BBC",
+        "via": "Bing News",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "黄仁勋遭参议院严厉质询 美国科技巨头的考验或才刚开始",
+        "link": "https://www.bbc.com/zhongwen/articles/cqr7g3dxy3kyo/simp",
+        "published_at": "2026-12-06T16:00:00+00:00",
+        "source": "BBC",
+        "via": "Bing News",
+        "category": "全球",
+        "cached": false
+      }
+    ],
+    "last_success": "2026-12-07T04:39:26.147973+00:00"
   }
 }
