@@ -1,38 +1,377 @@
 {
   "BBC中文": {
-    "items": [],
-    "last_success": "2026-12-07T16:21:29.656775+00:00"
+    "items": [
+      {
+        "title": "纽约中国移民厨师梁杰财遇害案，目前已知的案情",
+        "link": "https://www.bbc.com/zhongwen/articles/cmwy8xzq5vwdo/trad?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-08T02:35:15+00:00",
+        "source": "BBC",
+        "via": "BBC",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "当中国真人短剧遇冷，观众自费赴横店拍戏：「都喜欢演坏人」",
+        "link": "https://www.bbc.com/zhongwen/articles/cr742vlyq389o/trad?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-08T00:39:44+00:00",
+        "source": "BBC",
+        "via": "BBC",
+        "category": "全球",
+        "cached": false
+      }
+    ],
+    "last_success": "2026-12-08T03:08:37.840843+00:00"
   },
   "RFI中文": {
-    "items": [],
-    "last_success": "2026-12-07T16:21:29.656775+00:00"
+    "items": [
+      {
+        "title": "缅甸种族灭绝事件：联合国呼吁“打破有罪不罚的恶性循环”",
+        "link": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261207-%E7%BC%85%E7%94%B8%E7%A7%8D%E6%97%8F%E7%81%AD%E7%BB%9D%E4%BA%8B%E4%BB%B6-%E8%81%94%E5%90%88%E5%9B%BD%E5%91%BC%E5%90%81-%E6%89%93%E7%A0%B4%E6%9C%89%E7%BD%AA%E4%B8%8D%E7%BD%9A%E7%9A%84%E6%81%B6%E6%80%A7%E5%BE%AA%E7%8E%AF",
+        "published_at": "2026-12-07T23:44:51+00:00",
+        "source": "RFI",
+        "via": "RFI",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "张国清空降上海救火 习近平为何复刻张德江模式",
+        "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261207-%E5%BC%A0%E5%9B%BD%E6%B8%85%E7%A9%BA%E9%99%8D%E4%B8%8A%E6%B5%B7%E6%95%91%E7%81%AB-%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%B8%BA%E4%BD%95%E5%A4%8D%E5%88%BB%E5%BC%A0%E5%BE%B7%E6%B1%9F%E6%A8%A1%E5%BC%8F",
+        "published_at": "2026-12-07T22:46:51+00:00",
+        "source": "RFI",
+        "via": "RFI",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "特朗普威胁如果政府停摆将从欧亚撤军并进一步削减对乌援助",
+        "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261207-%E7%89%B9%E6%9C%97%E6%99%AE%E5%A8%81%E8%83%81%E5%A6%82%E6%9E%9C%E6%94%BF%E5%BA%9C%E5%81%9C%E6%91%86%E5%B0%86%E4%BB%8E%E6%AC%A7%E4%BA%9A%E6%92%A4%E5%86%9B%E5%B9%B6%E8%BF%9B%E4%B8%80%E6%AD%A5%E5%89%8A%E5%87%8F%E5%AF%B9%E4%B9%8C%E6%8F%B4%E5%8A%A9",
+        "published_at": "2026-12-07T21:26:36+00:00",
+        "source": "RFI",
+        "via": "RFI",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "法国公布首批人工智能风险评估 寻求在全球安全讨论中发挥更大作用",
+        "link": "https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261207-%E6%B3%95%E5%9B%BD%E5%85%AC%E5%B8%83%E9%A6%96%E6%89%B9%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E9%A3%8E%E9%99%A9%E8%AF%84%E4%BC%B0-%E5%AF%BB%E6%B1%82%E5%9C%A8%E5%85%A8%E7%90%83%E5%AE%89%E5%85%A8%E8%AE%A8%E8%AE%BA%E4%B8%AD%E5%8F%91%E6%8C%A5%E6%9B%B4%E5%A4%A7%E4%BD%9C%E7%94%A8",
+        "published_at": "2026-12-07T21:23:07+00:00",
+        "source": "RFI",
+        "via": "RFI",
+        "category": "科技",
+        "cached": false
+      },
+      {
+        "title": "特朗普拟动用TikTok和解款 在华盛顿建巨型凯旋门",
+        "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261207-%E7%89%B9%E6%9C%97%E6%99%AE%E6%8B%9F%E5%8A%A8%E7%94%A8tiktok%E5%92%8C%E8%A7%A3%E6%AC%BE-%E5%9C%A8%E5%8D%8E%E7%9B%9B%E9%A1%BF%E5%BB%BA%E5%B7%A8%E5%9E%8B%E5%87%AF%E6%97%8B%E9%97%A8",
+        "published_at": "2026-12-07T21:17:58+00:00",
+        "source": "RFI",
+        "via": "RFI",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "英伟达风波发酵 美国国会拟收紧对华芯片出口管制",
+        "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261207-%E8%8B%B1%E4%BC%9F%E8%BE%BE%E9%A3%8E%E6%B3%A2%E5%8F%91%E9%85%B5-%E7%BE%8E%E5%9B%BD%E5%9B%BD%E4%BC%9A%E6%8B%9F%E6%94%B6%E7%B4%A7%E5%AF%B9%E5%8D%8E%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6",
+        "published_at": "2026-12-07T21:14:23+00:00",
+        "source": "RFI",
+        "via": "RFI",
+        "category": "科技",
+        "cached": false
+      },
+      {
+        "title": "泽连斯基对勒庞或当选法国总统感到担心",
+        "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261207-%E6%B3%BD%E8%BF%9E%E6%96%AF%E5%9F%BA%E5%AF%B9%E5%8B%92%E5%BA%9E%E6%88%96%E5%BD%93%E9%80%89%E6%B3%95%E5%9B%BD%E6%80%BB%E7%BB%9F%E6%84%9F%E5%88%B0%E6%8B%85%E5%BF%83",
+        "published_at": "2026-12-07T20:53:32+00:00",
+        "source": "RFI",
+        "via": "RFI",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "美国劳工部扩大调查H-1B签证及绿卡PERM审批",
+        "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261207-%E7%BE%8E%E5%9B%BD%E5%8A%B3%E5%B7%A5%E9%83%A8%E6%89%A9%E5%A4%A7%E8%B0%83%E6%9F%A5h-1b%E7%AD%BE%E8%AF%81%E5%8F%8A%E7%BB%BF%E5%8D%A1perm%E5%AE%A1%E6%89%B9",
+        "published_at": "2026-12-07T20:47:18+00:00",
+        "source": "RFI",
+        "via": "RFI",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "德国外长敦促中国在战争与贸易问题上承担责任",
+        "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261207-%E5%BE%B7%E5%9B%BD%E5%A4%96%E9%95%BF%E6%95%A6%E4%BF%83%E4%B8%AD%E5%9B%BD%E5%9C%A8%E6%88%98%E4%BA%89%E4%B8%8E%E8%B4%B8%E6%98%93%E9%97%AE%E9%A2%98%E4%B8%8A%E6%89%BF%E6%8B%85%E8%B4%A3%E4%BB%BB",
+        "published_at": "2026-12-07T20:41:19+00:00",
+        "source": "RFI",
+        "via": "RFI",
+        "category": "金融",
+        "cached": false
+      }
+    ],
+    "last_success": "2026-12-08T03:08:37.840843+00:00"
   },
   "DW中文": {
     "items": [],
-    "last_success": "2026-12-07T16:21:29.656775+00:00"
+    "last_success": "2026-12-08T03:08:37.840843+00:00"
   },
   "中央社国际": {
-    "items": [],
-    "last_success": "2026-12-07T16:21:29.656775+00:00"
+    "items": [
+      {
+        "title": "辉达法务长与黄仁勋说法矛盾 泰特国会作证重点一次看",
+        "link": "https://www.cna.com.tw/news/aopl/202612080024.aspx",
+        "published_at": "2026-12-08T01:05:57+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "未依令处分稀土商持股 澳洲对4名中国相关投资人提诉",
+        "link": "https://www.cna.com.tw/news/aopl/202612080022.aspx",
+        "published_at": "2026-12-08T01:01:53+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "SpaceX并购破局 特斯拉自驾计程车与机器人计划面临考验",
+        "link": "https://www.cna.com.tw/news/aopl/202612080021.aspx",
+        "published_at": "2026-12-08T00:56:50+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "科技",
+        "cached": false
+      },
+      {
+        "title": "澳洲逮捕40岁男子 涉替中国搜集情报最重判20年",
+        "link": "https://www.cna.com.tw/news/aopl/202612080019.aspx",
+        "published_at": "2026-12-08T00:28:46+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "义大利学院涉以奖学金诱骗外籍生、邪教式性侵 院长等5人羁押",
+        "link": "https://www.cna.com.tw/news/aopl/202612080016.aspx",
+        "published_at": "2026-12-08T00:07:39+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "美国务院付款系统遭骇 已修补漏洞并采替代措施",
+        "link": "https://www.cna.com.tw/news/aopl/202612080015.aspx",
+        "published_at": "2026-12-08T00:06:37+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "德国萨克森安哈特邦长选举登场 主流政党合作阻极右翼AfD",
+        "link": "https://www.cna.com.tw/news/aopl/202612080014.aspx",
+        "published_at": "2026-12-07T23:53:35+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "台湾纪录片影展匈牙利登场 聚焦多元议题获热烈回响",
+        "link": "https://www.cna.com.tw/news/ahel/202612080012.aspx",
+        "published_at": "2026-12-07T23:43:30+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "中国移民厨师命案纽约开庭 涉案青少年面临谋杀与过失杀人等罪",
+        "link": "https://www.cna.com.tw/news/aopl/202612080011.aspx",
+        "published_at": "2026-12-07T23:27:28+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "辉达法务长众院作证逐字稿出炉 称不知黄仁勋在想什么",
+        "link": "https://www.cna.com.tw/news/aopl/202612080009.aspx",
+        "published_at": "2026-12-07T22:22:20+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "川普称美国政府若停摆 恐被迫从亚洲等地撤走美军",
+        "link": "https://www.cna.com.tw/news/aopl/202612080007.aspx",
+        "published_at": "2026-12-07T21:15:15+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "范斯：美方告诉黄仁勋他未受调查",
+        "link": "https://www.cna.com.tw/news/aopl/202612080006.aspx",
+        "published_at": "2026-12-07T20:13:11+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "墨西哥2027年调涨最低工资10.5% 来到1万588披索",
+        "link": "https://www.cna.com.tw/news/aopl/202612080005.aspx",
+        "published_at": "2026-12-07T18:22:07+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "中国移民厨师命案 纽约市长称川普准发家属签证",
+        "link": "https://www.cna.com.tw/news/aopl/202612080004.aspx",
+        "published_at": "2026-12-07T17:50:05+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      }
+    ],
+    "last_success": "2026-12-08T03:08:37.840843+00:00"
   },
   "中央社财经": {
-    "items": [],
-    "last_success": "2026-12-07T16:21:29.656775+00:00"
+    "items": [
+      {
+        "title": "国安基金：全力维持台股稳定 没有缩手情形",
+        "link": "https://www.cna.com.tw/news/afe/202612080032.aspx",
+        "published_at": "2026-12-08T01:41:14+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "新台币开盘贬0.2分 为32.957元",
+        "link": "https://www.cna.com.tw/news/afe/202612080026.aspx",
+        "published_at": "2026-12-08T01:24:01+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "台股早盘跌642点滑落至38243点 买盘进场跌势收歛",
+        "link": "https://www.cna.com.tw/news/afe/202612080025.aspx",
+        "published_at": "2026-12-08T01:20:59+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "台股开盘跌222.93点",
+        "link": "https://www.cna.com.tw/news/afe/202612080023.aspx",
+        "published_at": "2026-12-08T01:03:55+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "SpaceX并购破局 特斯拉自驾计程车与机器人计划面临考验",
+        "link": "https://www.cna.com.tw/news/aopl/202612080021.aspx",
+        "published_at": "2026-12-08T00:56:50+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "AI族群承压 法人：台股关注辉达事件后续发展",
+        "link": "https://www.cna.com.tw/news/afe/202612080013.aspx",
+        "published_at": "2026-12-07T23:50:33+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "AI交易再承压 美国股市收低、费半指数下挫近4%",
+        "link": "https://www.cna.com.tw/news/afe/202612080010.aspx",
+        "published_at": "2026-12-07T22:32:23+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "中东地区供应持续回升 国际油价下滑",
+        "link": "https://www.cna.com.tw/news/afe/202612080008.aspx",
+        "published_at": "2026-12-07T21:54:18+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "墨西哥2027年调涨最低工资10.5% 来到1万588披索",
+        "link": "https://www.cna.com.tw/news/aopl/202612080005.aspx",
+        "published_at": "2026-12-07T18:22:07+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "AI疑虑再起 欧洲股市收盘多下跌",
+        "link": "https://www.cna.com.tw/news/afe/202612080003.aspx",
+        "published_at": "2026-12-07T17:27:02+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      }
+    ],
+    "last_success": "2026-12-08T03:08:37.840843+00:00"
   },
   "中央社科技": {
-    "items": [],
-    "last_success": "2026-12-07T16:21:29.656775+00:00"
+    "items": [
+      {
+        "title": "辉达丑闻延烧 美国会拟推3法案加严对中晶片管制",
+        "link": "https://www.cna.com.tw/news/aopl/202612080029.aspx",
+        "published_at": "2026-12-08T01:37:08+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "科技",
+        "cached": false
+      }
+    ],
+    "last_success": "2026-12-08T03:08:37.840843+00:00"
   },
   "中央社健康": {
     "items": [],
-    "last_success": "2026-12-07T16:21:29.656775+00:00"
+    "last_success": "2026-12-08T03:08:37.840843+00:00"
   },
   "联合国健康": {
     "items": [],
-    "last_success": "2026-12-07T16:21:29.656775+00:00"
+    "last_success": "2026-12-08T03:08:37.840843+00:00"
   },
   "Bing中文国际": {
-    "items": [],
-    "last_success": "2026-12-07T16:21:29.656775+00:00"
+    "items": [
+      {
+        "title": "当中国真人短剧遇冷，观众自费赴横店拍戏：“都喜欢演坏人”",
+        "link": "https://www.bbc.com/zhongwen/articles/cr742vlyq389o/simp",
+        "published_at": "2026-12-07T16:00:00+00:00",
+        "source": "BBC",
+        "via": "Bing News",
+        "category": "全球",
+        "cached": false
+      }
+    ],
+    "last_success": "2026-12-08T03:08:37.840843+00:00"
   }
 }
