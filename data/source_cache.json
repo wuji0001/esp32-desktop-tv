@@ -2,6 +2,42 @@
   "BBC中文": {
     "items": [
       {
+        "title": "纽约华裔厨师遇袭身亡 民众上街：「我们都是梁杰财」",
+        "link": "https://www.bbc.com/zhongwen/articles/cqp8648kg4p2o/trad?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-08T05:08:41+00:00",
+        "source": "BBC",
+        "via": "BBC",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "澳洲逮捕疑似中国间谍 涉主动搜集香港活动人士情报",
+        "link": "https://www.bbc.com/zhongwen/articles/cwe8545v8r16o/trad?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-08T05:06:59+00:00",
+        "source": "BBC",
+        "via": "BBC",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "「洋流」掀「造神」争议：台湾选民和学者怎么看？",
+        "link": "https://www.bbc.com/zhongwen/articles/c98r747662jgo/trad?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-08T04:54:29+00:00",
+        "source": "BBC",
+        "via": "BBC",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "英国将向乌克兰提供更多「风暴暗影」导弹",
+        "link": "https://www.bbc.com/zhongwen/articles/c35y18nqly8zo/trad?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-08T03:57:21+00:00",
+        "source": "BBC",
+        "via": "BBC",
+        "category": "全球",
+        "cached": false
+      },
+      {
         "title": "纽约中国移民厨师梁杰财遇害案，目前已知的案情",
         "link": "https://www.bbc.com/zhongwen/articles/cmwy8xzq5vwdo/trad?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-08T02:35:15+00:00",
@@ -20,7 +56,7 @@
         "cached": false
       }
     ],
-    "last_success": "2026-12-08T03:08:37.840843+00:00"
+    "last_success": "2026-12-08T05:14:54.128175+00:00"
   },
   "RFI中文": {
     "items": [
@@ -106,14 +142,122 @@
         "cached": false
       }
     ],
-    "last_success": "2026-12-08T03:08:37.840843+00:00"
+    "last_success": "2026-12-08T05:14:54.128175+00:00"
   },
   "DW中文": {
     "items": [],
-    "last_success": "2026-12-08T03:08:37.840843+00:00"
+    "last_success": "2026-12-08T05:14:54.128175+00:00"
   },
   "中央社国际": {
     "items": [
+      {
+        "title": "涉替中国搜集港民主派情资 澳洲起诉40岁会计师",
+        "link": "https://www.cna.com.tw/news/aopl/202612080108.aspx",
+        "published_at": "2026-12-08T04:47:58+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "走过500年战乱动荡 传统高棉婚礼列世界非物质文化遗产[影]",
+        "link": "https://www.cna.com.tw/news/aopl/202612080103.aspx",
+        "published_at": "2026-12-08T04:39:47+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "日本关西经济界20日访北京 盼与中国高层官员会谈",
+        "link": "https://www.cna.com.tw/news/acn/202612080102.aspx",
+        "published_at": "2026-12-08T04:39:45+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "加国示警汤森路透2024年恐遭中国骇客入侵 调查无证据",
+        "link": "https://www.cna.com.tw/news/aopl/202612080096.aspx",
+        "published_at": "2026-12-08T04:27:32+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "中德外长会面 关注对话处理分歧及欧中贸易失衡",
+        "link": "https://www.cna.com.tw/news/acn/202612080087.aspx",
+        "published_at": "2026-12-08T04:04:13+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "东京市中心年雨量创148年新高 赴日本旅游多准备",
+        "link": "https://www.cna.com.tw/news/aopl/202612080081.aspx",
+        "published_at": "2026-12-08T03:48:00+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "辉达加码捐白宫宴会厅 美议员质疑付费换晶片销中",
+        "link": "https://www.cna.com.tw/news/aopl/202612080070.aspx",
+        "published_at": "2026-12-08T03:44:37+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "珍珠港事件85周年 日本海上幕僚长首度受邀出席",
+        "link": "https://www.cna.com.tw/news/aopl/202612080062.aspx",
+        "published_at": "2026-12-08T03:31:20+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "证词揭川普曾拟对销中H200抽成25% 遭黄仁勋劝退",
+        "link": "https://www.cna.com.tw/news/aopl/202612080053.aspx",
+        "published_at": "2026-12-08T03:01:00+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "英祭重罚护儿少 2027年起拟禁16岁以下使用脸书和IG",
+        "link": "https://www.cna.com.tw/news/aopl/202612080041.aspx",
+        "published_at": "2026-12-08T02:33:34+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "二战纳瓦荷密码兵贝盖辞世 曾助美军攻下硫磺岛",
+        "link": "https://www.cna.com.tw/news/aopl/202612080040.aspx",
+        "published_at": "2026-12-08T02:33:32+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "辉达丑闻延烧 美国会拟推3法案加严对中晶片管制",
+        "link": "https://www.cna.com.tw/news/aopl/202612080029.aspx",
+        "published_at": "2026-12-08T01:37:08+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
       {
         "title": "辉达法务长与黄仁勋说法矛盾 泰特国会作证重点一次看",
         "link": "https://www.cna.com.tw/news/aopl/202612080024.aspx",
@@ -185,66 +329,93 @@
         "via": "中央社",
         "category": "全球",
         "cached": false
-      },
-      {
-        "title": "中国移民厨师命案纽约开庭 涉案青少年面临谋杀与过失杀人等罪",
-        "link": "https://www.cna.com.tw/news/aopl/202612080011.aspx",
-        "published_at": "2026-12-07T23:27:28+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "全球",
-        "cached": false
-      },
-      {
-        "title": "辉达法务长众院作证逐字稿出炉 称不知黄仁勋在想什么",
-        "link": "https://www.cna.com.tw/news/aopl/202612080009.aspx",
-        "published_at": "2026-12-07T22:22:20+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "全球",
-        "cached": false
-      },
-      {
-        "title": "川普称美国政府若停摆 恐被迫从亚洲等地撤走美军",
-        "link": "https://www.cna.com.tw/news/aopl/202612080007.aspx",
-        "published_at": "2026-12-07T21:15:15+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "全球",
-        "cached": false
-      },
-      {
-        "title": "范斯：美方告诉黄仁勋他未受调查",
-        "link": "https://www.cna.com.tw/news/aopl/202612080006.aspx",
-        "published_at": "2026-12-07T20:13:11+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "全球",
-        "cached": false
-      },
-      {
-        "title": "墨西哥2027年调涨最低工资10.5% 来到1万588披索",
-        "link": "https://www.cna.com.tw/news/aopl/202612080005.aspx",
-        "published_at": "2026-12-07T18:22:07+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "全球",
-        "cached": false
-      },
-      {
-        "title": "中国移民厨师命案 纽约市长称川普准发家属签证",
-        "link": "https://www.cna.com.tw/news/aopl/202612080004.aspx",
-        "published_at": "2026-12-07T17:50:05+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "全球",
-        "cached": false
       }
     ],
-    "last_success": "2026-12-08T03:08:37.840843+00:00"
+    "last_success": "2026-12-08T05:14:54.128175+00:00"
   },
   "中央社财经": {
     "items": [
+      {
+        "title": "联强拓亚太服务版图 越南河内运筹中心启用产能扩增2.5倍",
+        "link": "https://www.cna.com.tw/news/afe/202612080099.aspx",
+        "published_at": "2026-12-08T04:28:38+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "房仲估2026年全国建物移转栋数险守26万栋 创10年新低",
+        "link": "https://www.cna.com.tw/news/afe/202612080094.aspx",
+        "published_at": "2026-12-08T04:26:28+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "新台币午盘贬4.3分 暂收32.998元",
+        "link": "https://www.cna.com.tw/news/afe/202612080089.aspx",
+        "published_at": "2026-12-08T04:08:17+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "诚品吴旻洁：书店迈向稳定获利 明年福冈、大阪展店",
+        "link": "https://www.cna.com.tw/news/afe/202612080068.aspx",
+        "published_at": "2026-12-08T03:41:33+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "统一FANG+通过分割案1拆6 每张价格可望降至约2万元",
+        "link": "https://www.cna.com.tw/news/afe/202612080060.aspx",
+        "published_at": "2026-12-08T03:19:15+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "证词揭川普曾拟对销中H200抽成25% 遭黄仁勋劝退",
+        "link": "https://www.cna.com.tw/news/aopl/202612080053.aspx",
+        "published_at": "2026-12-08T03:01:00+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "传产、电子走强 台股翻红涨逾200点震荡逾千点",
+        "link": "https://www.cna.com.tw/news/afe/202612080052.aspx",
+        "published_at": "2026-12-08T02:56:58+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "集保推公司行动智能平台 助力复委托证券商掌握资讯",
+        "link": "https://www.cna.com.tw/news/afe/202612080051.aspx",
+        "published_at": "2026-12-08T02:53:56+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "日本第3季GDP下修为萎缩0.2% 出口疲软拖累",
+        "link": "https://www.cna.com.tw/news/afe/202612080043.aspx",
+        "published_at": "2026-12-08T02:39:39+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
       {
         "title": "国安基金：全力维持台股稳定 没有缩手情形",
         "link": "https://www.cna.com.tw/news/afe/202612080032.aspx",
@@ -336,10 +507,28 @@
         "cached": false
       }
     ],
-    "last_success": "2026-12-08T03:08:37.840843+00:00"
+    "last_success": "2026-12-08T05:14:54.128175+00:00"
   },
   "中央社科技": {
     "items": [
+      {
+        "title": "NASA罗曼太空望远镜首批影像出炉 超广角拍下宇宙全貌",
+        "link": "https://www.cna.com.tw/news/ait/202612080083.aspx",
+        "published_at": "2026-12-08T03:50:04+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "科技",
+        "cached": false
+      },
+      {
+        "title": "英祭重罚护儿少 2027年起拟禁16岁以下使用脸书和IG",
+        "link": "https://www.cna.com.tw/news/aopl/202612080041.aspx",
+        "published_at": "2026-12-08T02:33:34+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "科技",
+        "cached": false
+      },
       {
         "title": "辉达丑闻延烧 美国会拟推3法案加严对中晶片管制",
         "link": "https://www.cna.com.tw/news/aopl/202612080029.aspx",
@@ -350,18 +539,45 @@
         "cached": false
       }
     ],
-    "last_success": "2026-12-08T03:08:37.840843+00:00"
+    "last_success": "2026-12-08T05:14:54.128175+00:00"
   },
   "中央社健康": {
     "items": [],
-    "last_success": "2026-12-08T03:08:37.840843+00:00"
+    "last_success": "2026-12-08T05:14:54.128175+00:00"
   },
   "联合国健康": {
     "items": [],
-    "last_success": "2026-12-08T03:08:37.840843+00:00"
+    "last_success": "2026-12-08T05:14:54.128175+00:00"
   },
   "Bing中文国际": {
     "items": [
+      {
+        "title": "纽约中国移民厨师梁杰财遇害案，目前已知的案情",
+        "link": "https://www.bbc.com/zhongwen/articles/cmwy8xzq5vwdo/simp",
+        "published_at": "2026-12-07T16:00:00+00:00",
+        "source": "BBC",
+        "via": "Bing News",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "泽连斯基会晤安迪·伯纳姆及威廉王子 英国将向乌克兰提供更多 ...",
+        "link": "https://www.bbc.com/zhongwen/articles/c35y18nqly8zo/simp",
+        "published_at": "2026-12-07T16:00:00+00:00",
+        "source": "BBC",
+        "via": "Bing News",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "澳洲逮捕疑似中国间谍 涉主动搜集香港活动人士情报",
+        "link": "https://www.bbc.com/zhongwen/articles/cwe8545v8r16o/simp",
+        "published_at": "2026-12-07T16:00:00+00:00",
+        "source": "BBC",
+        "via": "Bing News",
+        "category": "全球",
+        "cached": false
+      },
       {
         "title": "当中国真人短剧遇冷，观众自费赴横店拍戏：“都喜欢演坏人”",
         "link": "https://www.bbc.com/zhongwen/articles/cr742vlyq389o/simp",
@@ -372,6 +588,6 @@
         "cached": false
       }
     ],
-    "last_success": "2026-12-08T03:08:37.840843+00:00"
+    "last_success": "2026-12-08T05:14:54.128175+00:00"
   }
 }
