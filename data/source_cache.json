@@ -1,711 +1,321 @@
 {
   "BBC中文": {
-    "items": [
-      {
-        "title": "Muse登陆台湾香港：AI代理能做什么？风险怎么防？",
-        "link": "https://www.bbc.com/zhongwen/articles/cq702yd3896yo/trad?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-11T10:07:58+00:00",
-        "source": "BBC",
-        "via": "BBC",
-        "category": "全球",
-        "cached": false
-      },
-      {
-        "title": "「在街上不要说中文」：东京推人落轨案后，在日华人夹在悲伤与敌意之间",
-        "link": "https://www.bbc.com/zhongwen/articles/cvy0e62kd857o/trad?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-11T09:01:26+00:00",
-        "source": "BBC",
-        "via": "BBC",
-        "category": "全球",
-        "cached": false
-      },
-      {
-        "title": "奥斯威辛幸存者吉内特·科林卡逝世 终年101岁",
-        "link": "https://www.bbc.com/zhongwen/articles/c51k9yyzg7yjo/trad?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-11T07:32:21+00:00",
-        "source": "BBC",
-        "via": "BBC",
-        "category": "全球",
-        "cached": false
-      },
-      {
-        "title": "中央经济工作会议定调2027：就业跃升为最大关切",
-        "link": "https://www.bbc.com/zhongwen/articles/ckdd1lq9953ro/trad?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-11T07:30:32+00:00",
-        "source": "BBC",
-        "via": "BBC",
-        "category": "金融",
-        "cached": false
-      },
-      {
-        "title": "艾森科特成为以色列新总理 将如何改变这个国家？",
-        "link": "https://www.bbc.com/zhongwen/articles/cwp83ldeym1xo/trad?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-11T06:50:50+00:00",
-        "source": "BBC",
-        "via": "BBC",
-        "category": "全球",
-        "cached": false
-      },
-      {
-        "title": "特朗普称曾就梁杰财案致电习近平 市长曼达尼就回应迟缓致歉",
-        "link": "https://www.bbc.com/zhongwen/articles/cmz7458q9z0qo/trad?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-11T06:30:47+00:00",
-        "source": "BBC",
-        "via": "BBC",
-        "category": "全球",
-        "cached": false
-      },
-      {
-        "title": "纽约地铁有多少罪案？",
-        "link": "https://www.bbc.com/zhongwen/articles/cmdx1dggpe92o/trad?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-11T06:09:00+00:00",
-        "source": "BBC",
-        "via": "BBC",
-        "category": "全球",
-        "cached": false
-      },
-      {
-        "title": "你常吃的解酒食品可能让宿醉更糟糕 不妨试试这四种替代品",
-        "link": "https://www.bbc.com/zhongwen/articles/c5evrl2wlmm8o/trad?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-11T00:12:07+00:00",
-        "source": "BBC",
-        "via": "BBC",
-        "category": "全球",
-        "cached": false
-      },
-      {
-        "title": "从所罗门群岛条约到针对港人间谍案 当前中澳关系的六大看点",
-        "link": "https://www.bbc.com/zhongwen/articles/cm8682p0xw7vo/trad?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-11T00:11:56+00:00",
-        "source": "BBC",
-        "via": "BBC",
-        "category": "全球",
-        "cached": false
-      }
-    ],
-    "last_success": "2026-12-11T10:55:19.441704+00:00"
+    "items": [],
+    "last_success": "2026-12-12T03:55:57.790153+00:00"
   },
   "RFI中文": {
     "items": [
       {
-        "title": "商会：首十月营收上升公司大增至近四成 营收信心连升三年 料明年GDP降回3%",
-        "link": "https://www.rfi.fr/cn/%E6%B8%AF%E6%BE%B3%E5%8F%B0/20261211-%E5%95%86%E4%BC%9A-%E9%A6%96%E5%8D%81%E6%9C%88%E8%90%A5%E6%94%B6%E4%B8%8A%E5%8D%87%E5%85%AC%E5%8F%B8%E5%A4%A7%E5%A2%9E%E8%87%B3%E8%BF%91%E5%9B%9B%E6%88%90-%E8%90%A5%E6%94%B6%E4%BF%A1%E5%BF%83%E8%BF%9E%E5%8D%87%E4%B8%89%E5%B9%B4-%E6%96%99%E6%98%8E%E5%B9%B4gdp%E9%99%8D%E5%9B%9E3",
-        "published_at": "2026-12-11T08:57:40+00:00",
-        "source": "RFI",
-        "via": "RFI",
-        "category": "金融",
-        "cached": false
-      },
-      {
-        "title": "美国太平洋司令部:中国先进军备扩张对地区稳定构成“不断演变的挑战”",
-        "link": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261211-%E7%BE%8E%E5%9B%BD%E5%8D%B0%E5%A4%AA%E5%8F%B8%E4%BB%A4%E9%83%A8-%E4%B8%AD%E5%9B%BD%E5%85%88%E8%BF%9B%E5%86%9B%E5%A4%87%E6%89%A9%E5%BC%A0%E5%AF%B9%E5%9C%B0%E5%8C%BA%E7%A8%B3%E5%AE%9A%E6%9E%84%E6%88%90-%E4%B8%8D%E6%96%AD%E6%BC%94%E5%8F%98%E7%9A%84%E6%8C%91%E6%88%98",
-        "published_at": "2026-12-11T08:48:25+00:00",
+        "title": "美国国会中国委员会列12名中国政治犯，吁纳入G20及美中会谈",
+        "link": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261211-%E7%BE%8E%E5%9B%BD%E5%9B%BD%E4%BC%9A%E4%B8%AD%E5%9B%BD%E5%A7%94%E5%91%98%E4%BC%9A%E5%88%9712%E5%90%8D%E4%B8%AD%E5%9B%BD%E6%94%BF%E6%B2%BB%E7%8A%AF%EF%BC%8C%E5%90%81%E7%BA%B3%E5%85%A5g20%E5%8F%8A%E7%BE%8E%E4%B8%AD%E4%BC%9A%E8%B0%88",
+        "published_at": "2026-12-11T21:56:25+00:00",
         "source": "RFI",
         "via": "RFI",
         "category": "全球",
         "cached": false
       },
       {
-        "title": "瑞典驻港总领事贝乐仪：遗憾香港新闻自由日缩",
-        "link": "https://www.rfi.fr/cn/%E6%B8%AF%E6%BE%B3%E5%8F%B0/20261211-%E7%91%9E%E5%85%B8%E9%A9%BB%E6%B8%AF%E6%80%BB%E9%A2%86%E4%BA%8B%E8%B4%9D%E4%B9%90%E4%BB%AA-%E9%81%97%E6%86%BE%E9%A6%99%E6%B8%AF%E6%96%B0%E9%97%BB%E8%87%AA%E7%94%B1%E6%97%A5%E7%BC%A9",
-        "published_at": "2026-12-11T08:33:11+00:00",
+        "title": "法国7名警察涉暴力案 检方求处18个月缓刑",
+        "link": "https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261211-%E6%B3%95%E5%9B%BD7%E5%90%8D%E8%AD%A6%E5%AF%9F%E6%B6%89%E6%9A%B4%E5%8A%9B%E6%A1%88-%E6%A3%80%E6%96%B9%E6%B1%82%E5%A4%8418%E4%B8%AA%E6%9C%88%E7%BC%93%E5%88%91",
+        "published_at": "2026-12-11T20:43:23+00:00",
         "source": "RFI",
         "via": "RFI",
         "category": "全球",
         "cached": false
       },
       {
-        "title": "马克龙：法国“已准备好”就乌克兰问题重启和谈，遗憾俄罗斯仍在回避谈判",
-        "link": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261210-%E9%A9%AC%E5%85%8B%E9%BE%99-%E6%B3%95%E5%9B%BD-%E5%B7%B2%E5%87%86%E5%A4%87%E5%A5%BD-%E5%B0%B1%E4%B9%8C%E5%85%8B%E5%85%B0%E9%97%AE%E9%A2%98%E9%87%8D%E5%90%AF%E5%92%8C%E8%B0%88%EF%BC%8C%E9%81%97%E6%86%BE%E4%BF%84%E7%BD%97%E6%96%AF%E4%BB%8D%E5%9C%A8%E5%9B%9E%E9%81%BF%E8%B0%88%E5%88%A4",
-        "published_at": "2026-12-10T23:05:42+00:00",
+        "title": "马克龙宣布加强打击加勒比地区毒品走私",
+        "link": "https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261211-%E9%A9%AC%E5%85%8B%E9%BE%99%E5%AE%A3%E5%B8%83%E5%8A%A0%E5%BC%BA%E6%89%93%E5%87%BB%E5%8A%A0%E5%8B%92%E6%AF%94%E5%9C%B0%E5%8C%BA%E6%AF%92%E5%93%81%E8%B5%B0%E7%A7%81",
+        "published_at": "2026-12-11T20:32:17+00:00",
         "source": "RFI",
         "via": "RFI",
         "category": "全球",
         "cached": false
       },
       {
-        "title": "陷入战争泥潭的普京设法安慰俄罗斯民众",
-        "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261210-%E9%99%B7%E5%85%A5%E6%88%98%E4%BA%89%E6%B3%A5%E6%BD%AD%E7%9A%84%E6%99%AE%E4%BA%AC%E8%AE%BE%E6%B3%95%E5%AE%89%E6%85%B0%E4%BF%84%E7%BD%97%E6%96%AF%E6%B0%91%E4%BC%97",
-        "published_at": "2026-12-10T22:32:29+00:00",
+        "title": "特朗普邀以色列新总理艾森科特赴白宫会谈",
+        "link": "https://www.rfi.fr/cn/%E4%B8%AD%E4%B8%9C/20261211-%E7%89%B9%E6%9C%97%E6%99%AE%E9%82%80%E4%BB%A5%E8%89%B2%E5%88%97%E6%96%B0%E6%80%BB%E7%90%86%E8%B5%B4%E7%99%BD%E5%AE%AB%E4%BC%9A%E8%B0%88",
+        "published_at": "2026-12-11T18:46:36+00:00",
         "source": "RFI",
         "via": "RFI",
         "category": "全球",
         "cached": false
       },
       {
-        "title": "民调：近半美国民众认为黄仁勋不应重掌英伟达",
-        "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261210-%E6%B0%91%E8%B0%83-%E8%BF%91%E5%8D%8A%E7%BE%8E%E5%9B%BD%E6%B0%91%E4%BC%97%E8%AE%A4%E4%B8%BA%E9%BB%84%E4%BB%81%E5%8B%8B%E4%B8%8D%E5%BA%94%E9%87%8D%E6%8E%8C%E8%8B%B1%E4%BC%9F%E8%BE%BE",
-        "published_at": "2026-12-10T21:56:29+00:00",
-        "source": "RFI",
-        "via": "RFI",
-        "category": "科技",
-        "cached": false
-      },
-      {
-        "title": "法国海军在大西洋查获逾7吨可卡因 马克龙称重创贩毒集团",
-        "link": "https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261210-%E6%B3%95%E5%9B%BD%E6%B5%B7%E5%86%9B%E5%9C%A8%E5%A4%A7%E8%A5%BF%E6%B4%8B%E6%9F%A5%E8%8E%B7%E9%80%BE7%E5%90%A8%E5%8F%AF%E5%8D%A1%E5%9B%A0-%E9%A9%AC%E5%85%8B%E9%BE%99%E7%A7%B0%E9%87%8D%E5%88%9B%E8%B4%A9%E6%AF%92%E9%9B%86%E5%9B%A2",
-        "published_at": "2026-12-10T21:53:22+00:00",
+        "title": "因抱玩偶走红 日本小猕猴Punch离世",
+        "link": "https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20261211-%E5%9B%A0%E6%8A%B1%E7%8E%A9%E5%81%B6%E8%B5%B0%E7%BA%A2-%E6%97%A5%E6%9C%AC%E5%B0%8F%E7%8C%95%E7%8C%B4punch%E7%A6%BB%E4%B8%96",
+        "published_at": "2026-12-11T18:22:17+00:00",
         "source": "RFI",
         "via": "RFI",
         "category": "全球",
         "cached": false
       },
       {
-        "title": "Anthropic首席执行官达里奥当选《时代》周刊年度人物",
-        "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261210-anthropic%E9%A6%96%E5%B8%AD%E6%89%A7%E8%A1%8C%E5%AE%98%E8%BE%BE%E9%87%8C%E5%A5%A5%E5%BD%93%E9%80%89-%E6%97%B6%E4%BB%A3-%E5%91%A8%E5%88%8A%E5%B9%B4%E5%BA%A6%E4%BA%BA%E7%89%A9",
-        "published_at": "2026-12-10T21:47:12+00:00",
-        "source": "RFI",
-        "via": "RFI",
-        "category": "科技",
-        "cached": false
-      },
-      {
-        "title": "马克龙吁欧洲合力支持法国人工智能公司Mistral 称其为“欧洲公共产品”",
-        "link": "https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261210-%E9%A9%AC%E5%85%8B%E9%BE%99%E5%90%81%E6%AC%A7%E6%B4%B2%E5%90%88%E5%8A%9B%E6%94%AF%E6%8C%81%E6%B3%95%E5%9B%BD%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%85%AC%E5%8F%B8mistral-%E7%A7%B0%E5%85%B6%E4%B8%BA-%E6%AC%A7%E6%B4%B2%E5%85%AC%E5%85%B1%E4%BA%A7%E5%93%81",
-        "published_at": "2026-12-10T21:44:21+00:00",
-        "source": "RFI",
-        "via": "RFI",
-        "category": "科技",
-        "cached": false
-      },
-      {
-        "title": "黄仁勋三赴国会接受质询 承诺加强英伟达芯片流向管控",
-        "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261210-%E9%BB%84%E4%BB%81%E5%8B%8B%E4%B8%89%E8%B5%B4%E5%9B%BD%E4%BC%9A%E6%8E%A5%E5%8F%97%E8%B4%A8%E8%AF%A2-%E6%89%BF%E8%AF%BA%E5%8A%A0%E5%BC%BA%E8%8B%B1%E4%BC%9F%E8%BE%BE%E8%8A%AF%E7%89%87%E6%B5%81%E5%90%91%E7%AE%A1%E6%8E%A7",
-        "published_at": "2026-12-10T21:34:55+00:00",
-        "source": "RFI",
-        "via": "RFI",
-        "category": "科技",
-        "cached": false
-      },
-      {
-        "title": "以色列新政府宣誓就职 埃森科特出任总理 马克龙致贺盼法以关系翻开新篇章",
-        "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261210-%E4%BB%A5%E8%89%B2%E5%88%97%E6%96%B0%E6%94%BF%E5%BA%9C%E5%AE%A3%E8%AA%93%E5%B0%B1%E8%81%8C-%E5%9F%83%E6%A3%AE%E7%A7%91%E7%89%B9%E5%87%BA%E4%BB%BB%E6%80%BB%E7%90%86-%E9%A9%AC%E5%85%8B%E9%BE%99%E8%87%B4%E8%B4%BA%E7%9B%BC%E6%B3%95%E4%BB%A5%E5%85%B3%E7%B3%BB%E7%BF%BB%E5%BC%80%E6%96%B0%E7%AF%87%E7%AB%A0",
-        "published_at": "2026-12-10T21:32:09+00:00",
+        "title": "日本首相宣布国防开支将增至GDP的3%",
+        "link": "https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20261211-%E6%97%A5%E6%9C%AC%E9%A6%96%E7%9B%B8%E5%AE%A3%E5%B8%83%E5%9B%BD%E9%98%B2%E5%BC%80%E6%94%AF%E5%B0%86%E5%A2%9E%E8%87%B3gdp%E7%9A%843",
+        "published_at": "2026-12-11T17:41:00+00:00",
         "source": "RFI",
         "via": "RFI",
         "category": "全球",
         "cached": false
       },
       {
-        "title": "G20特习会晤前夕，特朗普称美中贸易休战“将获延长”",
-        "link": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261210-g20%E7%89%B9%E4%B9%A0%E4%BC%9A%E6%99%A4%E5%89%8D%E5%A4%95%EF%BC%8C%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E7%BE%8E%E4%B8%AD%E8%B4%B8%E6%98%93%E4%BC%91%E6%88%98-%E5%B0%86%E8%8E%B7%E5%BB%B6%E9%95%BF",
-        "published_at": "2026-12-10T16:08:29+00:00",
+        "title": "特朗普称俄乌将于节日期间停火并交换战俘",
+        "link": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261211-%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E6%99%AE%E4%BA%AC%E5%90%8C%E6%84%8F%E5%9C%A8%E4%B9%8C%E5%85%8B%E5%85%B0%E8%8A%82%E5%81%87%E6%97%A5%E6%9C%9F%E9%97%B4%E5%81%9C%E7%81%AB%E5%B9%B6%E4%BA%A4%E6%8D%A2%E6%88%98%E4%BF%98",
+        "published_at": "2026-12-11T17:31:54+00:00",
+        "source": "RFI",
+        "via": "RFI",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "挪威情报部门：俄罗斯曾试图招募挪威公民实施破坏活动",
+        "link": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261211-%E6%8C%AA%E5%A8%81%E6%83%85%E6%8A%A5%E9%83%A8%E9%97%A8-%E4%BF%84%E7%BD%97%E6%96%AF%E6%9B%BE%E8%AF%95%E5%9B%BE%E6%8B%9B%E5%8B%9F%E6%8C%AA%E5%A8%81%E5%85%AC%E6%B0%91%E5%AE%9E%E6%96%BD%E7%A0%B4%E5%9D%8F%E6%B4%BB%E5%8A%A8",
+        "published_at": "2026-12-11T17:09:06+00:00",
+        "source": "RFI",
+        "via": "RFI",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "路透独家：中国一研究所被控与间谍活动有关 资助范围遍布全球",
+        "link": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261211-%E8%B7%AF%E9%80%8F%E7%8B%AC%E5%AE%B6-%E4%B8%AD%E5%9B%BD%E4%B8%80%E7%A0%94%E7%A9%B6%E6%89%80%E8%A2%AB%E6%8E%A7%E4%B8%8E%E9%97%B4%E8%B0%8D%E6%B4%BB%E5%8A%A8%E6%9C%89%E5%85%B3-%E8%B5%84%E5%8A%A9%E8%8C%83%E5%9B%B4%E9%81%8D%E5%B8%83%E5%85%A8%E7%90%83",
+        "published_at": "2026-12-11T16:58:52+00:00",
+        "source": "RFI",
+        "via": "RFI",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "法国：总理勒科尔尼暂时松了一口气，躲过两项不信任动议",
+        "link": "https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261211-%E6%B3%95%E5%9B%BD-%E6%80%BB%E7%90%86%E5%8B%92%E7%A7%91%E5%B0%94%E5%B0%BC%E6%9A%82%E6%97%B6%E6%9D%BE%E4%BA%86%E4%B8%80%E5%8F%A3%E6%B0%94%EF%BC%8C%E8%BA%B2%E8%BF%87%E4%B8%A4%E9%A1%B9%E4%B8%8D%E4%BF%A1%E4%BB%BB%E5%8A%A8%E8%AE%AE",
+        "published_at": "2026-12-11T16:55:58+00:00",
+        "source": "RFI",
+        "via": "RFI",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "美国会议员通过一项象征性法案 反对伊朗战争",
+        "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261211-%E7%BE%8E%E5%9B%BD%E4%BC%9A%E8%AE%AE%E5%91%98%E9%80%9A%E8%BF%87%E4%B8%80%E9%A1%B9%E8%B1%A1%E5%BE%81%E6%80%A7%E6%B3%95%E6%A1%88-%E5%8F%8D%E5%AF%B9%E4%BC%8A%E6%9C%97%E6%88%98%E4%BA%89",
+        "published_at": "2026-12-11T16:19:32+00:00",
+        "source": "RFI",
+        "via": "RFI",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "法国外长访华 呼吁北京对中法贸易进行“实质性再平衡”",
+        "link": "https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261211-%E6%B3%95%E5%9B%BD%E5%A4%96%E9%95%BF%E8%AE%BF%E5%8D%8E-%E5%91%BC%E5%90%81%E5%8C%97%E4%BA%AC%E5%AF%B9%E4%B8%AD%E6%B3%95%E8%B4%B8%E6%98%93%E8%BF%9B%E8%A1%8C-%E5%AE%9E%E8%B4%A8%E6%80%A7%E5%86%8D%E5%B9%B3%E8%A1%A1",
+        "published_at": "2026-12-11T16:09:08+00:00",
         "source": "RFI",
         "via": "RFI",
         "category": "金融",
         "cached": false
       }
     ],
-    "last_success": "2026-12-11T10:55:19.441704+00:00"
+    "last_success": "2026-12-12T03:55:57.790153+00:00"
   },
   "DW中文": {
-    "items": [
-      {
-        "title": "政治抑郁像「鼻炎」如影随形：专访中国纪录片导演周子杰",
-        "link": "https://www.dw.com/zh/政治抑鬱像「鼻炎」如影隨形：專訪中國紀錄片導演周子杰/a-80197391?maca=chi-rss-chi-all-1127-rdf",
-        "published_at": "2026-12-11T09:53:00+00:00",
-        "source": "DW",
-        "via": "DW",
-        "category": "全球",
-        "cached": false
-      },
-      {
-        "title": "加迪·艾森科特：从将军到以色列总理",
-        "link": "https://www.dw.com/zh/加迪·艾森科特：从将军到以色列总理/a-80162033?maca=chi-rss-chi-all-1127-rdf",
-        "published_at": "2026-12-11T09:00:00+00:00",
-        "source": "DW",
-        "via": "DW",
-        "category": "全球",
-        "cached": false
-      },
-      {
-        "title": "专访成蕾：我不能让中国监狱的故事没人知道",
-        "link": "https://www.dw.com/zh/專訪成蕾：我不能讓中國監獄的故事沒人知道/a-80186090?maca=chi-rss-chi-all-1127-rdf",
-        "published_at": "2026-12-11T03:29:00+00:00",
-        "source": "DW",
-        "via": "DW",
-        "category": "全球",
-        "cached": false
-      }
-    ],
-    "last_success": "2026-12-11T10:55:19.441704+00:00"
+    "items": [],
+    "last_success": "2026-12-12T03:55:57.790153+00:00"
   },
   "中央社国际": {
     "items": [
       {
-        "title": "日本爆红猕猴宝宝Panchi病逝 抱著红毛猩猩玩偶成绝响",
-        "link": "https://www.cna.com.tw/news/aopl/202612110186.aspx",
-        "published_at": "2026-12-11T09:14:39+00:00",
+        "title": "密尔瓦基清真寺枪击2死1伤 网传犯嫌直播画面、警方称令人不安",
+        "link": "https://www.cna.com.tw/news/aopl/202612120033.aspx",
+        "published_at": "2026-12-12T02:30:03+00:00",
         "source": "中央社",
         "via": "中央社",
         "category": "全球",
         "cached": false
       },
       {
-        "title": "路透：遭控涉谍中国机构 资助欧美多地敏感技术研究",
-        "link": "https://www.cna.com.tw/news/aopl/202612110179.aspx",
-        "published_at": "2026-12-11T08:41:24+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "全球",
-        "cached": false
-      },
-      {
-        "title": "英国10月经济意外零成长 AI热潮助力恐消退",
-        "link": "https://www.cna.com.tw/news/aopl/202612110175.aspx",
-        "published_at": "2026-12-11T08:33:15+00:00",
+        "title": "印度总理莫迪逾10年首访加拿大 盼敲定贸易协定",
+        "link": "https://www.cna.com.tw/news/aopl/202612120024.aspx",
+        "published_at": "2026-12-12T01:44:43+00:00",
         "source": "中央社",
         "via": "中央社",
         "category": "金融",
         "cached": false
       },
       {
-        "title": "资料中心持续发展 德州2032年电力需求估增2倍",
-        "link": "https://www.cna.com.tw/news/aopl/202612110166.aspx",
-        "published_at": "2026-12-11T08:08:56+00:00",
+        "title": "美参院推进政府拨款法案 夏令时间争议恐延误表决",
+        "link": "https://www.cna.com.tw/news/aopl/202612120023.aspx",
+        "published_at": "2026-12-12T01:36:41+00:00",
         "source": "中央社",
         "via": "中央社",
         "category": "全球",
         "cached": false
       },
       {
-        "title": "日本北海道部署长程飞弹 恐加剧与莫斯科紧张情势",
-        "link": "https://www.cna.com.tw/news/aopl/202612110155.aspx",
-        "published_at": "2026-12-11T07:25:32+00:00",
+        "title": "创作歌手桃子A1J登越南国家体育场 用歌声唱出台越认同",
+        "link": "https://www.cna.com.tw/news/amov/202612120021.aspx",
+        "published_at": "2026-12-12T01:26:37+00:00",
         "source": "中央社",
         "via": "中央社",
         "category": "全球",
         "cached": false
       },
       {
-        "title": "新云端业者Nscale资金吃紧 西维吉尼亚州资料中心停工",
-        "link": "https://www.cna.com.tw/news/aopl/202612110148.aspx",
-        "published_at": "2026-12-11T07:10:17+00:00",
+        "title": "从加萨战地记者走进埃及援助学校 张翠容力行生命彼此滋养才丰盛【专访】",
+        "link": "https://www.cna.com.tw/news/aopl/202612120018.aspx",
+        "published_at": "2026-12-12T01:08:30+00:00",
         "source": "中央社",
         "via": "中央社",
         "category": "全球",
         "cached": false
       },
       {
-        "title": "华裔厨师梁杰财遇袭身亡案 市府律师要求延后审理15岁少女",
-        "link": "https://www.cna.com.tw/news/aopl/202612110137.aspx",
-        "published_at": "2026-12-11T06:35:54+00:00",
+        "title": "卢比欧：美中领袖对话无负面之处 不代表双方没有分歧",
+        "link": "https://www.cna.com.tw/news/aopl/202612120014.aspx",
+        "published_at": "2026-12-12T00:31:21+00:00",
         "source": "中央社",
         "via": "中央社",
         "category": "全球",
         "cached": false
       },
       {
-        "title": "川普获颁FBI荣誉特别探员头衔 英媒大酸：34项重罪非阻碍",
-        "link": "https://www.cna.com.tw/news/aopl/202612110133.aspx",
-        "published_at": "2026-12-11T06:31:45+00:00",
+        "title": "洛杉矶华人团体悼念梁杰财 要求群众勿煽动族群对立",
+        "link": "https://www.cna.com.tw/news/aopl/202612120013.aspx",
+        "published_at": "2026-12-12T00:05:18+00:00",
         "source": "中央社",
         "via": "中央社",
         "category": "全球",
         "cached": false
       },
       {
-        "title": "美军参观珠海航展 太平洋司令部：中国先进武器形成挑战",
-        "link": "https://www.cna.com.tw/news/aopl/202612110125.aspx",
-        "published_at": "2026-12-11T06:08:28+00:00",
+        "title": "密尔瓦基清真寺枪案19岁犯嫌身亡 警称锁定穆斯林攻击",
+        "link": "https://www.cna.com.tw/news/aopl/202612120012.aspx",
+        "published_at": "2026-12-11T23:55:16+00:00",
         "source": "中央社",
         "via": "中央社",
         "category": "全球",
         "cached": false
       },
       {
-        "title": "泰国总理阿努廷挺过不信任案 执政联盟展现国会优势",
-        "link": "https://www.cna.com.tw/news/aopl/202612110123.aspx",
-        "published_at": "2026-12-11T06:04:24+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "全球",
-        "cached": false
-      },
-      {
-        "title": "艾森科特从步兵走向总理大位 如何领导以色列联合政府成关键",
-        "link": "https://www.cna.com.tw/news/aopl/202612110112.aspx",
-        "published_at": "2026-12-11T05:31:58+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "全球",
-        "cached": false
-      },
-      {
-        "title": "接棒裴洛西 威善高：AI监管优先、严管高阶晶片出口",
-        "link": "https://www.cna.com.tw/news/aopl/202612110110.aspx",
-        "published_at": "2026-12-11T05:22:53+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "全球",
-        "cached": false
-      },
-      {
-        "title": "泰国总理阿努廷挺过不信任投票 499席中获346票支持",
-        "link": "https://www.cna.com.tw/news/aopl/202612110095.aspx",
-        "published_at": "2026-12-11T04:27:19+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "全球",
-        "cached": false
-      },
-      {
-        "title": "分析：以色列新政府根基难稳 尼坦雅胡料卷土重来",
-        "link": "https://www.cna.com.tw/news/aopl/202612110091.aspx",
-        "published_at": "2026-12-11T04:15:10+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "全球",
-        "cached": false
-      },
-      {
-        "title": "梅根父亲马克尔出庭 否认持有儿少性虐影像",
-        "link": "https://www.cna.com.tw/news/aopl/202612110090.aspx",
-        "published_at": "2026-12-11T04:14:08+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "全球",
-        "cached": false
-      },
-      {
-        "title": "传查出中国程式码 美空军限制旗舰软体平台存取",
-        "link": "https://www.cna.com.tw/news/aopl/202612110076.aspx",
-        "published_at": "2026-12-11T03:39:38+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "全球",
-        "cached": false
-      },
-      {
-        "title": "尼坦雅胡鹰派路线惹议 卸任以色列总理后前途未卜",
-        "link": "https://www.cna.com.tw/news/aopl/202612110075.aspx",
-        "published_at": "2026-12-11T03:28:36+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "全球",
-        "cached": false
-      },
-      {
-        "title": "AI加剧网路攻击威胁 澳洲政府忧经济受冲击",
-        "link": "https://www.cna.com.tw/news/aopl/202612110060.aspx",
-        "published_at": "2026-12-11T03:09:05+00:00",
+        "title": "欧盟对俄第22轮制裁达共识 涉金融、军事与运动员",
+        "link": "https://www.cna.com.tw/news/aopl/202612120011.aspx",
+        "published_at": "2026-12-11T23:32:14+00:00",
         "source": "中央社",
         "via": "中央社",
         "category": "金融",
         "cached": false
       },
       {
-        "title": "艾森科特接任以色列总理 对美及中东政策走向受瞩目",
-        "link": "https://www.cna.com.tw/news/aopl/202612110056.aspx",
-        "published_at": "2026-12-11T02:55:56+00:00",
+        "title": "美国密尔瓦基市伊斯兰中心传枪击 媒体：1死1伤",
+        "link": "https://www.cna.com.tw/news/aopl/202612120008.aspx",
+        "published_at": "2026-12-11T21:28:03+00:00",
         "source": "中央社",
         "via": "中央社",
         "category": "全球",
         "cached": false
       },
       {
-        "title": "艾森科特拉下尼坦雅胡成以色列总理 矢言修复国际形象",
-        "link": "https://www.cna.com.tw/news/aopl/202612110055.aspx",
-        "published_at": "2026-12-11T02:55:54+00:00",
+        "title": "川普称普丁同意新年假期俄乌停火 敲定新一波换俘3404人",
+        "link": "https://www.cna.com.tw/news/aopl/202612120005.aspx",
+        "published_at": "2026-12-11T19:04:55+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "俄罗斯核设施爆炸后 美核辐射侦测机飞近俄北部军事管制区",
+        "link": "https://www.cna.com.tw/news/aopl/202612120004.aspx",
+        "published_at": "2026-12-11T18:39:52+00:00",
         "source": "中央社",
         "via": "中央社",
         "category": "全球",
         "cached": false
       }
     ],
-    "last_success": "2026-12-11T10:55:19.441704+00:00"
+    "last_success": "2026-12-12T03:55:57.790153+00:00"
   },
   "中央社财经": {
     "items": [
       {
-        "title": "Garmin全球制造基地多元化 台湾担纲核心产值占9成",
-        "link": "https://www.cna.com.tw/news/afe/202612110221.aspx",
-        "published_at": "2026-12-11T09:57:55+00:00",
+        "title": "历史记忆化为AI养分 档案局拚明年1亿词元丰富在地语料",
+        "link": "https://www.cna.com.tw/news/afe/202612120017.aspx",
+        "published_at": "2026-12-12T01:05:28+00:00",
         "source": "中央社",
         "via": "中央社",
         "category": "金融",
         "cached": false
       },
       {
-        "title": "交投逐步降温 11月证交税连5个月月减、仍创同月最高",
-        "link": "https://www.cna.com.tw/news/afe/202612110220.aspx",
-        "published_at": "2026-12-11T09:57:53+00:00",
+        "title": "国家档案馆明年上新菜 运动特展、半导体行动展接力登场",
+        "link": "https://www.cna.com.tw/news/afe/202612120016.aspx",
+        "published_at": "2026-12-12T00:40:25+00:00",
         "source": "中央社",
         "via": "中央社",
         "category": "金融",
         "cached": false
       },
       {
-        "title": "以色列换总理牵动伊朗战局 国际油价重挫近5%",
-        "link": "https://www.cna.com.tw/news/aopl/202612110216.aspx",
-        "published_at": "2026-12-11T09:52:45+00:00",
+        "title": "科技股跌深反弹 美股多数收红",
+        "link": "https://www.cna.com.tw/news/afe/202612120010.aspx",
+        "published_at": "2026-12-11T22:23:08+00:00",
         "source": "中央社",
         "via": "中央社",
         "category": "金融",
         "cached": false
       },
       {
-        "title": "AI泡沫化？纬创：未来1、2年在台湾投资比美国多",
-        "link": "https://www.cna.com.tw/news/afe/202612110214.aspx",
-        "published_at": "2026-12-11T09:51:40+00:00",
+        "title": "市场交易清淡 油价跌至8月初以来最低",
+        "link": "https://www.cna.com.tw/news/afe/202612120009.aspx",
+        "published_at": "2026-12-11T22:11:06+00:00",
         "source": "中央社",
         "via": "中央社",
         "category": "金融",
         "cached": false
       },
       {
-        "title": "股汇双杀台股重挫2千点 新台币收33.096元逾半个月低点",
-        "link": "https://www.cna.com.tw/news/afe/202612110213.aspx",
-        "published_at": "2026-12-11T09:48:38+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "金融",
-        "cached": false
-      },
-      {
-        "title": "前11月总税收创同期高 财部估全年中央税收恐短征500亿",
-        "link": "https://www.cna.com.tw/news/afe/202612110210.aspx",
-        "published_at": "2026-12-11T09:41:32+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "金融",
-        "cached": false
-      },
-      {
-        "title": "阳明：农历年前运价有撑 关注新船运力苏伊士运河复航效应",
-        "link": "https://www.cna.com.tw/news/afe/202612110206.aspx",
-        "published_at": "2026-12-11T09:26:21+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "金融",
-        "cached": false
-      },
-      {
-        "title": "受惠AI需求 上市公司11月总营收6.35兆年增51%",
-        "link": "https://www.cna.com.tw/news/afe/202612110205.aspx",
-        "published_at": "2026-12-11T09:26:19+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "金融",
-        "cached": false
-      },
-      {
-        "title": "AI疑虑升温拖累科技股下跌 亚股收盘尽墨",
-        "link": "https://www.cna.com.tw/news/afe/202612110185.aspx",
-        "published_at": "2026-12-11T09:10:37+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "金融",
-        "cached": false
-      },
-      {
-        "title": "台化南亚结盟富邦砸300亿建AIDC 预计2027年底供水电",
-        "link": "https://www.cna.com.tw/news/afe/202612110178.aspx",
-        "published_at": "2026-12-11T08:40:22+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "金融",
-        "cached": false
-      },
-      {
-        "title": "AI带动工厂营收创新高 去年达24.3兆元年增11%",
-        "link": "https://www.cna.com.tw/news/afe/202612110177.aspx",
-        "published_at": "2026-12-11T08:38:20+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "金融",
-        "cached": false
-      },
-      {
-        "title": "润泰新简沧圳估明年房市持平 产品呈K型分化",
-        "link": "https://www.cna.com.tw/news/afe/202612110176.aspx",
-        "published_at": "2026-12-11T08:35:18+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "金融",
-        "cached": false
-      },
-      {
-        "title": "英国10月经济意外零成长 AI热潮助力恐消退",
-        "link": "https://www.cna.com.tw/news/aopl/202612110175.aspx",
-        "published_at": "2026-12-11T08:33:15+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "金融",
-        "cached": false
-      },
-      {
-        "title": "智慧手机2027年平均单价估创新高 出货跌破10亿支",
-        "link": "https://www.cna.com.tw/news/afe/202612110172.aspx",
-        "published_at": "2026-12-11T08:26:09+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "金融",
-        "cached": false
-      },
-      {
-        "title": "11月总税收3605亿年增23.1% 证交税511亿连16红",
-        "link": "https://www.cna.com.tw/news/afe/202612110168.aspx",
-        "published_at": "2026-12-11T08:16:00+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "金融",
-        "cached": false
-      },
-      {
-        "title": "资料中心持续发展 德州2032年电力需求估增2倍",
-        "link": "https://www.cna.com.tw/news/aopl/202612110166.aspx",
-        "published_at": "2026-12-11T08:08:56+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "金融",
-        "cached": false
-      },
-      {
-        "title": "新台币贬8.8分 收33.096元",
-        "link": "https://www.cna.com.tw/news/afe/202612110165.aspx",
-        "published_at": "2026-12-11T08:06:54+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "金融",
-        "cached": false
-      },
-      {
-        "title": "星宇航空：明年首季订位年增4成 长程开3到5个航线",
-        "link": "https://www.cna.com.tw/news/afe/202612110159.aspx",
-        "published_at": "2026-12-11T07:43:41+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "金融",
-        "cached": false
-      },
-      {
-        "title": "AI融资疑虑与Fed放鹰 日股泻逾2000点韩股重挫5%以上",
-        "link": "https://www.cna.com.tw/news/afe/202612110152.aspx",
-        "published_at": "2026-12-11T07:17:26+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "金融",
-        "cached": false
-      },
-      {
-        "title": "三大法人卖超台股707.89亿元",
-        "link": "https://www.cna.com.tw/news/afe/202612110151.aspx",
-        "published_at": "2026-12-11T07:17:24+00:00",
+        "title": "英国经济成长停滞 欧股承压收黑",
+        "link": "https://www.cna.com.tw/news/afe/202612120002.aspx",
+        "published_at": "2026-12-11T17:19:47+00:00",
         "source": "中央社",
         "via": "中央社",
         "category": "金融",
         "cached": false
       }
     ],
-    "last_success": "2026-12-11T10:55:19.441704+00:00"
+    "last_success": "2026-12-12T03:55:57.790153+00:00"
   },
   "中央社科技": {
     "items": [
       {
-        "title": "澳洲大学开发新字型 阻AI爬虫自动撷取文字",
-        "link": "https://www.cna.com.tw/news/ait/202612110162.aspx",
-        "published_at": "2026-12-11T07:50:47+00:00",
+        "title": "美国马里兰州失业保险系统遭网攻 州长宣布进入紧急状态",
+        "link": "https://www.cna.com.tw/news/ait/202612120020.aspx",
+        "published_at": "2026-12-12T01:16:34+00:00",
         "source": "中央社",
         "via": "中央社",
         "category": "科技",
         "cached": false
       },
       {
-        "title": "Anthropic研究：AI两年内恐在多数认知领域超越人类",
-        "link": "https://www.cna.com.tw/news/ait/202612110101.aspx",
-        "published_at": "2026-12-11T04:39:32+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "科技",
-        "cached": false
-      },
-      {
-        "title": "Anthropic示警自动化研发风险 批科技巨头不懂AI本质",
-        "link": "https://www.cna.com.tw/news/ait/202612110085.aspx",
-        "published_at": "2026-12-11T04:01:58+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "科技",
-        "cached": false
-      },
-      {
-        "title": "德州电网营运商审查后 取消18项资料中心专案资格",
-        "link": "https://www.cna.com.tw/news/ait/202612110046.aspx",
-        "published_at": "2026-12-11T02:16:34+00:00",
+        "title": "AI恐威胁数位加密防线 OpenAI推新模型并强化安全性",
+        "link": "https://www.cna.com.tw/news/ait/202612120007.aspx",
+        "published_at": "2026-12-11T20:29:00+00:00",
         "source": "中央社",
         "via": "中央社",
         "category": "科技",
         "cached": false
       }
     ],
-    "last_success": "2026-12-11T10:55:19.441704+00:00"
+    "last_success": "2026-12-12T03:55:57.790153+00:00"
   },
   "中央社健康": {
     "items": [],
-    "last_success": "2026-12-11T10:55:19.441704+00:00"
+    "last_success": "2026-12-12T03:55:57.790153+00:00"
   },
   "联合国健康": {
     "items": [],
-    "last_success": "2026-12-11T10:55:19.441704+00:00"
+    "last_success": "2026-12-12T03:55:57.790153+00:00"
   },
   "Bing中文国际": {
-    "items": [
-      {
-        "title": "Muse登陆台湾香港：AI代理能做什么？风险怎么防？",
-        "link": "https://www.bbc.com/zhongwen/articles/cq702yd3896yo/simp",
-        "published_at": "2026-12-11T02:07:00+00:00",
-        "source": "BBC",
-        "via": "Bing News",
-        "category": "全球",
-        "cached": false
-      },
-      {
-        "title": "“在街上不要说中文”：东京推人落轨案后，在日华人夹在悲伤与 ...",
-        "link": "https://www.bbc.com/zhongwen/articles/cvy0e62kd857o/simp",
-        "published_at": "2026-12-11T01:01:00+00:00",
-        "source": "BBC",
-        "via": "Bing News",
-        "category": "全球",
-        "cached": false
-      },
-      {
-        "title": "中央经济工作会议定调2027：就业跃升为最大关切，二十一大前把 ...",
-        "link": "https://www.bbc.com/zhongwen/articles/ckdd1lq9953ro/simp",
-        "published_at": "2026-12-10T23:29:00+00:00",
-        "source": "BBC",
-        "via": "Bing News",
-        "category": "金融",
-        "cached": false
-      },
-      {
-        "title": "奥斯威辛幸存者吉内特·科林卡逝世 终年101岁",
-        "link": "https://www.bbc.com/zhongwen/articles/c51k9yyzg7yjo/simp",
-        "published_at": "2026-12-10T16:00:00+00:00",
-        "source": "BBC",
-        "via": "Bing News",
-        "category": "全球",
-        "cached": false
-      },
-      {
-        "title": "特朗普称曾就梁杰财案致电习近平 市长曼达尼就回应迟缓致歉",
-        "link": "https://www.bbc.com/zhongwen/articles/cmz7458q9z0qo/simp",
-        "published_at": "2026-12-10T16:00:00+00:00",
-        "source": "BBC",
-        "via": "Bing News",
-        "category": "全球",
-        "cached": false
-      },
-      {
-        "title": "艾森科特成为以色列新总理，将如何改变这个国家？",
-        "link": "https://www.bbc.com/zhongwen/articles/cwp83ldeym1xo/simp",
-        "published_at": "2026-12-10T16:00:00+00:00",
-        "source": "BBC",
-        "via": "Bing News",
-        "category": "全球",
-        "cached": false
-      }
-    ],
-    "last_success": "2026-12-11T10:55:19.441704+00:00"
+    "items": [],
+    "last_success": "2026-12-12T03:55:57.790153+00:00"
   }
 }
