@@ -1,10 +1,101 @@
 {
   "BBC中文": {
-    "items": [],
-    "last_success": "2026-12-12T19:17:17.478711+00:00"
+    "items": [
+      {
+        "title": "中国汽车正在全球取代日本车吗？相似的剧本，迥异的时代",
+        "link": "https://www.bbc.com/zhongwen/articles/cvn0d7n64djwo/trad?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-13T05:02:29+00:00",
+        "source": "BBC",
+        "via": "BBC",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "美国多地举行悼念集会，遇害厨师梁杰财的家人呼吁团结",
+        "link": "https://www.bbc.com/zhongwen/articles/c60md77jgkwlo/trad?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-13T03:35:22+00:00",
+        "source": "BBC",
+        "via": "BBC",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "习近平赴美出席G20峰会：接机规格、贸易、AI、能源等四大看点",
+        "link": "https://www.bbc.com/zhongwen/articles/cqevrm89mlyro/trad?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-13T03:08:13+00:00",
+        "source": "BBC",
+        "via": "BBC",
+        "category": "科技",
+        "cached": false
+      }
+    ],
+    "last_success": "2026-12-13T08:00:22.468166+00:00"
   },
   "RFI中文": {
     "items": [
+      {
+        "title": "新上任的以色列国防部长和外交部长积极与美国互动，期待深化盟友关系",
+        "link": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261212-%E6%96%B0%E4%B8%8A%E4%BB%BB%E7%9A%84%E4%BB%A5%E8%89%B2%E5%88%97%E5%9B%BD%E9%98%B2%E9%83%A8%E9%95%BF%E5%92%8C%E5%A4%96%E4%BA%A4%E9%83%A8%E9%95%BF%E7%A7%AF%E6%9E%81%E4%B8%8E%E7%BE%8E%E5%9B%BD%E4%BA%92%E5%8A%A8%EF%BC%8C%E6%9C%9F%E5%BE%85%E6%B7%B1%E5%8C%96%E7%9B%9F%E5%8F%8B%E5%85%B3%E7%B3%BB",
+        "published_at": "2026-12-12T23:31:55+00:00",
+        "source": "RFI",
+        "via": "RFI",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "加印外交回暖 卡尼与莫迪会晤寻求新合作",
+        "link": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261212-%E5%8A%A0%E5%8D%B0%E5%A4%96%E4%BA%A4%E5%9B%9E%E6%9A%96-%E5%8D%A1%E5%B0%BC%E4%B8%8E%E8%8E%AB%E8%BF%AA%E4%BC%9A%E6%99%A4%E5%AF%BB%E6%B1%82%E6%96%B0%E5%90%88%E4%BD%9C",
+        "published_at": "2026-12-12T21:38:38+00:00",
+        "source": "RFI",
+        "via": "RFI",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "法国多个政府部门遭黑客入侵",
+        "link": "https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261212-%E6%B3%95%E5%9B%BD%E5%A4%9A%E4%B8%AA%E6%94%BF%E5%BA%9C%E9%83%A8%E9%97%A8%E9%81%AD%E9%BB%91%E5%AE%A2%E5%85%A5%E4%BE%B5",
+        "published_at": "2026-12-12T20:46:17+00:00",
+        "source": "RFI",
+        "via": "RFI",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "全美爆发声援纽约华裔厨师梁杰财游行",
+        "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261212-%E5%85%A8%E7%BE%8E%E7%88%86%E5%8F%91%E5%A3%B0%E6%8F%B4%E7%BA%BD%E7%BA%A6%E5%8D%8E%E8%A3%94%E5%8E%A8%E5%B8%88%E6%A2%81%E6%9D%B0%E8%B4%A2%E6%B8%B8%E8%A1%8C",
+        "published_at": "2026-12-12T20:44:24+00:00",
+        "source": "RFI",
+        "via": "RFI",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "比利时首相德韦弗辞职 执政联盟预算谈判破裂",
+        "link": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261212-%E6%AF%94%E5%88%A9%E6%97%B6%E9%A6%96%E7%9B%B8%E5%BE%B7%E9%9F%A6%E5%BC%97%E8%BE%9E%E8%81%8C-%E6%89%A7%E6%94%BF%E8%81%94%E7%9B%9F%E9%A2%84%E7%AE%97%E8%B0%88%E5%88%A4%E7%A0%B4%E8%A3%82",
+        "published_at": "2026-12-12T20:23:30+00:00",
+        "source": "RFI",
+        "via": "RFI",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "尼日利亚总统候选人阿布巴卡尔 竞选期间遇袭",
+        "link": "https://www.rfi.fr/cn/%E9%9D%9E%E6%B4%B2/20261212-%E5%B0%BC%E6%97%A5%E5%88%A9%E4%BA%9A%E6%80%BB%E7%BB%9F%E5%80%99%E9%80%89%E4%BA%BA%E9%98%BF%E5%B8%83%E5%B7%B4%E5%8D%A1%E5%B0%94-%E7%AB%9E%E9%80%89%E6%9C%9F%E9%97%B4%E9%81%87%E8%A2%AD",
+        "published_at": "2026-12-12T20:18:08+00:00",
+        "source": "RFI",
+        "via": "RFI",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "德国电视一台：德国总理的宝座开始摇晃",
+        "link": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261212-%E5%BE%B7%E5%9B%BD%E7%94%B5%E8%A7%86%E4%B8%80%E5%8F%B0-%E5%BE%B7%E5%9B%BD%E6%80%BB%E7%90%86%E7%9A%84%E5%AE%9D%E5%BA%A7%E5%BC%80%E5%A7%8B%E6%91%87%E6%99%83",
+        "published_at": "2026-12-12T20:04:40+00:00",
+        "source": "RFI",
+        "via": "RFI",
+        "category": "全球",
+        "cached": false
+      },
       {
         "title": "纽约华裔厨师遇害 网络募款突破1200万美元",
         "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261212-%E7%BA%BD%E7%BA%A6%E5%8D%8E%E8%A3%94%E5%8E%A8%E5%B8%88%E9%81%87%E5%AE%B3-%E7%BD%91%E7%BB%9C%E5%8B%9F%E6%AC%BE%E7%AA%81%E7%A0%B41200%E4%B8%87%E7%BE%8E%E5%85%83",
@@ -24,62 +115,318 @@
         "cached": false
       }
     ],
-    "last_success": "2026-12-12T19:17:17.478711+00:00"
+    "last_success": "2026-12-13T08:00:22.468166+00:00"
   },
   "DW中文": {
     "items": [],
-    "last_success": "2026-12-12T19:17:17.478711+00:00"
+    "last_success": "2026-12-13T08:00:22.468166+00:00"
   },
   "中央社国际": {
     "items": [
       {
-        "title": "川习G20双边会 美官员：盘点现有贸易协议不预期有重大宣布",
-        "link": "https://www.cna.com.tw/news/aopl/202612130004.aspx",
-        "published_at": "2026-12-12T17:57:14+00:00",
+        "title": "涉杀害梁杰财少年屡有暴力纪录 10岁曾持刀恐吓同学校方未报警",
+        "link": "https://www.cna.com.tw/news/aopl/202612130090.aspx",
+        "published_at": "2026-12-13T06:42:31+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "川普：中国移民厨师梁杰财家属已抵美 18日出席告别式",
+        "link": "https://www.cna.com.tw/news/aopl/202612130084.aspx",
+        "published_at": "2026-12-13T05:56:18+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "美军航舰华盛顿号结束中东任务 返抵日本母港",
+        "link": "https://www.cna.com.tw/news/aopl/202612130083.aspx",
+        "published_at": "2026-12-13T05:56:16+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "爱尔兰摄影师记录东南亚30年 反思镜头伦理难题",
+        "link": "https://www.cna.com.tw/news/aopl/202612130081.aspx",
+        "published_at": "2026-12-13T05:52:11+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "美清真寺枪案现场爆冲突 右翼分子朗恩等5人被捕",
+        "link": "https://www.cna.com.tw/news/aopl/202612130078.aspx",
+        "published_at": "2026-12-13T05:27:05+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "欧洲央行料将第3度升息 通膨压力与高层人事交接受瞩目",
+        "link": "https://www.cna.com.tw/news/aopl/202612130072.aspx",
+        "published_at": "2026-12-13T04:49:49+00:00",
         "source": "中央社",
         "via": "中央社",
         "category": "金融",
         "cached": false
       },
       {
-        "title": "加萨孕妇空袭中丧生 医师紧急剖腹救出男婴",
-        "link": "https://www.cna.com.tw/news/aopl/202612130003.aspx",
-        "published_at": "2026-12-12T17:35:11+00:00",
+        "title": "G20峰会川习将共进晚餐 席间恐难有重大突破",
+        "link": "https://www.cna.com.tw/news/aopl/202612130068.aspx",
+        "published_at": "2026-12-13T04:31:41+00:00",
         "source": "中央社",
         "via": "中央社",
         "category": "全球",
         "cached": false
       },
       {
-        "title": "北韩批日本扩大先制打击能力 拟锁定长程武器基地",
-        "link": "https://www.cna.com.tw/news/aopl/202612130002.aspx",
-        "published_at": "2026-12-12T17:01:08+00:00",
+        "title": "不愿悲剧撕裂族群 旧金山非裔市民声援梁杰财",
+        "link": "https://www.cna.com.tw/news/aopl/202612130064.aspx",
+        "published_at": "2026-12-13T04:10:32+00:00",
         "source": "中央社",
         "via": "中央社",
         "category": "全球",
         "cached": false
+      },
+      {
+        "title": "古巴局势受关注 川普：暂无计划采取军事行动",
+        "link": "https://www.cna.com.tw/news/aopl/202612130063.aspx",
+        "published_at": "2026-12-13T04:05:30+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "尼加拉瓜总统奥蒂嘉住院 消息人士：病情严重",
+        "link": "https://www.cna.com.tw/news/aopl/202612130060.aspx",
+        "published_at": "2026-12-13T03:56:23+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "川习拟G20峰会场边会晤 美中力求延长贸易休战、稳定2027局势",
+        "link": "https://www.cna.com.tw/news/aopl/202612130057.aspx",
+        "published_at": "2026-12-13T03:43:17+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "数千人齐聚特拉维夫 力挺与反对以色列新政府集会同日登场",
+        "link": "https://www.cna.com.tw/news/aopl/202612130046.aspx",
+        "published_at": "2026-12-13T03:20:53+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "日人气观光列车由布院之森 将打造全新列车",
+        "link": "https://www.cna.com.tw/news/aopl/202612130044.aspx",
+        "published_at": "2026-12-13T03:07:49+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "川普称普丁将视讯参与G20 喊话俄乌战争必须停止",
+        "link": "https://www.cna.com.tw/news/aopl/202612130040.aspx",
+        "published_at": "2026-12-13T02:46:40+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "曼谷PM2.5空污恶化 市府吁公私部门提前居家办公",
+        "link": "https://www.cna.com.tw/news/aopl/202612130039.aspx",
+        "published_at": "2026-12-13T02:43:38+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "洛杉矶数千华人示威 高喊「我们都是梁杰财」",
+        "link": "https://www.cna.com.tw/news/aopl/202612130034.aspx",
+        "published_at": "2026-12-13T02:15:27+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "第三方支付商遭骇 欧洲3大廉航逾57万乘客个资外泄",
+        "link": "https://www.cna.com.tw/news/aopl/202612130033.aspx",
+        "published_at": "2026-12-13T02:13:25+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "以色列新外长试图修复与英关系 称两国须强化情谊",
+        "link": "https://www.cna.com.tw/news/aopl/202612130031.aspx",
+        "published_at": "2026-12-13T02:08:21+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "旧金山梁杰财日 台裔科技人吁亚裔打破沉默促进改变",
+        "link": "https://www.cna.com.tw/news/aopl/202612130030.aspx",
+        "published_at": "2026-12-13T01:57:18+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "川普将于G20峰会与越南签署贸易协议 美印谈判可望取得进展",
+        "link": "https://www.cna.com.tw/news/aopl/202612130023.aspx",
+        "published_at": "2026-12-13T01:39:03+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
       }
     ],
-    "last_success": "2026-12-12T19:17:17.478711+00:00"
+    "last_success": "2026-12-13T08:00:22.468166+00:00"
   },
   "中央社财经": {
-    "items": [],
-    "last_success": "2026-12-12T19:17:17.478711+00:00"
+    "items": [
+      {
+        "title": "欧洲央行料将第3度升息 通膨压力与高层人事交接受瞩目",
+        "link": "https://www.cna.com.tw/news/aopl/202612130072.aspx",
+        "published_at": "2026-12-13T04:49:49+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "学者看央行17日升息半码机率高 房市管制维持审慎基调",
+        "link": "https://www.cna.com.tw/news/afe/202612130032.aspx",
+        "published_at": "2026-12-13T02:12:23+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "美股走扬助台股反弹 法人：前波低点不宜跌破待量能回流",
+        "link": "https://www.cna.com.tw/news/afe/202612130029.aspx",
+        "published_at": "2026-12-13T01:54:16+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "特化厂晶呈扩大应用 以气体蚀刻抢攻先进封装商机",
+        "link": "https://www.cna.com.tw/news/afe/202612130028.aspx",
+        "published_at": "2026-12-13T01:48:14+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "外籍散户买台股遇隐形关卡 在台港日韩投资人点3痛点",
+        "link": "https://www.cna.com.tw/news/afe/202612130019.aspx",
+        "published_at": "2026-12-13T01:27:54+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "外国人也疯全民买股运动 在台日韩港人看台股魅力",
+        "link": "https://www.cna.com.tw/news/afe/202612130018.aspx",
+        "published_at": "2026-12-13T01:25:52+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      }
+    ],
+    "last_success": "2026-12-13T08:00:22.468166+00:00"
   },
   "中央社科技": {
-    "items": [],
-    "last_success": "2026-12-12T19:17:17.478711+00:00"
+    "items": [
+      {
+        "title": "英国资安事件频传 核能所称已控制并分阶段复原",
+        "link": "https://www.cna.com.tw/news/ait/202612130086.aspx",
+        "published_at": "2026-12-13T06:10:22+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "科技",
+        "cached": false
+      }
+    ],
+    "last_success": "2026-12-13T08:00:22.468166+00:00"
   },
   "中央社健康": {
-    "items": [],
-    "last_success": "2026-12-12T19:17:17.478711+00:00"
+    "items": [
+      {
+        "title": "「Taiwan」登世界卫生组织文件 年轻病友协会倡议获采纳",
+        "link": "https://www.cna.com.tw/news/ahel/202612130076.aspx",
+        "published_at": "2026-12-13T05:19:00+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "医疗",
+        "cached": false
+      }
+    ],
+    "last_success": "2026-12-13T08:00:22.468166+00:00"
   },
   "联合国健康": {
     "items": [],
-    "last_success": "2026-12-12T19:17:17.478711+00:00"
+    "last_success": "2026-12-13T08:00:22.468166+00:00"
   },
   "Bing中文国际": {
-    "items": [],
-    "last_success": "2026-12-12T19:17:17.478711+00:00"
+    "items": [
+      {
+        "title": "中国汽车正在全球取代日本车吗？相似的剧本，迥异的时代",
+        "link": "https://www.bbc.com/zhongwen/articles/cvn0d7n64djwo/simp",
+        "published_at": "2026-12-12T16:00:00+00:00",
+        "source": "BBC",
+        "via": "Bing News",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "习近平赴美出席G20峰会：接机规格、贸易、AI、能源等四大看点",
+        "link": "https://www.bbc.com/zhongwen/articles/cqevrm89mlyro/simp",
+        "published_at": "2026-12-12T16:00:00+00:00",
+        "source": "BBC",
+        "via": "Bing News",
+        "category": "科技",
+        "cached": false
+      },
+      {
+        "title": "美国多地举行悼念集会，遇害厨师梁杰财的家人呼吁团结",
+        "link": "https://www.bbc.com/zhongwen/articles/c60md77jgkwlo/simp",
+        "published_at": "2026-12-12T16:00:00+00:00",
+        "source": "BBC",
+        "via": "Bing News",
+        "category": "全球",
+        "cached": false
+      }
+    ],
+    "last_success": "2026-12-13T08:00:22.468166+00:00"
   }
 }
