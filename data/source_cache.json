@@ -2,6 +2,42 @@
   "BBC中文": {
     "items": [
       {
+        "title": "取缔上议院、权力下放与火车票价：英国十年计划都有哪些内容",
+        "link": "https://www.bbc.com/zhongwen/articles/c862pp11g1dwo/trad?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-18T07:45:32+00:00",
+        "source": "BBC",
+        "via": "BBC",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "美国国会通过法案禁售中国汽车至2042年",
+        "link": "https://www.bbc.com/zhongwen/articles/cm2kllw0702eo/trad?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-18T07:24:24+00:00",
+        "source": "BBC",
+        "via": "BBC",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "美国两党罕见联手推翻爱泼斯坦案否决 对特朗普意味著什么？",
+        "link": "https://www.bbc.com/zhongwen/articles/ck9q8832wzpro/trad?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-18T03:35:12+00:00",
+        "source": "BBC",
+        "via": "BBC",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "梁杰财出殡前夕 纽约法官下令释放15岁女孩",
+        "link": "https://www.bbc.com/zhongwen/articles/cvn0ddp7wpx4o/trad?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-18T02:31:07+00:00",
+        "source": "BBC",
+        "via": "BBC",
+        "category": "全球",
+        "cached": false
+      },
+      {
         "title": "中国企业为何聘请非洲年轻人打电子游戏「代跑刀」？",
         "link": "https://www.bbc.com/zhongwen/articles/c5wy44x4lep0o/trad?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-18T01:21:24+00:00",
@@ -11,10 +47,37 @@
         "cached": false
       }
     ],
-    "last_success": "2026-12-18T02:31:28.690686+00:00"
+    "last_success": "2026-12-18T08:42:15.041024+00:00"
   },
   "RFI中文": {
     "items": [
+      {
+        "title": "富士康员工涉嫌盗取英伟达芯片运往中国，公司称正配合调查",
+        "link": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261218-%E5%AF%8C%E5%A3%AB%E5%BA%B7%E5%91%98%E5%B7%A5%E6%B6%89%E5%AB%8C%E7%9B%97%E5%8F%96%E8%8B%B1%E4%BC%9F%E8%BE%BE%E8%8A%AF%E7%89%87%E8%BF%90%E5%BE%80%E4%B8%AD%E5%9B%BD%EF%BC%8C%E5%85%AC%E5%8F%B8%E7%A7%B0%E6%AD%A3%E9%85%8D%E5%90%88%E8%B0%83%E6%9F%A5",
+        "published_at": "2026-12-18T08:39:16+00:00",
+        "source": "RFI",
+        "via": "RFI",
+        "category": "科技",
+        "cached": false
+      },
+      {
+        "title": "香港引入央企「智轨」行走首个智慧集运系统 地产商夺标 料中港企业联手成趋势",
+        "link": "https://www.rfi.fr/cn/%E6%B8%AF%E6%BE%B3%E5%8F%B0/20261218-%E9%A6%99%E6%B8%AF%E5%BC%95%E5%85%A5%E5%A4%AE%E4%BC%81-%E6%99%BA%E8%BD%A8-%E8%A1%8C%E8%B5%B0%E9%A6%96%E4%B8%AA%E6%99%BA%E6%85%A7%E9%9B%86%E8%BF%90%E7%B3%BB%E7%BB%9F-%E5%9C%B0%E4%BA%A7%E5%95%86%E5%A4%BA%E6%A0%87-%E6%96%99%E4%B8%AD%E6%B8%AF%E4%BC%81%E4%B8%9A%E8%81%94%E6%89%8B%E6%88%90%E8%B6%8B%E5%8A%BF",
+        "published_at": "2026-12-18T08:21:33+00:00",
+        "source": "RFI",
+        "via": "RFI",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "摩擦升温：中国对三家在华欧企展开补贴初步调查 料包法国企业",
+        "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261218-%E6%91%A9%E6%93%A6%E5%8D%87%E6%B8%A9-%E4%B8%AD%E5%9B%BD%E5%AF%B9%E4%B8%89%E5%AE%B6%E5%9C%A8%E5%8D%8E%E6%AC%A7%E4%BC%81%E5%B1%95%E5%BC%80%E8%A1%A5%E8%B4%B4%E5%88%9D%E6%AD%A5%E8%B0%83%E6%9F%A5-%E6%96%99%E5%8C%85%E6%B3%95%E5%9B%BD%E4%BC%81%E4%B8%9A",
+        "published_at": "2026-12-18T06:26:07+00:00",
+        "source": "RFI",
+        "via": "RFI",
+        "category": "全球",
+        "cached": false
+      },
       {
         "title": "法国酝酿新法案，计划禁止15岁以下未成年人使用部分社交媒体",
         "link": "https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261217-%E6%B3%95%E5%9B%BD%E9%85%9D%E9%85%BF%E6%96%B0%E6%B3%95%E6%A1%88%EF%BC%8C%E8%AE%A1%E5%88%92%E7%A6%81%E6%AD%A215%E5%B2%81%E4%BB%A5%E4%B8%8B%E6%9C%AA%E6%88%90%E5%B9%B4%E4%BA%BA%E4%BD%BF%E7%94%A8%E9%83%A8%E5%88%86%E7%A4%BE%E4%BA%A4%E5%AA%92%E4%BD%93",
@@ -97,207 +160,444 @@
         "cached": false
       }
     ],
-    "last_success": "2026-12-18T02:31:28.690686+00:00"
+    "last_success": "2026-12-18T08:42:15.041024+00:00"
   },
   "DW中文": {
     "items": [],
-    "last_success": "2026-12-18T02:31:28.690686+00:00"
+    "last_success": "2026-12-18T08:42:15.041024+00:00"
   },
   "中央社国际": {
     "items": [
       {
-        "title": "欧洲议会通过对澳洲关系决议 强调支持台海和平稳定",
-        "link": "https://www.cna.com.tw/news/aopl/202612180023.aspx",
-        "published_at": "2026-12-18T00:47:43+00:00",
+        "title": "强劲圣婴现象发威 泰国暖冬高温飙36度",
+        "link": "https://www.cna.com.tw/news/aopl/202612180190.aspx",
+        "published_at": "2026-12-18T07:45:45+00:00",
         "source": "中央社",
         "via": "中央社",
         "category": "全球",
         "cached": false
       },
       {
-        "title": "美商务部长称黄乐很快被起诉 参院作证5大重点一次看",
-        "link": "https://www.cna.com.tw/news/aopl/202612180021.aspx",
-        "published_at": "2026-12-18T00:45:39+00:00",
+        "title": "马来西亚首相：大马每天面临网路攻击 将加强跨国合作因应",
+        "link": "https://www.cna.com.tw/news/aopl/202612180183.aspx",
+        "published_at": "2026-12-18T07:21:29+00:00",
         "source": "中央社",
         "via": "中央社",
         "category": "全球",
         "cached": false
       },
       {
-        "title": "美加军方布置耶诞老人追踪中心 延续71年传统守护孩童梦想",
-        "link": "https://www.cna.com.tw/news/aopl/202612180020.aspx",
-        "published_at": "2026-12-18T00:39:36+00:00",
+        "title": "印度煤矿场爆炸增至42死 外界忧失踪工人可能更多",
+        "link": "https://www.cna.com.tw/news/aopl/202612180180.aspx",
+        "published_at": "2026-12-18T07:16:23+00:00",
         "source": "中央社",
         "via": "中央社",
         "category": "全球",
         "cached": false
       },
       {
-        "title": "川普看好范斯卢比欧拚2028大选 称联手无人能敌",
-        "link": "https://www.cna.com.tw/news/aopl/202612180019.aspx",
-        "published_at": "2026-12-18T00:28:34+00:00",
+        "title": "菲律宾副总统萨拉遭弹劾后发声 称接受结果未向政客低头",
+        "link": "https://www.cna.com.tw/news/aopl/202612180174.aspx",
+        "published_at": "2026-12-18T07:11:10+00:00",
         "source": "中央社",
         "via": "中央社",
         "category": "全球",
         "cached": false
       },
       {
-        "title": "美国会委员会年度报告 美应回应中共跨国镇压",
-        "link": "https://www.cna.com.tw/news/aopl/202612180017.aspx",
-        "published_at": "2026-12-18T00:07:30+00:00",
+        "title": "维尔纽斯推「最慢耶诞马拉松」 邀游客放慢脚步细赏城市风情",
+        "link": "https://www.cna.com.tw/news/aopl/202612180171.aspx",
+        "published_at": "2026-12-18T07:08:04+00:00",
         "source": "中央社",
         "via": "中央社",
         "category": "全球",
         "cached": false
       },
       {
-        "title": "AI资料中心需求强劲 美光预估第2季营收优于市场预期",
-        "link": "https://www.cna.com.tw/news/aopl/202612180014.aspx",
-        "published_at": "2026-12-17T22:56:20+00:00",
+        "title": "日本自卫队员遭虐死案延烧 防相坦承3次通报全靠电邮未获充分资讯",
+        "link": "https://www.cna.com.tw/news/aopl/202612180170.aspx",
+        "published_at": "2026-12-18T07:07:02+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "黄循财重申续调查Megaspeed案 确保新加坡经商信誉",
+        "link": "https://www.cna.com.tw/news/aopl/202612180169.aspx",
+        "published_at": "2026-12-18T06:57:00+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "美国务院传潜在资安事件 部分系统下线",
+        "link": "https://www.cna.com.tw/news/aopl/202612180165.aspx",
+        "published_at": "2026-12-18T06:49:51+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "菲律宾副总统遭弹劾出局 学者：经济压力仍可牵动对中政策",
+        "link": "https://www.cna.com.tw/news/aopl/202612180156.aspx",
+        "published_at": "2026-12-18T06:23:32+00:00",
         "source": "中央社",
         "via": "中央社",
         "category": "金融",
         "cached": false
       },
       {
-        "title": "川普力挺商务部长卢特尼克 肯定参院作证强硬表现",
-        "link": "https://www.cna.com.tw/news/aopl/202612180013.aspx",
-        "published_at": "2026-12-17T22:53:18+00:00",
+        "title": "传遭川普施压离境 古巴部分政府高层向美寻求流亡",
+        "link": "https://www.cna.com.tw/news/aopl/202612180154.aspx",
+        "published_at": "2026-12-18T06:20:27+00:00",
         "source": "中央社",
         "via": "中央社",
         "category": "全球",
         "cached": false
       },
       {
-        "title": "美两院压倒性推翻川普否决 艾普斯坦档案法案过关",
-        "link": "https://www.cna.com.tw/news/aopl/202612180012.aspx",
-        "published_at": "2026-12-17T22:00:15+00:00",
+        "title": "Meta执行长祖克柏喜迎第4胎 继3千金后首度得子",
+        "link": "https://www.cna.com.tw/news/aopl/202612180152.aspx",
+        "published_at": "2026-12-18T06:15:23+00:00",
         "source": "中央社",
         "via": "中央社",
         "category": "全球",
         "cached": false
       },
       {
-        "title": "美商务部长：将发布晶片追踪新规定 防堵走私中国",
-        "link": "https://www.cna.com.tw/news/aopl/202612180009.aspx",
-        "published_at": "2026-12-17T20:52:07+00:00",
+        "title": "法国通过修法 婚姻关系中配偶无行房义务",
+        "link": "https://www.cna.com.tw/news/aopl/202612180150.aspx",
+        "published_at": "2026-12-18T06:13:19+00:00",
         "source": "中央社",
         "via": "中央社",
         "category": "全球",
         "cached": false
       },
       {
-        "title": "长鑫存储、DeepSeek未列黑名单 美商务部长归咎贸易团队",
-        "link": "https://www.cna.com.tw/news/aopl/202612180008.aspx",
-        "published_at": "2026-12-17T20:19:05+00:00",
+        "title": "美生技公司Theranos创办人霍姆斯 声请撤销诈欺判决",
+        "link": "https://www.cna.com.tw/news/aopl/202612180143.aspx",
+        "published_at": "2026-12-18T05:56:04+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "新加坡男子服役期间擅离赴乌参战 返国遭判刑3年6个月",
+        "link": "https://www.cna.com.tw/news/aopl/202612180125.aspx",
+        "published_at": "2026-12-18T05:26:25+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "分析：辉达「只租不卖」新模式 变身AI算力守门人",
+        "link": "https://www.cna.com.tw/news/aopl/202612180122.aspx",
+        "published_at": "2026-12-18T05:13:16+00:00",
         "source": "中央社",
         "via": "中央社",
         "category": "科技",
         "cached": false
       },
       {
-        "title": "英相柏南提重塑国家10年计划 上议院改革入列",
-        "link": "https://www.cna.com.tw/news/aopl/202612180007.aspx",
-        "published_at": "2026-12-17T19:56:02+00:00",
+        "title": "升息抗通膨又担忧消费疲弱 日本央行面临政策两难",
+        "link": "https://www.cna.com.tw/news/aopl/202612180112.aspx",
+        "published_at": "2026-12-18T04:40:55+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "日银升息至1.5％创31年新高 37年来首见1年升息3次",
+        "link": "https://www.cna.com.tw/news/aopl/202612180109.aspx",
+        "published_at": "2026-12-18T04:35:48+00:00",
         "source": "中央社",
         "via": "中央社",
         "category": "全球",
         "cached": false
       },
       {
-        "title": "黄仁勋婚外情涉安全风险 美商务部长：应对他进行调查",
-        "link": "https://www.cna.com.tw/news/aopl/202612180006.aspx",
-        "published_at": "2026-12-17T19:52:00+00:00",
+        "title": "美议员申报持有辉达股票逾4亿 含调查委员会成员",
+        "link": "https://www.cna.com.tw/news/aopl/202612180099.aspx",
+        "published_at": "2026-12-18T04:17:27+00:00",
         "source": "中央社",
         "via": "中央社",
         "category": "全球",
         "cached": false
       },
       {
-        "title": "美商务部长参院作证提台湾 称中国若攻台就麻烦大了",
-        "link": "https://www.cna.com.tw/news/aopl/202612180005.aspx",
-        "published_at": "2026-12-17T19:28:57+00:00",
+        "title": "菲律宾副总统遭弹劾解职 小马可仕公开接替人选挑选标准",
+        "link": "https://www.cna.com.tw/news/aopl/202612180096.aspx",
+        "published_at": "2026-12-18T04:11:20+00:00",
         "source": "中央社",
         "via": "中央社",
         "category": "全球",
         "cached": false
       },
       {
-        "title": "川普否决艾普斯坦档案公开法案 遭美众院压倒性推翻",
-        "link": "https://www.cna.com.tw/news/aopl/202612180004.aspx",
-        "published_at": "2026-12-17T18:06:54+00:00",
+        "title": "美人口成长率创历史新低 移民净移入72年来首度转负",
+        "link": "https://www.cna.com.tw/news/aopl/202612180091.aspx",
+        "published_at": "2026-12-18T04:03:09+00:00",
         "source": "中央社",
         "via": "中央社",
         "category": "全球",
         "cached": false
       }
     ],
-    "last_success": "2026-12-18T02:31:28.690686+00:00"
+    "last_success": "2026-12-18T08:42:15.041024+00:00"
   },
   "中央社财经": {
     "items": [
       {
-        "title": "美股费半飙8%、台积电ADR涨7% 台股吹响续攻号角",
-        "link": "https://www.cna.com.tw/news/afe/202612180016.aspx",
-        "published_at": "2026-12-17T23:58:27+00:00",
+        "title": "彭金隆勉励金融业者「前瞻后顾」 让全民无后顾之忧",
+        "link": "https://www.cna.com.tw/news/afe/202612180206.aspx",
+        "published_at": "2026-12-18T08:19:19+00:00",
         "source": "中央社",
         "via": "中央社",
         "category": "金融",
         "cached": false
       },
       {
-        "title": "AI资料中心需求强劲 美光预估第2季营收优于市场预期",
-        "link": "https://www.cna.com.tw/news/aopl/202612180014.aspx",
-        "published_at": "2026-12-17T22:56:20+00:00",
+        "title": "大大宽频攻AI高速连网商机 上市首日收涨",
+        "link": "https://www.cna.com.tw/news/afe/202612180205.aspx",
+        "published_at": "2026-12-18T08:18:17+00:00",
         "source": "中央社",
         "via": "中央社",
         "category": "金融",
         "cached": false
       },
       {
-        "title": "美股延续反弹走势 道琼涨逾千点、那指收高4.1%",
-        "link": "https://www.cna.com.tw/news/afe/202612180011.aspx",
-        "published_at": "2026-12-17T21:36:12+00:00",
+        "title": "辉达第3季稳居全球IC设计龙头 联发科居第5",
+        "link": "https://www.cna.com.tw/news/afe/202612180204.aspx",
+        "published_at": "2026-12-18T08:17:15+00:00",
         "source": "中央社",
         "via": "中央社",
         "category": "金融",
         "cached": false
       },
       {
-        "title": "中东油轮遇袭加剧供应疑虑 国际油价续涨",
-        "link": "https://www.cna.com.tw/news/afe/202612180010.aspx",
-        "published_at": "2026-12-17T21:01:10+00:00",
+        "title": "投资台湾再添2家 达迈科技投资9.5亿元升级厂房",
+        "link": "https://www.cna.com.tw/news/afe/202612180201.aspx",
+        "published_at": "2026-12-18T08:11:08+00:00",
         "source": "中央社",
         "via": "中央社",
         "category": "金融",
         "cached": false
       },
       {
-        "title": "欧洲央行如预期升息、英国意外按兵不动 欧股收高",
-        "link": "https://www.cna.com.tw/news/afe/202612180002.aspx",
-        "published_at": "2026-12-17T17:44:49+00:00",
+        "title": "新台币升1.5分 收33.105元",
+        "link": "https://www.cna.com.tw/news/afe/202612180199.aspx",
+        "published_at": "2026-12-18T08:05:04+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "资安事件频传 银行赶补漏洞因应简讯OTP退场",
+        "link": "https://www.cna.com.tw/news/afe/202612180188.aspx",
+        "published_at": "2026-12-18T07:34:40+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "台船携手美国HavocAI 无人艇「铠戈」亮相",
+        "link": "https://www.cna.com.tw/news/afe/202612180186.aspx",
+        "published_at": "2026-12-18T07:30:36+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "通宝半导体送件申请创新板上市 今年第11家",
+        "link": "https://www.cna.com.tw/news/afe/202612180185.aspx",
+        "published_at": "2026-12-18T07:23:34+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "日本央行如预期升息 日股守住涨幅收高",
+        "link": "https://www.cna.com.tw/news/afe/202612180178.aspx",
+        "published_at": "2026-12-18T07:14:19+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "美国商会2027年度理事长 SEMI全球行销长曹世纶接任",
+        "link": "https://www.cna.com.tw/news/afe/202612180177.aspx",
+        "published_at": "2026-12-18T07:14:17+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "三大法人买超台股205.01亿元",
+        "link": "https://www.cna.com.tw/news/afe/202612180173.aspx",
+        "published_at": "2026-12-18T07:10:08+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "与桃园工会调解未达成协议 美光：愿持续对话",
+        "link": "https://www.cna.com.tw/news/afe/202612180167.aspx",
+        "published_at": "2026-12-18T06:55:55+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "南亚科新厂装机 明年资本支出预算上限冲3028亿元",
+        "link": "https://www.cna.com.tw/news/afe/202612180166.aspx",
+        "published_at": "2026-12-18T06:54:53+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "台股39000点得而复失 周线上涨1622点",
+        "link": "https://www.cna.com.tw/news/afe/202612180162.aspx",
+        "published_at": "2026-12-18T06:41:45+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "1月台股期指涨220点",
+        "link": "https://www.cna.com.tw/news/afe/202612180151.aspx",
+        "published_at": "2026-12-18T06:15:21+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "1月电子期涨 金融期跌",
+        "link": "https://www.cna.com.tw/news/afe/202612180149.aspx",
+        "published_at": "2026-12-18T06:08:16+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "标准局抽查滑板品质全合格 检验标识及中文标示各3件不符",
+        "link": "https://www.cna.com.tw/news/afe/202612180147.aspx",
+        "published_at": "2026-12-18T06:06:12+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "台股涨170.15点",
+        "link": "https://www.cna.com.tw/news/afe/202612180145.aspx",
+        "published_at": "2026-12-18T06:00:08+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "台股涨逾千点后拉回 收涨170点39000点得而复失",
+        "link": "https://www.cna.com.tw/news/afe/202612180138.aspx",
+        "published_at": "2026-12-18T05:50:53+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "美系机器人规划明年量产 上银等逾10档概念股攻涨停",
+        "link": "https://www.cna.com.tw/news/afe/202612180124.aspx",
+        "published_at": "2026-12-18T05:22:23+00:00",
         "source": "中央社",
         "via": "中央社",
         "category": "金融",
         "cached": false
       }
     ],
-    "last_success": "2026-12-18T02:31:28.690686+00:00"
+    "last_success": "2026-12-18T08:42:15.041024+00:00"
   },
   "中央社科技": {
-    "items": [],
-    "last_success": "2026-12-18T02:31:28.690686+00:00"
+    "items": [
+      {
+        "title": "路透：摩根大通拚明年7月导入后量子加密技术 因应AI威胁",
+        "link": "https://www.cna.com.tw/news/ait/202612180192.aspx",
+        "published_at": "2026-12-18T07:50:49+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "科技",
+        "cached": false
+      },
+      {
+        "title": "Anthropic提出AI生物学假说 砸1亿美元邀科学家验证",
+        "link": "https://www.cna.com.tw/news/ait/202612180153.aspx",
+        "published_at": "2026-12-18T06:20:25+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "科技",
+        "cached": false
+      },
+      {
+        "title": "Meta执行长祖克柏喜迎第4胎 继3千金后首度得子",
+        "link": "https://www.cna.com.tw/news/aopl/202612180152.aspx",
+        "published_at": "2026-12-18T06:15:23+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "科技",
+        "cached": false
+      }
+    ],
+    "last_success": "2026-12-18T08:42:15.041024+00:00"
   },
   "中央社健康": {
-    "items": [],
-    "last_success": "2026-12-18T02:31:28.690686+00:00"
+    "items": [
+      {
+        "title": "澎湖医院医疗设备再升级 体外震波碎石机启用",
+        "link": "https://www.cna.com.tw/news/ahel/202612180114.aspx",
+        "published_at": "2026-12-18T04:48:59+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "医疗",
+        "cached": false
+      }
+    ],
+    "last_success": "2026-12-18T08:42:15.041024+00:00"
   },
   "联合国健康": {
     "items": [],
-    "last_success": "2026-12-18T02:31:28.690686+00:00"
+    "last_success": "2026-12-18T08:42:15.041024+00:00"
   },
   "Bing中文国际": {
-    "items": [],
-    "last_success": "2026-12-18T02:31:28.690686+00:00"
+    "items": [
+      {
+        "title": "美国国会通过法案禁售中国汽车至2042年",
+        "link": "https://www.bbc.com/zhongwen/articles/cm2kllw0702eo/simp",
+        "published_at": "2026-12-17T23:21:00+00:00",
+        "source": "BBC",
+        "via": "Bing News",
+        "category": "全球",
+        "cached": false
+      }
+    ],
+    "last_success": "2026-12-18T08:42:15.041024+00:00"
   }
 }
