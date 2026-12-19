@@ -1,7 +1,7 @@
 {
   "BBC中文": {
     "items": [],
-    "last_success": "2026-12-19T18:16:23.570026+00:00"
+    "last_success": "2026-12-19T21:27:44.925459+00:00"
   },
   "RFI中文": {
     "items": [
@@ -15,34 +15,71 @@
         "cached": false
       }
     ],
-    "last_success": "2026-12-19T18:16:23.570026+00:00"
+    "last_success": "2026-12-19T21:27:44.925459+00:00"
   },
   "DW中文": {
     "items": [],
-    "last_success": "2026-12-19T18:16:23.570026+00:00"
+    "last_success": "2026-12-19T21:27:44.925459+00:00"
   },
   "中央社国际": {
-    "items": [],
-    "last_success": "2026-12-19T18:16:23.570026+00:00"
+    "items": [
+      {
+        "title": "古巴总统：不愿与美交战 侵略者将面临人间炼狱",
+        "link": "https://www.cna.com.tw/news/aopl/202612200005.aspx",
+        "published_at": "2026-12-19T20:33:47+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "纽时称AI拟接手部分航管工作 美FAA驳斥",
+        "link": "https://www.cna.com.tw/news/aopl/202612200004.aspx",
+        "published_at": "2026-12-19T19:57:45+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "塞尔维亚炸药工厂大爆炸 纽时：美情报指俄军情局主使",
+        "link": "https://www.cna.com.tw/news/aopl/202612200003.aspx",
+        "published_at": "2026-12-19T19:08:42+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "黑海3商船遭无人机攻击 罗马尼亚总统控俄罗斯幕后操纵",
+        "link": "https://www.cna.com.tw/news/aopl/202612200002.aspx",
+        "published_at": "2026-12-19T18:02:39+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      }
+    ],
+    "last_success": "2026-12-19T21:27:44.925459+00:00"
   },
   "中央社财经": {
     "items": [],
-    "last_success": "2026-12-19T18:16:23.570026+00:00"
+    "last_success": "2026-12-19T21:27:44.925459+00:00"
   },
   "中央社科技": {
     "items": [],
-    "last_success": "2026-12-19T18:16:23.570026+00:00"
+    "last_success": "2026-12-19T21:27:44.925459+00:00"
   },
   "中央社健康": {
     "items": [],
-    "last_success": "2026-12-19T18:16:23.570026+00:00"
+    "last_success": "2026-12-19T21:27:44.925459+00:00"
   },
   "联合国健康": {
     "items": [],
-    "last_success": "2026-12-19T18:16:23.570026+00:00"
+    "last_success": "2026-12-19T21:27:44.925459+00:00"
   },
   "Bing中文国际": {
     "items": [],
-    "last_success": "2026-12-19T18:16:23.570026+00:00"
+    "last_success": "2026-12-19T21:27:44.925459+00:00"
   }
 }
