@@ -1,7 +1,7 @@
 {
   "BBC中文": {
     "items": [],
-    "last_success": "2026-12-19T02:15:38.668863+00:00"
+    "last_success": "2026-12-19T08:00:18.580767+00:00"
   },
   "RFI中文": {
     "items": [
@@ -78,14 +78,168 @@
         "cached": false
       }
     ],
-    "last_success": "2026-12-19T02:15:38.668863+00:00"
+    "last_success": "2026-12-19T08:00:18.580767+00:00"
   },
   "DW中文": {
-    "items": [],
-    "last_success": "2026-12-19T02:15:38.668863+00:00"
+    "items": [
+      {
+        "title": "为什么这位经济学家表示德国应向东南欧学习？",
+        "link": "https://www.dw.com/zh/为什么这位经济学家表示德国应向东南欧学习？/a-80262815?maca=chi-rss-chi-all-1127-rdf",
+        "published_at": "2026-12-19T07:40:00+00:00",
+        "source": "DW",
+        "via": "DW",
+        "category": "金融",
+        "cached": false
+      }
+    ],
+    "last_success": "2026-12-19T08:00:18.580767+00:00"
   },
   "中央社国际": {
     "items": [
+      {
+        "title": "法国国会通过2027预算案 不信任案闯关失败",
+        "link": "https://www.cna.com.tw/news/aopl/202612190107.aspx",
+        "published_at": "2026-12-19T06:53:40+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "菲律宾中部海龟大量死亡 政府暂停流刺网作业",
+        "link": "https://www.cna.com.tw/news/aopl/202612190103.aspx",
+        "published_at": "2026-12-19T06:36:31+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "美政府准遣返无绿卡索马利亚难民 恐影响逾4440人",
+        "link": "https://www.cna.com.tw/news/aopl/202612190102.aspx",
+        "published_at": "2026-12-19T06:32:29+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "川普会李在明 美方著重对韩贸易逆差、驻韩美军",
+        "link": "https://www.cna.com.tw/news/aopl/202612190084.aspx",
+        "published_at": "2026-12-19T05:11:50+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "忧抢劫暴动重演 法国耶诞前部署7万警力维安",
+        "link": "https://www.cna.com.tw/news/aopl/202612190077.aspx",
+        "published_at": "2026-12-19T04:55:32+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "纽时：川普政府绕过国会 推动约70亿美元对以色列军售",
+        "link": "https://www.cna.com.tw/news/aopl/202612190075.aspx",
+        "published_at": "2026-12-19T04:48:28+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "川普称明年将安排会金正恩 盼南北韩展开对话",
+        "link": "https://www.cna.com.tw/news/aopl/202612190066.aspx",
+        "published_at": "2026-12-19T04:21:09+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "CNN：乌克兰成欧洲电话诈骗之都 政府高层涉包庇",
+        "link": "https://www.cna.com.tw/news/aopl/202612190047.aspx",
+        "published_at": "2026-12-19T03:29:28+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "美法官裁定川普政府违法 禁止在关达那摩湾拘留待遣返移民",
+        "link": "https://www.cna.com.tw/news/aopl/202612190046.aspx",
+        "published_at": "2026-12-19T03:28:26+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "美国军人押注马杜洛下台获利 电信诈欺罪名成立",
+        "link": "https://www.cna.com.tw/news/aopl/202612190044.aspx",
+        "published_at": "2026-12-19T03:20:21+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "辉达晶片输中争议 川普称商务部长与财长化解歧见",
+        "link": "https://www.cna.com.tw/news/aopl/202612190039.aspx",
+        "published_at": "2026-12-19T03:02:11+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "商长与财长为辉达风波互杠 川普召双方面谈灭火",
+        "link": "https://www.cna.com.tw/news/aopl/202612190035.aspx",
+        "published_at": "2026-12-19T02:41:02+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "纽约医保CEO命案 犯嫌曼吉昂遭判逾35年联邦徒刑",
+        "link": "https://www.cna.com.tw/news/aopl/202612190025.aspx",
+        "published_at": "2026-12-19T02:07:40+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "从包裹到生鲜药品都能送 货运自行车助布鲁塞尔物流转型",
+        "link": "https://www.cna.com.tw/news/aopl/202612190021.aspx",
+        "published_at": "2026-12-19T01:52:31+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "黄仁勋复职内情 辉达致函议员揭曾咨询美国安官员",
+        "link": "https://www.cna.com.tw/news/aopl/202612190020.aspx",
+        "published_at": "2026-12-19T01:50:29+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "川普预告古巴「戏剧性发展」2年内政权恐变天",
+        "link": "https://www.cna.com.tw/news/aopl/202612190019.aspx",
+        "published_at": "2026-12-19T01:48:27+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
       {
         "title": "CNBC：辉达要求云端业者审查「客户的客户」",
         "link": "https://www.cna.com.tw/news/aopl/202612190013.aspx",
@@ -121,39 +275,48 @@
         "via": "中央社",
         "category": "全球",
         "cached": false
-      },
-      {
-        "title": "辉达晶片走私风波扩大 Megaspeed印尼分支遭美列黑名单",
-        "link": "https://www.cna.com.tw/news/aopl/202612190006.aspx",
-        "published_at": "2026-12-18T20:10:52+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "全球",
-        "cached": false
-      },
-      {
-        "title": "纽约政要出席梁杰财告别式 民众追思要求修法",
-        "link": "https://www.cna.com.tw/news/aopl/202612190005.aspx",
-        "published_at": "2026-12-18T19:52:49+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "全球",
-        "cached": false
-      },
-      {
-        "title": "美参院通过跨党派农业法案 食品补助改革延后2年实施",
-        "link": "https://www.cna.com.tw/news/aopl/202612190004.aspx",
-        "published_at": "2026-12-18T18:34:46+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "全球",
-        "cached": false
       }
     ],
-    "last_success": "2026-12-19T02:15:38.668863+00:00"
+    "last_success": "2026-12-19T08:00:18.580767+00:00"
   },
   "中央社财经": {
     "items": [
+      {
+        "title": "台企遭列美国出口管制清单 经部：部分已被地检署起诉",
+        "link": "https://www.cna.com.tw/news/afe/202612190106.aspx",
+        "published_at": "2026-12-19T06:52:38+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "珍珠串计划打造供水韧性网 未来导入AI强化调度效率",
+        "link": "https://www.cna.com.tw/news/afe/202612190073.aspx",
+        "published_at": "2026-12-19T04:40:24+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "告别百年大旱恶梦 珍珠串挺进关键一哩拚2028年完工",
+        "link": "https://www.cna.com.tw/news/afe/202612190072.aspx",
+        "published_at": "2026-12-19T04:40:22+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "美新增47实体出口管制黑名单 台湾10企业2人入列",
+        "link": "https://www.cna.com.tw/news/afe/202612190024.aspx",
+        "published_at": "2026-12-19T02:04:38+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
       {
         "title": "辉达只租不卖防堵转运 台厂与AI云端业者影响一次看",
         "link": "https://www.cna.com.tw/news/afe/202612190015.aspx",
@@ -209,22 +372,32 @@
         "cached": false
       }
     ],
-    "last_success": "2026-12-19T02:15:38.668863+00:00"
+    "last_success": "2026-12-19T08:00:18.580767+00:00"
   },
   "中央社科技": {
     "items": [],
-    "last_success": "2026-12-19T02:15:38.668863+00:00"
+    "last_success": "2026-12-19T08:00:18.580767+00:00"
   },
   "中央社健康": {
-    "items": [],
-    "last_success": "2026-12-19T02:15:38.668863+00:00"
+    "items": [
+      {
+        "title": "中市府在咬人狗坑步道设筛检站 防兹卡病毒疫情扩散",
+        "link": "https://www.cna.com.tw/news/ahel/202612190057.aspx",
+        "published_at": "2026-12-19T03:31:49+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "医疗",
+        "cached": false
+      }
+    ],
+    "last_success": "2026-12-19T08:00:18.580767+00:00"
   },
   "联合国健康": {
     "items": [],
-    "last_success": "2026-12-19T02:15:38.668863+00:00"
+    "last_success": "2026-12-19T08:00:18.580767+00:00"
   },
   "Bing中文国际": {
     "items": [],
-    "last_success": "2026-12-19T02:15:38.668863+00:00"
+    "last_success": "2026-12-19T08:00:18.580767+00:00"
   }
 }
