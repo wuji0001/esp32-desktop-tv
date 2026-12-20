@@ -1,18 +1,127 @@
 {
   "BBC中文": {
     "items": [],
-    "last_success": "2026-12-20T19:37:33.763889+00:00"
+    "last_success": "2026-12-20T22:52:30.665245+00:00"
   },
   "RFI中文": {
-    "items": [],
-    "last_success": "2026-12-20T19:37:33.763889+00:00"
+    "items": [
+      {
+        "title": "美国国会能否堵死中国获取尖端芯片之路",
+        "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261220-%E7%BE%8E%E5%9B%BD%E5%9B%BD%E4%BC%9A%E8%83%BD%E5%90%A6%E5%A0%B5%E6%AD%BB%E4%B8%AD%E5%9B%BD%E8%8E%B7%E5%8F%96%E5%B0%96%E7%AB%AF%E8%8A%AF%E7%89%87%E4%B9%8B%E8%B7%AF",
+        "published_at": "2026-12-20T22:27:23+00:00",
+        "source": "RFI",
+        "via": "RFI",
+        "category": "科技",
+        "cached": false
+      },
+      {
+        "title": "日本关西经济团体时隔两年20日赴北京访问",
+        "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261220-%E6%97%A5%E6%9C%AC%E5%85%B3%E8%A5%BF%E7%BB%8F%E6%B5%8E%E5%9B%A2%E4%BD%93%E6%97%B6%E9%9A%94%E4%B8%A4%E5%B9%B420%E6%97%A5%E8%B5%B4%E5%8C%97%E4%BA%AC%E8%AE%BF%E9%97%AE",
+        "published_at": "2026-12-20T21:27:44+00:00",
+        "source": "RFI",
+        "via": "RFI",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "中国高校推出“官方翻墙”服务 师生可实名访问谷歌学术和维基百科",
+        "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261220-%E4%B8%AD%E5%9B%BD%E9%AB%98%E6%A0%A1%E6%8E%A8%E5%87%BA-%E5%AE%98%E6%96%B9%E7%BF%BB%E5%A2%99-%E6%9C%8D%E5%8A%A1-%E5%B8%88%E7%94%9F%E5%8F%AF%E5%AE%9E%E5%90%8D%E8%AE%BF%E9%97%AE%E8%B0%B7%E6%AD%8C%E5%AD%A6%E6%9C%AF%E5%92%8C%E7%BB%B4%E5%9F%BA%E7%99%BE%E7%A7%91",
+        "published_at": "2026-12-20T21:22:03+00:00",
+        "source": "RFI",
+        "via": "RFI",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "马克龙将赴黎巴嫩与法国维和官兵共度圣诞节",
+        "link": "https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261220-%E9%A9%AC%E5%85%8B%E9%BE%99%E5%B0%86%E8%B5%B4%E9%BB%8E%E5%B7%B4%E5%AB%A9%E4%B8%8E%E6%B3%95%E5%9B%BD%E7%BB%B4%E5%92%8C%E5%AE%98%E5%85%B5%E5%85%B1%E5%BA%A6%E5%9C%A3%E8%AF%9E%E8%8A%82",
+        "published_at": "2026-12-20T21:17:58+00:00",
+        "source": "RFI",
+        "via": "RFI",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "世卫组织：中国发现3例中东呼吸综合征病例 1人死亡",
+        "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261220-%E4%B8%96%E5%8D%AB%E7%BB%84%E7%BB%87-%E4%B8%AD%E5%9B%BD%E5%8F%91%E7%8E%B03%E4%BE%8B%E4%B8%AD%E4%B8%9C%E5%91%BC%E5%90%B8%E7%BB%BC%E5%90%88%E5%BE%81%E7%97%85%E4%BE%8B-1%E4%BA%BA%E6%AD%BB%E4%BA%A1",
+        "published_at": "2026-12-20T21:14:07+00:00",
+        "source": "RFI",
+        "via": "RFI",
+        "category": "医疗",
+        "cached": false
+      },
+      {
+        "title": "美国参议院通过三项芯片出口管制法案 众议院料于21日表决",
+        "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261220-%E7%BE%8E%E5%9B%BD%E5%8F%82%E8%AE%AE%E9%99%A2%E9%80%9A%E8%BF%87%E4%B8%89%E9%A1%B9%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88-%E4%BC%97%E8%AE%AE%E9%99%A2%E6%96%99%E4%BA%8E21%E6%97%A5%E8%A1%A8%E5%86%B3",
+        "published_at": "2026-12-20T21:08:17+00:00",
+        "source": "RFI",
+        "via": "RFI",
+        "category": "科技",
+        "cached": false
+      },
+      {
+        "title": "乌克兰再次空袭克里米亚大桥导致交通中断",
+        "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261220-%E4%B9%8C%E5%85%8B%E5%85%B0%E5%86%8D%E6%AC%A1%E7%A9%BA%E8%A2%AD%E5%85%8B%E9%87%8C%E7%B1%B3%E4%BA%9A%E5%A4%A7%E6%A1%A5%E5%AF%BC%E8%87%B4%E4%BA%A4%E9%80%9A%E4%B8%AD%E6%96%AD",
+        "published_at": "2026-12-20T20:59:41+00:00",
+        "source": "RFI",
+        "via": "RFI",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "中国工厂的灯正在熄灭——机器人不需要灯光",
+        "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261220-%E4%B8%AD%E5%9B%BD%E5%B7%A5%E5%8E%82%E7%9A%84%E7%81%AF%E6%AD%A3%E5%9C%A8%E7%86%84%E7%81%AD-%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%B8%8D%E9%9C%80%E8%A6%81%E7%81%AF%E5%85%89",
+        "published_at": "2026-12-20T20:53:27+00:00",
+        "source": "RFI",
+        "via": "RFI",
+        "category": "科技",
+        "cached": false
+      }
+    ],
+    "last_success": "2026-12-20T22:52:30.665245+00:00"
   },
   "DW中文": {
     "items": [],
-    "last_success": "2026-12-20T19:37:33.763889+00:00"
+    "last_success": "2026-12-20T22:52:30.665245+00:00"
   },
   "中央社国际": {
     "items": [
+      {
+        "title": "欧洲之星传资安事件 强调客户护照资料及密码未外泄",
+        "link": "https://www.cna.com.tw/news/aopl/202612210006.aspx",
+        "published_at": "2026-12-20T21:54:16+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "真主党反政府集会后爆枪击1死多伤 加剧黎巴嫩宗派暴力担忧",
+        "link": "https://www.cna.com.tw/news/aopl/202612210005.aspx",
+        "published_at": "2026-12-20T21:10:13+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "国会接连爆性不当行为丑闻 美参院修规禁止议员与幕僚发生性关系",
+        "link": "https://www.cna.com.tw/news/aopl/202612210004.aspx",
+        "published_at": "2026-12-20T19:59:10+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "缓解天然气短缺 伊朗宣布22日政府机关停摆一天",
+        "link": "https://www.cna.com.tw/news/aopl/202612210003.aspx",
+        "published_at": "2026-12-20T18:38:06+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
       {
         "title": "美参院通过晶片出口管制法案 众院料于21日表决",
         "link": "https://www.cna.com.tw/news/aopl/202612210002.aspx",
@@ -23,26 +132,26 @@
         "cached": false
       }
     ],
-    "last_success": "2026-12-20T19:37:33.763889+00:00"
+    "last_success": "2026-12-20T22:52:30.665245+00:00"
   },
   "中央社财经": {
     "items": [],
-    "last_success": "2026-12-20T19:37:33.763889+00:00"
+    "last_success": "2026-12-20T22:52:30.665245+00:00"
   },
   "中央社科技": {
     "items": [],
-    "last_success": "2026-12-20T19:37:33.763889+00:00"
+    "last_success": "2026-12-20T22:52:30.665245+00:00"
   },
   "中央社健康": {
     "items": [],
-    "last_success": "2026-12-20T19:37:33.763889+00:00"
+    "last_success": "2026-12-20T22:52:30.665245+00:00"
   },
   "联合国健康": {
     "items": [],
-    "last_success": "2026-12-20T19:37:33.763889+00:00"
+    "last_success": "2026-12-20T22:52:30.665245+00:00"
   },
   "Bing中文国际": {
     "items": [],
-    "last_success": "2026-12-20T19:37:33.763889+00:00"
+    "last_success": "2026-12-20T22:52:30.665245+00:00"
   }
 }
