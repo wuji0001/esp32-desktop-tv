@@ -1,10 +1,29 @@
 {
   "BBC中文": {
-    "items": [],
-    "last_success": "2026-12-20T22:52:30.665245+00:00"
+    "items": [
+      {
+        "title": "我让AI替我打电话，发现了什么？",
+        "link": "https://www.bbc.com/zhongwen/articles/c6m223ykzmn7o/trad?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-21T00:20:43+00:00",
+        "source": "BBC",
+        "via": "BBC",
+        "category": "全球",
+        "cached": false
+      }
+    ],
+    "last_success": "2026-12-21T01:39:06.890037+00:00"
   },
   "RFI中文": {
     "items": [
+      {
+        "title": "12月20日巴黎游行：纪念梁杰财，亚洲面孔的年轻人表达公民参政意识",
+        "link": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261221-12%E6%9C%8820%E6%97%A5%E5%B7%B4%E9%BB%8E%E6%B8%B8%E8%A1%8C-%E7%BA%AA%E5%BF%B5%E6%A2%81%E6%9D%B0%E8%B4%A2%EF%BC%8C%E4%BA%9A%E6%B4%B2%E9%9D%A2%E5%AD%94%E7%9A%84%E5%B9%B4%E8%BD%BB%E4%BA%BA%E8%A1%A8%E8%BE%BE%E5%85%AC%E6%B0%91%E5%8F%82%E6%94%BF%E6%84%8F%E8%AF%86",
+        "published_at": "2026-12-21T01:36:27+00:00",
+        "source": "RFI",
+        "via": "RFI",
+        "category": "全球",
+        "cached": false
+      },
       {
         "title": "美国国会能否堵死中国获取尖端芯片之路",
         "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261220-%E7%BE%8E%E5%9B%BD%E5%9B%BD%E4%BC%9A%E8%83%BD%E5%90%A6%E5%A0%B5%E6%AD%BB%E4%B8%AD%E5%9B%BD%E8%8E%B7%E5%8F%96%E5%B0%96%E7%AB%AF%E8%8A%AF%E7%89%87%E4%B9%8B%E8%B7%AF",
@@ -78,11 +97,11 @@
         "cached": false
       }
     ],
-    "last_success": "2026-12-20T22:52:30.665245+00:00"
+    "last_success": "2026-12-21T01:39:06.890037+00:00"
   },
   "DW中文": {
     "items": [],
-    "last_success": "2026-12-20T22:52:30.665245+00:00"
+    "last_success": "2026-12-21T01:39:06.890037+00:00"
   },
   "中央社国际": {
     "items": [
@@ -105,7 +124,7 @@
         "cached": false
       },
       {
-        "title": "国会接连爆性不当行为丑闻 美参院修规禁止议员与幕僚发生性关系",
+        "title": "美国会接连爆性丑闻 参院修规禁议员与幕僚发生性关系",
         "link": "https://www.cna.com.tw/news/aopl/202612210004.aspx",
         "published_at": "2026-12-20T19:59:10+00:00",
         "source": "中央社",
@@ -132,26 +151,46 @@
         "cached": false
       }
     ],
-    "last_success": "2026-12-20T22:52:30.665245+00:00"
+    "last_success": "2026-12-21T01:39:06.890037+00:00"
   },
   "中央社财经": {
-    "items": [],
-    "last_success": "2026-12-20T22:52:30.665245+00:00"
+    "items": [
+      {
+        "title": "美股连3红、台指期夜盘涨842点 台股伺机挑战4万点关卡",
+        "link": "https://www.cna.com.tw/news/afe/202612210007.aspx",
+        "published_at": "2026-12-20T23:59:22+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      }
+    ],
+    "last_success": "2026-12-21T01:39:06.890037+00:00"
   },
   "中央社科技": {
     "items": [],
-    "last_success": "2026-12-20T22:52:30.665245+00:00"
+    "last_success": "2026-12-21T01:39:06.890037+00:00"
   },
   "中央社健康": {
     "items": [],
-    "last_success": "2026-12-20T22:52:30.665245+00:00"
+    "last_success": "2026-12-21T01:39:06.890037+00:00"
   },
   "联合国健康": {
     "items": [],
-    "last_success": "2026-12-20T22:52:30.665245+00:00"
+    "last_success": "2026-12-21T01:39:06.890037+00:00"
   },
   "Bing中文国际": {
-    "items": [],
-    "last_success": "2026-12-20T22:52:30.665245+00:00"
+    "items": [
+      {
+        "title": "我让AI替我打电话，发现了什么？",
+        "link": "https://www.bbc.com/zhongwen/articles/c6m223ykzmn7o/simp",
+        "published_at": "2026-12-20T16:00:00+00:00",
+        "source": "BBC",
+        "via": "Bing News",
+        "category": "全球",
+        "cached": false
+      }
+    ],
+    "last_success": "2026-12-21T01:39:06.890037+00:00"
   }
 }
