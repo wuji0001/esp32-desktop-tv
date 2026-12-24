@@ -1,38 +1,132 @@
 {
   "BBC中文": {
     "items": [],
-    "last_success": "2026-12-24T16:41:56.661991+00:00"
+    "last_success": "2026-12-24T21:35:12.339755+00:00"
   },
   "RFI中文": {
-    "items": [],
-    "last_success": "2026-12-24T16:41:56.661991+00:00"
+    "items": [
+      {
+        "title": "中国考虑停止出口稀土—— 德国汽车业可能受影响",
+        "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261224-%E4%B8%AD%E5%9B%BD%E8%80%83%E8%99%91%E5%81%9C%E6%AD%A2%E5%87%BA%E5%8F%A3%E7%A8%80%E5%9C%9F-%E5%BE%B7%E5%9B%BD%E6%B1%BD%E8%BD%A6%E4%B8%9A%E5%8F%AF%E8%83%BD%E5%8F%97%E5%BD%B1%E5%93%8D",
+        "published_at": "2026-12-24T18:25:05+00:00",
+        "source": "RFI",
+        "via": "RFI",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "美国收紧移民退税资格 H-1B工作签证受影响",
+        "link": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261224-%E7%BE%8E%E5%9B%BD%E6%94%B6%E7%B4%A7%E7%A7%BB%E6%B0%91%E9%80%80%E7%A8%8E%E8%B5%84%E6%A0%BC-h-1b%E5%B7%A5%E4%BD%9C%E7%AD%BE%E8%AF%81%E5%8F%97%E5%BD%B1%E5%93%8D",
+        "published_at": "2026-12-24T18:01:04+00:00",
+        "source": "RFI",
+        "via": "RFI",
+        "category": "全球",
+        "cached": false
+      }
+    ],
+    "last_success": "2026-12-24T21:35:12.339755+00:00"
   },
   "DW中文": {
     "items": [],
-    "last_success": "2026-12-24T16:41:56.661991+00:00"
+    "last_success": "2026-12-24T21:35:12.339755+00:00"
   },
   "中央社国际": {
-    "items": [],
-    "last_success": "2026-12-24T16:41:56.661991+00:00"
+    "items": [
+      {
+        "title": "新加坡医疗集团疑遭AI骇客入侵 逾百万居民个资恐外泄",
+        "link": "https://www.cna.com.tw/news/aopl/202612250007.aspx",
+        "published_at": "2026-12-24T19:38:41+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "医疗",
+        "cached": false
+      },
+      {
+        "title": "乌克兰与俄罗斯实施耶诞停火 双方互控违规",
+        "link": "https://www.cna.com.tw/news/aopl/202612250005.aspx",
+        "published_at": "2026-12-24T18:49:36+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "川普：很快会签署晶片出口管制法案",
+        "link": "https://www.cna.com.tw/news/aopl/202612250004.aspx",
+        "published_at": "2026-12-24T18:38:34+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "Meta智慧眼镜易用于偷拍 荷兰法院禁售",
+        "link": "https://www.cna.com.tw/news/aopl/202612250003.aspx",
+        "published_at": "2026-12-24T17:43:31+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      }
+    ],
+    "last_success": "2026-12-24T21:35:12.339755+00:00"
   },
   "中央社财经": {
-    "items": [],
-    "last_success": "2026-12-24T16:41:56.661991+00:00"
+    "items": [
+      {
+        "title": "美中延长贸易休兵提振市场 美股耶诞夜多收高",
+        "link": "https://www.cna.com.tw/news/afe/202612250006.aspx",
+        "published_at": "2026-12-24T19:08:39+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "Meta智慧眼镜易用于偷拍 荷兰法院禁售",
+        "link": "https://www.cna.com.tw/news/aopl/202612250003.aspx",
+        "published_at": "2026-12-24T17:43:31+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "美中延长贸易休兵 伦敦、巴黎股市收高",
+        "link": "https://www.cna.com.tw/news/afe/202612250002.aspx",
+        "published_at": "2026-12-24T16:40:28+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      }
+    ],
+    "last_success": "2026-12-24T21:35:12.339755+00:00"
   },
   "中央社科技": {
     "items": [],
-    "last_success": "2026-12-24T16:41:56.661991+00:00"
+    "last_success": "2026-12-24T21:35:12.339755+00:00"
   },
   "中央社健康": {
-    "items": [],
-    "last_success": "2026-12-24T16:41:56.661991+00:00"
+    "items": [
+      {
+        "title": "新加坡医疗集团疑遭AI骇客入侵 逾百万居民个资恐外泄",
+        "link": "https://www.cna.com.tw/news/aopl/202612250007.aspx",
+        "published_at": "2026-12-24T19:38:41+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "医疗",
+        "cached": false
+      }
+    ],
+    "last_success": "2026-12-24T21:35:12.339755+00:00"
   },
   "联合国健康": {
     "items": [],
-    "last_success": "2026-12-24T16:41:56.661991+00:00"
+    "last_success": "2026-12-24T21:35:12.339755+00:00"
   },
   "Bing中文国际": {
     "items": [],
-    "last_success": "2026-12-24T16:41:56.661991+00:00"
+    "last_success": "2026-12-24T21:35:12.339755+00:00"
   }
 }
