@@ -1,7 +1,35 @@
 {
   "BBC中文": {
-    "items": [],
-    "last_success": "2026-12-23T22:14:15.035892+00:00"
+    "items": [
+      {
+        "title": "回顾2026年七大科学发现：从人类探索月球到微观世界的新突破",
+        "link": "https://www.bbc.com/zhongwen/articles/cw333v6x5nygo/trad?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-24T00:20:14+00:00",
+        "source": "BBC",
+        "via": "BBC",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "美国「史上最强」AI晶片出口管制法案在东南亚的三个「不可能」",
+        "link": "https://www.bbc.com/zhongwen/articles/c6799npy208ro/trad?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-24T00:19:24+00:00",
+        "source": "BBC",
+        "via": "BBC",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "中国官员「卧底」当外卖骑手：亲身体验能否揭开平台劳工困境？",
+        "link": "https://www.bbc.com/zhongwen/articles/cq5yy36x4gr0o/trad?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-24T00:19:18+00:00",
+        "source": "BBC",
+        "via": "BBC",
+        "category": "全球",
+        "cached": false
+      }
+    ],
+    "last_success": "2026-12-24T02:41:20.734938+00:00"
   },
   "RFI中文": {
     "items": [
@@ -123,14 +151,68 @@
         "cached": false
       }
     ],
-    "last_success": "2026-12-23T22:14:15.035892+00:00"
+    "last_success": "2026-12-24T02:41:20.734938+00:00"
   },
   "DW中文": {
     "items": [],
-    "last_success": "2026-12-23T22:14:15.035892+00:00"
+    "last_success": "2026-12-24T02:41:20.734938+00:00"
   },
   "中央社国际": {
     "items": [
+      {
+        "title": "巴西南部暴雨酿洪灾2死逾430人撤离 伊泰普水坝大泄洪",
+        "link": "https://www.cna.com.tw/news/aopl/202612240024.aspx",
+        "published_at": "2026-12-24T00:41:53+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "联合国秘书长接班陷僵 波拉德暂代领导人至明年2月底",
+        "link": "https://www.cna.com.tw/news/aopl/202612240022.aspx",
+        "published_at": "2026-12-24T00:17:49+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "川普：美中贸易休战延长6个月 避免关税局势升级",
+        "link": "https://www.cna.com.tw/news/aopl/202612240021.aspx",
+        "published_at": "2026-12-24T00:13:46+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "耶诞休战前俄罗斯空袭乌克兰 教宗致电泽伦斯基声援",
+        "link": "https://www.cna.com.tw/news/aopl/202612240019.aspx",
+        "published_at": "2026-12-23T23:56:42+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "美财长：美中同意贸易休战延长至明年7月10日",
+        "link": "https://www.cna.com.tw/news/aopl/202612240016.aspx",
+        "published_at": "2026-12-23T22:10:32+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "SpaceX坦承对乌克兰星链限速 为保护平民已局部解除",
+        "link": "https://www.cna.com.tw/news/aopl/202612240015.aspx",
+        "published_at": "2026-12-23T22:08:30+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
       {
         "title": "美第3季GDP成长率维持4.3% 创3年来最快增速",
         "link": "https://www.cna.com.tw/news/aopl/202612240012.aspx",
@@ -141,7 +223,7 @@
         "cached": false
       },
       {
-        "title": "特斯拉首交私人Cybercab 仍待监管机关合规调查",
+        "title": "特斯拉交付首辆私人Cybercab 仍待监管机关合规调查",
         "link": "https://www.cna.com.tw/news/aopl/202612240011.aspx",
         "published_at": "2026-12-23T20:35:20+00:00",
         "source": "中央社",
@@ -204,10 +286,19 @@
         "cached": false
       }
     ],
-    "last_success": "2026-12-23T22:14:15.035892+00:00"
+    "last_success": "2026-12-24T02:41:20.734938+00:00"
   },
   "中央社财经": {
     "items": [
+      {
+        "title": "台指期夜盘涨近800点 投顾：台股跌势止缓酝酿反弹",
+        "link": "https://www.cna.com.tw/news/afe/202612240020.aspx",
+        "published_at": "2026-12-23T23:57:44+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
       {
         "title": "辉达带动晶片股走扬 美股收红费半涨逾1.7%",
         "link": "https://www.cna.com.tw/news/afe/202612240014.aspx",
@@ -272,7 +363,7 @@
         "cached": false
       }
     ],
-    "last_success": "2026-12-23T22:14:15.035892+00:00"
+    "last_success": "2026-12-24T02:41:20.734938+00:00"
   },
   "中央社科技": {
     "items": [
@@ -286,18 +377,46 @@
         "cached": false
       }
     ],
-    "last_success": "2026-12-23T22:14:15.035892+00:00"
+    "last_success": "2026-12-24T02:41:20.734938+00:00"
   },
   "中央社健康": {
     "items": [],
-    "last_success": "2026-12-23T22:14:15.035892+00:00"
+    "last_success": "2026-12-24T02:41:20.734938+00:00"
   },
   "联合国健康": {
     "items": [],
-    "last_success": "2026-12-23T22:14:15.035892+00:00"
+    "last_success": "2026-12-24T02:41:20.734938+00:00"
   },
   "Bing中文国际": {
-    "items": [],
-    "last_success": "2026-12-23T22:14:15.035892+00:00"
+    "items": [
+      {
+        "title": "回顾2026年七大科学发现：从人类探索月球到微观世界的新突破",
+        "link": "https://www.bbc.com/zhongwen/articles/cw333v6x5nygo/simp",
+        "published_at": "2026-12-23T16:00:00+00:00",
+        "source": "BBC",
+        "via": "Bing News",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "美国“史上最强”AI晶片出口管制法案在东南亚的三个“不可能”",
+        "link": "https://www.bbc.com/zhongwen/articles/c6799npy208ro/simp",
+        "published_at": "2026-12-23T16:00:00+00:00",
+        "source": "BBC",
+        "via": "Bing News",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "中国官员“卧底”当外卖骑手：亲身体验能否揭开平台劳工困境？",
+        "link": "https://www.bbc.com/zhongwen/articles/cq5yy36x4gr0o/simp",
+        "published_at": "2026-12-23T16:00:00+00:00",
+        "source": "BBC",
+        "via": "Bing News",
+        "category": "全球",
+        "cached": false
+      }
+    ],
+    "last_success": "2026-12-24T02:41:20.734938+00:00"
   }
 }
