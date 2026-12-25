@@ -1,10 +1,110 @@
 {
   "BBC中文": {
-    "items": [],
-    "last_success": "2026-12-24T21:35:12.339755+00:00"
+    "items": [
+      {
+        "title": "格鲁吉亚颁令禁止代孕 一对中国夫妇设法带胚胎逃难",
+        "link": "https://www.bbc.com/zhongwen/articles/cqwyy9pexn9wo/trad?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-25T00:27:51+00:00",
+        "source": "BBC",
+        "via": "BBC",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "佳节当前 美国太空总署分享「圣诞树」星团影像",
+        "link": "https://www.bbc.com/zhongwen/articles/c62ee7ppk04ko/trad?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-25T00:22:44+00:00",
+        "source": "BBC",
+        "via": "BBC",
+        "category": "全球",
+        "cached": false
+      }
+    ],
+    "last_success": "2026-12-25T01:44:34.667525+00:00"
   },
   "RFI中文": {
     "items": [
+      {
+        "title": "芯片管制新法案：“不会动用总统否决权”",
+        "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261224-%E8%8A%AF%E7%89%87%E7%AE%A1%E5%88%B6%E6%96%B0%E6%B3%95%E6%A1%88-%E4%B8%8D%E4%BC%9A%E5%8A%A8%E7%94%A8%E6%80%BB%E7%BB%9F%E5%90%A6%E5%86%B3%E6%9D%83",
+        "published_at": "2026-12-24T21:20:18+00:00",
+        "source": "RFI",
+        "via": "RFI",
+        "category": "科技",
+        "cached": false
+      },
+      {
+        "title": "法总统大选日期提前一周惹怒梅朗雄",
+        "link": "https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261224-%E6%B3%95%E6%80%BB%E7%BB%9F%E5%A4%A7%E9%80%89%E6%97%A5%E6%9C%9F%E6%8F%90%E5%89%8D%E4%B8%80%E5%91%A8%E6%83%B9%E6%80%92%E6%A2%85%E9%83%8E%E9%9B%84",
+        "published_at": "2026-12-24T21:15:44+00:00",
+        "source": "RFI",
+        "via": "RFI",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "特朗普：古巴将会发生“非常壮观的事情”",
+        "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261224-%E7%89%B9%E6%9C%97%E6%99%AE-%E5%8F%A4%E5%B7%B4%E5%B0%86%E4%BC%9A%E5%8F%91%E7%94%9F-%E9%9D%9E%E5%B8%B8%E5%A3%AE%E8%A7%82%E7%9A%84%E4%BA%8B%E6%83%85",
+        "published_at": "2026-12-24T21:11:53+00:00",
+        "source": "RFI",
+        "via": "RFI",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "中国证实中美贸易休战延至明年7月",
+        "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261224-%E4%B8%AD%E5%9B%BD%E8%AF%81%E5%AE%9E%E4%B8%AD%E7%BE%8E%E8%B4%B8%E6%98%93%E4%BC%91%E6%88%98%E5%BB%B6%E8%87%B3%E6%98%8E%E5%B9%B47%E6%9C%88",
+        "published_at": "2026-12-24T21:09:26+00:00",
+        "source": "RFI",
+        "via": "RFI",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "古巴担心美国可能进行军事干预",
+        "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261224-%E5%8F%A4%E5%B7%B4%E6%8B%85%E5%BF%83%E7%BE%8E%E5%9B%BD%E5%8F%AF%E8%83%BD%E8%BF%9B%E8%A1%8C%E5%86%9B%E4%BA%8B%E5%B9%B2%E9%A2%84",
+        "published_at": "2026-12-24T21:06:47+00:00",
+        "source": "RFI",
+        "via": "RFI",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "特朗普签农业法案让美乳酪外销 欧洲强烈不满",
+        "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261224-%E7%89%B9%E6%9C%97%E6%99%AE%E7%AD%BE%E5%86%9C%E4%B8%9A%E6%B3%95%E6%A1%88%E8%AE%A9%E7%BE%8E%E4%B9%B3%E9%85%AA%E5%A4%96%E9%94%80-%E6%AC%A7%E6%B4%B2%E5%BC%BA%E7%83%88%E4%B8%8D%E6%BB%A1",
+        "published_at": "2026-12-24T21:05:08+00:00",
+        "source": "RFI",
+        "via": "RFI",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "土自主研发的国产隐身战机“可汗”（Kaan）首飞成功",
+        "link": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261224-%E5%9C%9F%E8%87%AA%E4%B8%BB%E7%A0%94%E5%8F%91%E7%9A%84%E5%9B%BD%E4%BA%A7%E9%9A%90%E8%BA%AB%E6%88%98%E6%9C%BA-%E5%8F%AF%E6%B1%97-kaan-%E9%A6%96%E9%A3%9E%E6%88%90%E5%8A%9F",
+        "published_at": "2026-12-24T21:02:55+00:00",
+        "source": "RFI",
+        "via": "RFI",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "BHV玛黑百货：12月27日晚将永久关闭",
+        "link": "https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261224-bhv%E7%8E%9B%E9%BB%91%E7%99%BE%E8%B4%A7-12%E6%9C%8827%E6%97%A5%E6%99%9A%E5%B0%86%E6%B0%B8%E4%B9%85%E5%85%B3%E9%97%AD",
+        "published_at": "2026-12-24T20:59:34+00:00",
+        "source": "RFI",
+        "via": "RFI",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "两只“出生”于长春市的小企鹅刚满月",
+        "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261224-%E4%B8%A4%E5%8F%AA-%E5%87%BA%E7%94%9F-%E4%BA%8E%E9%95%BF%E6%98%A5%E5%B8%82%E7%9A%84%E5%B0%8F%E4%BC%81%E9%B9%85%E5%88%9A%E6%BB%A1%E6%9C%88",
+        "published_at": "2026-12-24T20:55:33+00:00",
+        "source": "RFI",
+        "via": "RFI",
+        "category": "全球",
+        "cached": false
+      },
       {
         "title": "中国考虑停止出口稀土—— 德国汽车业可能受影响",
         "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261224-%E4%B8%AD%E5%9B%BD%E8%80%83%E8%99%91%E5%81%9C%E6%AD%A2%E5%87%BA%E5%8F%A3%E7%A8%80%E5%9C%9F-%E5%BE%B7%E5%9B%BD%E6%B1%BD%E8%BD%A6%E4%B8%9A%E5%8F%AF%E8%83%BD%E5%8F%97%E5%BD%B1%E5%93%8D",
@@ -24,14 +124,59 @@
         "cached": false
       }
     ],
-    "last_success": "2026-12-24T21:35:12.339755+00:00"
+    "last_success": "2026-12-25T01:44:34.667525+00:00"
   },
   "DW中文": {
     "items": [],
-    "last_success": "2026-12-24T21:35:12.339755+00:00"
+    "last_success": "2026-12-25T01:44:34.667525+00:00"
   },
   "中央社国际": {
     "items": [
+      {
+        "title": "川普称将签署晶片出口管制法案 强调美中关系良好",
+        "link": "https://www.cna.com.tw/news/aopl/202612250014.aspx",
+        "published_at": "2026-12-25T00:18:03+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "美中贸易休战延长半年 前白宫官员：维持战略稳定",
+        "link": "https://www.cna.com.tw/news/aopl/202612250013.aspx",
+        "published_at": "2026-12-24T23:31:00+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "伯利恒平安夜涌入数千人 战火阴霾稍退重现耶诞欢乐",
+        "link": "https://www.cna.com.tw/news/aopl/202612250012.aspx",
+        "published_at": "2026-12-24T23:01:55+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "川普将签晶片出口管制法案、北京扬言反制 美中贸易恐掀波澜",
+        "link": "https://www.cna.com.tw/news/aopl/202612250011.aspx",
+        "published_at": "2026-12-24T22:18:53+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "川普接受NBC访问 称数周内决定是否对古巴动武",
+        "link": "https://www.cna.com.tw/news/aopl/202612250009.aspx",
+        "published_at": "2026-12-24T21:40:48+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
       {
         "title": "新加坡医疗集团疑遭AI骇客入侵 逾百万居民个资恐外泄",
         "link": "https://www.cna.com.tw/news/aopl/202612250007.aspx",
@@ -69,10 +214,37 @@
         "cached": false
       }
     ],
-    "last_success": "2026-12-24T21:35:12.339755+00:00"
+    "last_success": "2026-12-25T01:44:34.667525+00:00"
   },
   "中央社财经": {
     "items": [
+      {
+        "title": "从工作痛点找解方 国泰金办集团首届AI黑客松吸185队竞逐",
+        "link": "https://www.cna.com.tw/news/afe/202612250016.aspx",
+        "published_at": "2026-12-25T00:37:07+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "视AI算力为新能源 国泰金联手OpenAI抢攻法金商机",
+        "link": "https://www.cna.com.tw/news/afe/202612250015.aspx",
+        "published_at": "2026-12-25T00:37:05+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "国际油价持稳 全年涨幅估至少4成",
+        "link": "https://www.cna.com.tw/news/afe/202612250008.aspx",
+        "published_at": "2026-12-24T20:29:45+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
       {
         "title": "美中延长贸易休兵提振市场 美股耶诞夜多收高",
         "link": "https://www.cna.com.tw/news/afe/202612250006.aspx",
@@ -101,11 +273,11 @@
         "cached": false
       }
     ],
-    "last_success": "2026-12-24T21:35:12.339755+00:00"
+    "last_success": "2026-12-25T01:44:34.667525+00:00"
   },
   "中央社科技": {
     "items": [],
-    "last_success": "2026-12-24T21:35:12.339755+00:00"
+    "last_success": "2026-12-25T01:44:34.667525+00:00"
   },
   "中央社健康": {
     "items": [
@@ -119,14 +291,33 @@
         "cached": false
       }
     ],
-    "last_success": "2026-12-24T21:35:12.339755+00:00"
+    "last_success": "2026-12-25T01:44:34.667525+00:00"
   },
   "联合国健康": {
     "items": [],
-    "last_success": "2026-12-24T21:35:12.339755+00:00"
+    "last_success": "2026-12-25T01:44:34.667525+00:00"
   },
   "Bing中文国际": {
-    "items": [],
-    "last_success": "2026-12-24T21:35:12.339755+00:00"
+    "items": [
+      {
+        "title": "佳节当前 美国太空总署分享“圣诞树”星团影像",
+        "link": "https://www.bbc.com/zhongwen/articles/c62ee7ppk04ko/simp",
+        "published_at": "2026-12-24T16:00:00+00:00",
+        "source": "BBC",
+        "via": "Bing News",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "格鲁吉亚颁令禁止代孕 一对中国夫妇设法带胚胎逃难",
+        "link": "https://www.bbc.com/zhongwen/articles/cqwyy9pexn9wo/simp",
+        "published_at": "2026-12-24T16:00:00+00:00",
+        "source": "BBC",
+        "via": "Bing News",
+        "category": "全球",
+        "cached": false
+      }
+    ],
+    "last_success": "2026-12-25T01:44:34.667525+00:00"
   }
 }
