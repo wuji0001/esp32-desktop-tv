@@ -2,6 +2,33 @@
   "BBC中文": {
     "items": [
       {
+        "title": "《哈利波特》电视剧首播：比电影更忠于原著，却少了魔力？",
+        "link": "https://www.bbc.com/zhongwen/articles/cmq55l04xzzxo/trad?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-26T06:31:54+00:00",
+        "source": "BBC",
+        "via": "BBC",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "特朗普拟签署晶片出口管制法案，中国警告将引发全球经济混乱",
+        "link": "https://www.bbc.com/zhongwen/articles/cmdxxzr6z56yo/trad?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-26T05:51:10+00:00",
+        "source": "BBC",
+        "via": "BBC",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "从叫声独特的企鹅，到「像泰勒丝」的昆虫：认识2026年前不为人知的物种",
+        "link": "https://www.bbc.com/zhongwen/articles/c6x22nzpljyno/trad?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-26T05:21:50+00:00",
+        "source": "BBC",
+        "via": "BBC",
+        "category": "全球",
+        "cached": false
+      },
+      {
         "title": "英王圣诞文告谈 AI：科技绝不能掩盖人性光辉",
         "link": "https://www.bbc.com/zhongwen/articles/c5vgg77rj4lxo/trad?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-25T17:09:33+00:00",
@@ -11,7 +38,7 @@
         "cached": false
       }
     ],
-    "last_success": "2026-12-26T00:49:44.736835+00:00"
+    "last_success": "2026-12-26T06:50:19.053171+00:00"
   },
   "RFI中文": {
     "items": [
@@ -115,14 +142,104 @@
         "cached": false
       }
     ],
-    "last_success": "2026-12-26T00:49:44.736835+00:00"
+    "last_success": "2026-12-26T06:50:19.053171+00:00"
   },
   "DW中文": {
     "items": [],
-    "last_success": "2026-12-26T00:49:44.736835+00:00"
+    "last_success": "2026-12-26T06:50:19.053171+00:00"
   },
   "中央社国际": {
     "items": [
+      {
+        "title": "金正恩偕妻女出席滑雪场开幕 爱女现场大秀美技",
+        "link": "https://www.cna.com.tw/news/aopl/202612260061.aspx",
+        "published_at": "2026-12-26T05:22:09+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "日本经济团访问北京后 共同社：认识到中国严厉态度",
+        "link": "https://www.cna.com.tw/news/acn/202612260059.aspx",
+        "published_at": "2026-12-26T05:13:04+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "孟加拉前总理哈希纳计划返国 面临死刑执行及动乱风险",
+        "link": "https://www.cna.com.tw/news/aopl/202612260058.aspx",
+        "published_at": "2026-12-26T05:09:02+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "美国军舰现踪古巴外海 军事打击疑虑升温",
+        "link": "https://www.cna.com.tw/news/aopl/202612260047.aspx",
+        "published_at": "2026-12-26T04:14:36+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "纽时：美AI领先中国约6个月 管制新法可望再添2个月",
+        "link": "https://www.cna.com.tw/news/aopl/202612260042.aspx",
+        "published_at": "2026-12-26T03:52:25+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "俄乌耶诞停火结束逾1小时后 俄罗斯发射飞弹攻击基辅",
+        "link": "https://www.cna.com.tw/news/aopl/202612260023.aspx",
+        "published_at": "2026-12-26T02:39:44+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "芬兰称击落物很可能是俄巡弋飞弹 再传俄军机侵领空",
+        "link": "https://www.cna.com.tw/news/aopl/202612260015.aspx",
+        "published_at": "2026-12-26T01:29:26+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "美国军事干预疑虑升高 千里达及托巴哥撤驻古巴外交人员",
+        "link": "https://www.cna.com.tw/news/aopl/202612260013.aspx",
+        "published_at": "2026-12-26T01:13:22+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "川普耶诞发文宣扬治安政绩 淡化期中选举惨败",
+        "link": "https://www.cna.com.tw/news/aopl/202612260012.aspx",
+        "published_at": "2026-12-26T01:10:20+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "主管员工两样情 研究揭多数Z世代批AI反增工作难度",
+        "link": "https://www.cna.com.tw/news/aopl/202612260010.aspx",
+        "published_at": "2026-12-26T00:44:15+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
       {
         "title": "俄乌48小时耶诞节停火落幕 和平谈判仍陷僵局",
         "link": "https://www.cna.com.tw/news/aopl/202612260007.aspx",
@@ -169,26 +286,109 @@
         "cached": false
       }
     ],
-    "last_success": "2026-12-26T00:49:44.736835+00:00"
+    "last_success": "2026-12-26T06:50:19.053171+00:00"
   },
   "中央社财经": {
-    "items": [],
-    "last_success": "2026-12-26T00:49:44.736835+00:00"
+    "items": [
+      {
+        "title": "金价今年重挫后可望明年回升 华尔街预估涨2成",
+        "link": "https://www.cna.com.tw/news/afe/202612260057.aspx",
+        "published_at": "2026-12-26T05:08:00+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "非约定转帐OTP退场倒数 公股银推生物辨识、摇一摇强化资安",
+        "link": "https://www.cna.com.tw/news/afe/202612260025.aspx",
+        "published_at": "2026-12-26T03:07:49+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "2026台股ETF绩效排行榜 半导体主题型包办前5名",
+        "link": "https://www.cna.com.tw/news/afe/202612260020.aspx",
+        "published_at": "2026-12-26T02:30:38+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "川普拟签新法收紧晶片出口 中国商务部：严重破坏国际经贸秩序",
+        "link": "https://www.cna.com.tw/news/acn/202612260018.aspx",
+        "published_at": "2026-12-26T02:03:33+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "4大投顾高层展望2027年台股：慢牛走势 5万点不是梦",
+        "link": "https://www.cna.com.tw/news/afe/202612260011.aspx",
+        "published_at": "2026-12-26T00:57:17+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "主管、员工认知两样情 研究揭多数Z世代批AI反增工作难度",
+        "link": "https://www.cna.com.tw/news/aopl/202612260010.aspx",
+        "published_at": "2026-12-26T00:44:15+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      }
+    ],
+    "last_success": "2026-12-26T06:50:19.053171+00:00"
   },
   "中央社科技": {
     "items": [],
-    "last_success": "2026-12-26T00:49:44.736835+00:00"
+    "last_success": "2026-12-26T06:50:19.053171+00:00"
   },
   "中央社健康": {
     "items": [],
-    "last_success": "2026-12-26T00:49:44.736835+00:00"
+    "last_success": "2026-12-26T06:50:19.053171+00:00"
   },
   "联合国健康": {
     "items": [],
-    "last_success": "2026-12-26T00:49:44.736835+00:00"
+    "last_success": "2026-12-26T06:50:19.053171+00:00"
   },
   "Bing中文国际": {
-    "items": [],
-    "last_success": "2026-12-26T00:49:44.736835+00:00"
+    "items": [
+      {
+        "title": "《哈利波特》电视剧首播：比电影更忠于原著，却少了魔力？",
+        "link": "https://www.bbc.com/zhongwen/articles/cmq55l04xzzxo/simp",
+        "published_at": "2026-12-25T16:01:00+00:00",
+        "source": "BBC",
+        "via": "Bing News",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "特朗普拟签署晶片出口管制法案，中国警告将引发全球经济混乱",
+        "link": "https://www.bbc.com/zhongwen/articles/cmdxxzr6z56yo/simp",
+        "published_at": "2026-12-25T16:01:00+00:00",
+        "source": "BBC",
+        "via": "Bing News",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "从叫声独特的企鹅，到“像泰勒丝”的昆虫：认识2026年前不为人知的 ...",
+        "link": "https://www.bbc.com/zhongwen/articles/c6x22nzpljyno/simp",
+        "published_at": "2026-12-25T16:01:00+00:00",
+        "source": "BBC",
+        "via": "Bing News",
+        "category": "全球",
+        "cached": false
+      }
+    ],
+    "last_success": "2026-12-26T06:50:19.053171+00:00"
   }
 }
