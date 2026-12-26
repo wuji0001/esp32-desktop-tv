@@ -1,10 +1,82 @@
 {
   "BBC中文": {
     "items": [],
-    "last_success": "2026-12-26T18:30:19.795929+00:00"
+    "last_success": "2026-12-26T22:20:34.666999+00:00"
   },
   "RFI中文": {
     "items": [
+      {
+        "title": "欧安组织成员国就未来四年轮值主席国安排达成共识",
+        "link": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261226-%E6%AC%A7%E5%AE%89%E7%BB%84%E7%BB%87%E6%88%90%E5%91%98%E5%9B%BD%E5%B0%B1%E6%9C%AA%E6%9D%A5%E5%9B%9B%E5%B9%B4%E8%BD%AE%E5%80%BC%E4%B8%BB%E5%B8%AD%E5%9B%BD%E5%AE%89%E6%8E%92%E8%BE%BE%E6%88%90%E5%85%B1%E8%AF%86",
+        "published_at": "2026-12-26T21:31:36+00:00",
+        "source": "RFI",
+        "via": "RFI",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "刚果（金）埃博拉疫情已致逾7000人死亡 病死率约达50%",
+        "link": "https://www.rfi.fr/cn/%E9%9D%9E%E6%B4%B2/20261226-%E5%88%9A%E6%9E%9C-%E9%87%91-%E5%9F%83%E5%8D%9A%E6%8B%89%E7%96%AB%E6%83%85%E5%B7%B2%E8%87%B4%E9%80%BE7000%E4%BA%BA%E6%AD%BB%E4%BA%A1-%E7%97%85%E6%AD%BB%E7%8E%87%E7%BA%A6%E8%BE%BE50",
+        "published_at": "2026-12-26T21:28:20+00:00",
+        "source": "RFI",
+        "via": "RFI",
+        "category": "医疗",
+        "cached": false
+      },
+      {
+        "title": "基辅数千栋住宅楼供暖中断 泽连斯基警告俄军或在新年前发动大规模袭击",
+        "link": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261226-%E5%9F%BA%E8%BE%85%E6%95%B0%E5%8D%83%E6%A0%8B%E4%BD%8F%E5%AE%85%E6%A5%BC%E4%BE%9B%E6%9A%96%E4%B8%AD%E6%96%AD-%E6%B3%BD%E8%BF%9E%E6%96%AF%E5%9F%BA%E8%AD%A6%E5%91%8A%E4%BF%84%E5%86%9B%E6%88%96%E5%9C%A8%E6%96%B0%E5%B9%B4%E5%89%8D%E5%8F%91%E5%8A%A8%E5%A4%A7%E8%A7%84%E6%A8%A1%E8%A2%AD%E5%87%BB",
+        "published_at": "2026-12-26T21:24:18+00:00",
+        "source": "RFI",
+        "via": "RFI",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "波兰称一架俄罗斯无人机侵犯其领空并坠毁",
+        "link": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261226-%E6%B3%A2%E5%85%B0%E7%A7%B0%E4%B8%80%E6%9E%B6%E4%BF%84%E7%BD%97%E6%96%AF%E6%97%A0%E4%BA%BA%E6%9C%BA%E4%BE%B5%E7%8A%AF%E5%85%B6%E9%A2%86%E7%A9%BA%E5%B9%B6%E5%9D%A0%E6%AF%81",
+        "published_at": "2026-12-26T21:21:31+00:00",
+        "source": "RFI",
+        "via": "RFI",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "特朗普考虑对古巴动武 美军近20架空中加油机向佛罗里达州集结",
+        "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261226-%E7%89%B9%E6%9C%97%E6%99%AE%E8%80%83%E8%99%91%E5%AF%B9%E5%8F%A4%E5%B7%B4%E5%8A%A8%E6%AD%A6-%E7%BE%8E%E5%86%9B%E8%BF%9120%E6%9E%B6%E7%A9%BA%E4%B8%AD%E5%8A%A0%E6%B2%B9%E6%9C%BA%E5%90%91%E4%BD%9B%E7%BD%97%E9%87%8C%E8%BE%BE%E5%B7%9E%E9%9B%86%E7%BB%93",
+        "published_at": "2026-12-26T21:17:30+00:00",
+        "source": "RFI",
+        "via": "RFI",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "参议员表示中国汽车禁令赋予美国制造商重大责任 乔罗根批中国车更好更便宜",
+        "link": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261226-%E5%8F%82%E8%AE%AE%E5%91%98%E8%A1%A8%E7%A4%BA%E4%B8%AD%E5%9B%BD%E6%B1%BD%E8%BD%A6%E7%A6%81%E4%BB%A4%E8%B5%8B%E4%BA%88%E7%BE%8E%E5%9B%BD%E5%88%B6%E9%80%A0%E5%95%86%E9%87%8D%E5%A4%A7%E8%B4%A3%E4%BB%BB-%E4%B9%94%E7%BD%97%E6%A0%B9%E6%89%B9%E4%B8%AD%E5%9B%BD%E8%BD%A6%E6%9B%B4%E5%A5%BD%E6%9B%B4%E4%BE%BF%E5%AE%9C",
+        "published_at": "2026-12-26T18:58:15+00:00",
+        "source": "RFI",
+        "via": "RFI",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "德国数字化部长警告在人工智能领域依赖美国和中国",
+        "link": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261226-%E5%BE%B7%E5%9B%BD%E6%95%B0%E5%AD%97%E5%8C%96%E9%83%A8%E9%95%BF%E8%AD%A6%E5%91%8A%E5%9C%A8%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E9%A2%86%E5%9F%9F%E4%BE%9D%E8%B5%96%E7%BE%8E%E5%9B%BD%E5%92%8C%E4%B8%AD%E5%9B%BD",
+        "published_at": "2026-12-26T18:56:18+00:00",
+        "source": "RFI",
+        "via": "RFI",
+        "category": "科技",
+        "cached": false
+      },
+      {
+        "title": "全球实际房价连续16个季度下跌，中国房价较2021年峰值跌26%",
+        "link": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261226-%E5%85%A8%E7%90%83%E5%AE%9E%E9%99%85%E6%88%BF%E4%BB%B7%E8%BF%9E%E7%BB%AD16%E4%B8%AA%E5%AD%A3%E5%BA%A6%E4%B8%8B%E8%B7%8C%EF%BC%8C%E4%B8%AD%E5%9B%BD%E6%88%BF%E4%BB%B7%E8%BE%832021%E5%B9%B4%E5%B3%B0%E5%80%BC%E8%B7%8C26",
+        "published_at": "2026-12-26T18:39:14+00:00",
+        "source": "RFI",
+        "via": "RFI",
+        "category": "全球",
+        "cached": false
+      },
       {
         "title": "乍得军方宣布其巡逻队遭圣战组织博科圣地袭击 56军人丧生",
         "link": "https://www.rfi.fr/cn/%E9%9D%9E%E6%B4%B2/20261226-%E4%B9%8D%E5%BE%97%E5%86%9B%E6%96%B9%E5%AE%A3%E5%B8%83%E5%85%B6%E5%B7%A1%E9%80%BB%E9%98%9F%E9%81%AD%E5%9C%A3%E6%88%98%E7%BB%84%E7%BB%87%E5%8D%9A%E7%A7%91%E5%9C%A3%E5%9C%B0%E8%A2%AD%E5%87%BB-56%E5%86%9B%E4%BA%BA%E4%B8%A7%E7%94%9F",
@@ -15,14 +87,68 @@
         "cached": false
       }
     ],
-    "last_success": "2026-12-26T18:30:19.795929+00:00"
+    "last_success": "2026-12-26T22:20:34.666999+00:00"
   },
   "DW中文": {
     "items": [],
-    "last_success": "2026-12-26T18:30:19.795929+00:00"
+    "last_success": "2026-12-26T22:20:34.666999+00:00"
   },
   "中央社国际": {
     "items": [
+      {
+        "title": "加拿大罗杰斯通讯爆资安事件 部分用户个资恐遭存取",
+        "link": "https://www.cna.com.tw/news/aopl/202612270008.aspx",
+        "published_at": "2026-12-26T20:18:56+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "亲伊朗民兵要求美使馆周边居民撤离 伊拉克部队最高戒备",
+        "link": "https://www.cna.com.tw/news/aopl/202612270007.aspx",
+        "published_at": "2026-12-26T20:02:53+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "南苏丹军用直升机坠毁 机上15人全数罹难",
+        "link": "https://www.cna.com.tw/news/aopl/202612270006.aspx",
+        "published_at": "2026-12-26T19:33:51+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "真主党黎巴嫩首都机场外抗议 堆沙堤阻碍旅客进出",
+        "link": "https://www.cna.com.tw/news/aopl/202612270005.aspx",
+        "published_at": "2026-12-26T18:48:48+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "基辅数千栋公寓断暖 泽伦斯基示警俄军跨年前恐大规模攻击",
+        "link": "https://www.cna.com.tw/news/aopl/202612270004.aspx",
+        "published_at": "2026-12-26T18:25:45+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "川普考虑对古巴动武 美媒：美军10多架空中加油机抵佛罗里达州",
+        "link": "https://www.cna.com.tw/news/aopl/202612270003.aspx",
+        "published_at": "2026-12-26T17:55:43+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
       {
         "title": "奈及利亚耶诞节食物发放再传踩踏 至少20名妇女丧生",
         "link": "https://www.cna.com.tw/news/aopl/202612270002.aspx",
@@ -33,26 +159,36 @@
         "cached": false
       }
     ],
-    "last_success": "2026-12-26T18:30:19.795929+00:00"
+    "last_success": "2026-12-26T22:20:34.666999+00:00"
   },
   "中央社财经": {
-    "items": [],
-    "last_success": "2026-12-26T18:30:19.795929+00:00"
+    "items": [
+      {
+        "title": "加拿大罗杰斯通讯爆资安事件 部分用户个资恐遭存取",
+        "link": "https://www.cna.com.tw/news/aopl/202612270008.aspx",
+        "published_at": "2026-12-26T20:18:56+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      }
+    ],
+    "last_success": "2026-12-26T22:20:34.666999+00:00"
   },
   "中央社科技": {
     "items": [],
-    "last_success": "2026-12-26T18:30:19.795929+00:00"
+    "last_success": "2026-12-26T22:20:34.666999+00:00"
   },
   "中央社健康": {
     "items": [],
-    "last_success": "2026-12-26T18:30:19.795929+00:00"
+    "last_success": "2026-12-26T22:20:34.666999+00:00"
   },
   "联合国健康": {
     "items": [],
-    "last_success": "2026-12-26T18:30:19.795929+00:00"
+    "last_success": "2026-12-26T22:20:34.666999+00:00"
   },
   "Bing中文国际": {
     "items": [],
-    "last_success": "2026-12-26T18:30:19.795929+00:00"
+    "last_success": "2026-12-26T22:20:34.666999+00:00"
   }
 }
