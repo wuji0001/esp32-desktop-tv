@@ -1,7 +1,7 @@
 {
   "BBC中文": {
     "items": [],
-    "last_success": "2026-12-26T22:20:34.666999+00:00"
+    "last_success": "2026-12-27T01:44:05.342670+00:00"
   },
   "RFI中文": {
     "items": [
@@ -87,14 +87,77 @@
         "cached": false
       }
     ],
-    "last_success": "2026-12-26T22:20:34.666999+00:00"
+    "last_success": "2026-12-27T01:44:05.342670+00:00"
   },
   "DW中文": {
     "items": [],
-    "last_success": "2026-12-26T22:20:34.666999+00:00"
+    "last_success": "2026-12-27T01:44:05.342670+00:00"
   },
   "中央社国际": {
     "items": [
+      {
+        "title": "美大批军机船舰逼近古巴 外界揣测动武可能性增加",
+        "link": "https://www.cna.com.tw/news/aopl/202612270015.aspx",
+        "published_at": "2026-12-27T00:22:16+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "俄无人机闯波兰空域 北约东翼遭入侵事件频传",
+        "link": "https://www.cna.com.tw/news/aopl/202612270014.aspx",
+        "published_at": "2026-12-27T00:02:14+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "以军空袭贝鲁特锁定真主党参谋长 死讯尚待确认",
+        "link": "https://www.cna.com.tw/news/aopl/202612270013.aspx",
+        "published_at": "2026-12-26T23:56:12+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "罗马抗通膨观光热度不减 耶诞跨年预计吸客逾81万人",
+        "link": "https://www.cna.com.tw/news/aopl/202612270012.aspx",
+        "published_at": "2026-12-26T23:43:09+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "青年运动飞弹残骸坠落沙乌地首都 酿2死24伤",
+        "link": "https://www.cna.com.tw/news/aopl/202612270011.aspx",
+        "published_at": "2026-12-26T22:14:04+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "美驻联合国大使称古巴政权摇摇欲坠 两党议员反对军事干预",
+        "link": "https://www.cna.com.tw/news/aopl/202612270010.aspx",
+        "published_at": "2026-12-26T21:44:01+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "音乐剧「汉密尔顿」搬演美国建国史 纽时：中国巡演未获准",
+        "link": "https://www.cna.com.tw/news/aopl/202612270009.aspx",
+        "published_at": "2026-12-26T21:33:59+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
       {
         "title": "加拿大罗杰斯通讯爆资安事件 部分用户个资恐遭存取",
         "link": "https://www.cna.com.tw/news/aopl/202612270008.aspx",
@@ -159,10 +222,19 @@
         "cached": false
       }
     ],
-    "last_success": "2026-12-26T22:20:34.666999+00:00"
+    "last_success": "2026-12-27T01:44:05.342670+00:00"
   },
   "中央社财经": {
     "items": [
+      {
+        "title": "台湾超越中国成美国第3大进口来源 近一年达9.7兆元",
+        "link": "https://www.cna.com.tw/news/afe/202612270017.aspx",
+        "published_at": "2026-12-27T00:26:21+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
       {
         "title": "加拿大罗杰斯通讯爆资安事件 部分用户个资恐遭存取",
         "link": "https://www.cna.com.tw/news/aopl/202612270008.aspx",
@@ -173,22 +245,22 @@
         "cached": false
       }
     ],
-    "last_success": "2026-12-26T22:20:34.666999+00:00"
+    "last_success": "2026-12-27T01:44:05.342670+00:00"
   },
   "中央社科技": {
     "items": [],
-    "last_success": "2026-12-26T22:20:34.666999+00:00"
+    "last_success": "2026-12-27T01:44:05.342670+00:00"
   },
   "中央社健康": {
     "items": [],
-    "last_success": "2026-12-26T22:20:34.666999+00:00"
+    "last_success": "2026-12-27T01:44:05.342670+00:00"
   },
   "联合国健康": {
     "items": [],
-    "last_success": "2026-12-26T22:20:34.666999+00:00"
+    "last_success": "2026-12-27T01:44:05.342670+00:00"
   },
   "Bing中文国际": {
     "items": [],
-    "last_success": "2026-12-26T22:20:34.666999+00:00"
+    "last_success": "2026-12-27T01:44:05.342670+00:00"
   }
 }
