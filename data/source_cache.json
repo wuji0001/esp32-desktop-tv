@@ -1,7 +1,35 @@
 {
   "BBC中文": {
-    "items": [],
-    "last_success": "2026-12-27T23:03:53.013309+00:00"
+    "items": [
+      {
+        "title": "Z世代、AI 与塔罗牌：透过聊天机器人寻求关系连结的年轻人",
+        "link": "https://www.bbc.com/zhongwen/articles/c6vgg78mx2j4o/trad?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-28T00:25:21+00:00",
+        "source": "BBC",
+        "via": "BBC",
+        "category": "科技",
+        "cached": false
+      },
+      {
+        "title": "2026中国年终回顾：高层反腐、习特会晤、经济与就业",
+        "link": "https://www.bbc.com/zhongwen/articles/cmlyyv9ekldno/trad?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-28T00:24:56+00:00",
+        "source": "BBC",
+        "via": "BBC",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "香港资料外泄事故激增，AI如何改变网络攻击？",
+        "link": "https://www.bbc.com/zhongwen/articles/c9zrrlmk304yo/trad?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-28T00:24:43+00:00",
+        "source": "BBC",
+        "via": "BBC",
+        "category": "全球",
+        "cached": false
+      }
+    ],
+    "last_success": "2026-12-28T02:46:13.360058+00:00"
   },
   "RFI中文": {
     "items": [
@@ -78,14 +106,68 @@
         "cached": false
       }
     ],
-    "last_success": "2026-12-27T23:03:53.013309+00:00"
+    "last_success": "2026-12-28T02:46:13.360058+00:00"
   },
   "DW中文": {
     "items": [],
-    "last_success": "2026-12-27T23:03:53.013309+00:00"
+    "last_success": "2026-12-28T02:46:13.360058+00:00"
   },
   "中央社国际": {
     "items": [
+      {
+        "title": "化学教授变身塞尔维亚总统 赛契奇矢言改变国家价值观",
+        "link": "https://www.cna.com.tw/news/aopl/202612280024.aspx",
+        "published_at": "2026-12-28T01:21:21+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "美国反对中国在台湾以东海域「执法」 批北京刻意胁迫",
+        "link": "https://www.cna.com.tw/news/aipl/202612280023.aspx",
+        "published_at": "2026-12-28T01:18:19+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "美伊开战近10个月 伊朗称核活动「比以前更强大」",
+        "link": "https://www.cna.com.tw/news/aopl/202612280021.aspx",
+        "published_at": "2026-12-28T01:10:15+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "川普称联准会是美国头号敌人 危险程度更胜中俄",
+        "link": "https://www.cna.com.tw/news/aopl/202612280019.aspx",
+        "published_at": "2026-12-28T01:06:10+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "川普不签署也不否决 AI晶片管制法案仍将于1/2生效",
+        "link": "https://www.cna.com.tw/news/aopl/202612280012.aspx",
+        "published_at": "2026-12-27T23:56:55+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "川普改口拒签晶片管制法案 称伤美中关系与美农民",
+        "link": "https://www.cna.com.tw/news/aopl/202612280009.aspx",
+        "published_at": "2026-12-27T22:12:45+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
       {
         "title": "川普政府考虑对古巴动武 民主党议员齐声反对",
         "link": "https://www.cna.com.tw/news/aopl/202612280008.aspx",
@@ -141,26 +223,110 @@
         "cached": false
       }
     ],
-    "last_success": "2026-12-27T23:03:53.013309+00:00"
+    "last_success": "2026-12-28T02:46:13.360058+00:00"
   },
   "中央社财经": {
-    "items": [],
-    "last_success": "2026-12-27T23:03:53.013309+00:00"
+    "items": [
+      {
+        "title": "台股早盘跌780点 科技股领跌",
+        "link": "https://www.cna.com.tw/news/afe/202612280025.aspx",
+        "published_at": "2026-12-28T01:32:23+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "忧AI产业财务恶化 超大云端业者违约避险成本飙新高",
+        "link": "https://www.cna.com.tw/news/afe/202612280022.aspx",
+        "published_at": "2026-12-28T01:14:17+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "新台币开盘升0.3分 为32.04元",
+        "link": "https://www.cna.com.tw/news/afe/202612280020.aspx",
+        "published_at": "2026-12-28T01:06:12+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "台股开盘跌74.31点",
+        "link": "https://www.cna.com.tw/news/afe/202612280018.aspx",
+        "published_at": "2026-12-28T01:05:08+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "华邦电资讯系统遭骇 资料是否外泄在调查评估中",
+        "link": "https://www.cna.com.tw/news/afe/202612280015.aspx",
+        "published_at": "2026-12-28T00:23:01+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "法人：台股2026年封关倒数 年底作帐行情受关注",
+        "link": "https://www.cna.com.tw/news/afe/202612280011.aspx",
+        "published_at": "2026-12-27T23:44:52+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      }
+    ],
+    "last_success": "2026-12-28T02:46:13.360058+00:00"
   },
   "中央社科技": {
-    "items": [],
-    "last_success": "2026-12-27T23:03:53.013309+00:00"
+    "items": [
+      {
+        "title": "辉达布局前沿AI模型 收购Hugging Face成关键拼图",
+        "link": "https://www.cna.com.tw/news/ait/202612280016.aspx",
+        "published_at": "2026-12-28T00:42:04+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "科技",
+        "cached": false
+      }
+    ],
+    "last_success": "2026-12-28T02:46:13.360058+00:00"
   },
   "中央社健康": {
     "items": [],
-    "last_success": "2026-12-27T23:03:53.013309+00:00"
+    "last_success": "2026-12-28T02:46:13.360058+00:00"
   },
   "联合国健康": {
     "items": [],
-    "last_success": "2026-12-27T23:03:53.013309+00:00"
+    "last_success": "2026-12-28T02:46:13.360058+00:00"
   },
   "Bing中文国际": {
-    "items": [],
-    "last_success": "2026-12-27T23:03:53.013309+00:00"
+    "items": [
+      {
+        "title": "2026中国年终回顾：高层反腐、习特会晤、经济与就业",
+        "link": "https://www.bbc.com/zhongwen/articles/cmlyyv9ekldno/simp",
+        "published_at": "2026-12-27T16:00:00+00:00",
+        "source": "BBC",
+        "via": "Bing News",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "Z世代、AI 与塔罗牌：透过聊天机器人寻求关系连结的年轻人",
+        "link": "https://www.bbc.com/zhongwen/articles/c6vgg78mx2j4o/simp",
+        "published_at": "2026-12-27T16:00:00+00:00",
+        "source": "BBC",
+        "via": "Bing News",
+        "category": "科技",
+        "cached": false
+      }
+    ],
+    "last_success": "2026-12-28T02:46:13.360058+00:00"
   }
 }
