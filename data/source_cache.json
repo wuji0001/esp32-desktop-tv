@@ -1,10 +1,65 @@
 {
   "BBC中文": {
-    "items": [],
-    "last_success": "2026-12-28T20:59:20.310533+00:00"
+    "items": [
+      {
+        "title": "2026台湾回顾：安全压力持续、AI带动经济、九合一选举",
+        "link": "https://www.bbc.com/zhongwen/articles/cr15534dyvejo/trad?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-29T00:27:11+00:00",
+        "source": "BBC",
+        "via": "BBC",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "美国对古巴策动「精准打击」后 会发生甚么事？",
+        "link": "https://www.bbc.com/zhongwen/articles/ckz74xyy5202o/trad?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-29T00:26:45+00:00",
+        "source": "BBC",
+        "via": "BBC",
+        "category": "全球",
+        "cached": false
+      }
+    ],
+    "last_success": "2026-12-29T03:36:15.451332+00:00"
   },
   "RFI中文": {
     "items": [
+      {
+        "title": "美国将中国芯片巨头长鑫存储移出涉军企业名单",
+        "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261228-%E7%BE%8E%E5%9B%BD%E5%B0%86%E4%B8%AD%E5%9B%BD%E8%8A%AF%E7%89%87%E5%B7%A8%E5%A4%B4%E9%95%BF%E9%91%AB%E5%AD%98%E5%82%A8%E7%A7%BB%E5%87%BA%E6%B6%89%E5%86%9B%E4%BC%81%E4%B8%9A%E5%90%8D%E5%8D%95",
+        "published_at": "2026-12-28T21:35:01+00:00",
+        "source": "RFI",
+        "via": "RFI",
+        "category": "科技",
+        "cached": false
+      },
+      {
+        "title": "欧洲多地爆发声援古巴示威 数千人抗议美国军事打击",
+        "link": "https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261228-%E6%AC%A7%E6%B4%B2%E5%A4%9A%E5%9C%B0%E7%88%86%E5%8F%91%E5%A3%B0%E6%8F%B4%E5%8F%A4%E5%B7%B4%E7%A4%BA%E5%A8%81-%E6%95%B0%E5%8D%83%E4%BA%BA%E6%8A%97%E8%AE%AE%E7%BE%8E%E5%9B%BD%E5%86%9B%E4%BA%8B%E6%89%93%E5%87%BB",
+        "published_at": "2026-12-28T21:32:28+00:00",
+        "source": "RFI",
+        "via": "RFI",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "美国空袭古巴遭国际社会广泛谴责 中俄要求安理会召开紧急会议",
+        "link": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261228-%E7%BE%8E%E5%9B%BD%E7%A9%BA%E8%A2%AD%E5%8F%A4%E5%B7%B4%E9%81%AD%E5%9B%BD%E9%99%85%E7%A4%BE%E4%BC%9A%E5%B9%BF%E6%B3%9B%E8%B0%B4%E8%B4%A3-%E4%B8%AD%E4%BF%84%E8%A6%81%E6%B1%82%E5%AE%89%E7%90%86%E4%BC%9A%E5%8F%AC%E5%BC%80%E7%B4%A7%E6%80%A5%E4%BC%9A%E8%AE%AE",
+        "published_at": "2026-12-28T21:27:44+00:00",
+        "source": "RFI",
+        "via": "RFI",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "特朗普空袭古巴后威胁采取进一步军事行动 哈瓦那宣布与美国断交",
+        "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261228-%E7%89%B9%E6%9C%97%E6%99%AE%E7%A9%BA%E8%A2%AD%E5%8F%A4%E5%B7%B4%E5%90%8E%E5%A8%81%E8%83%81%E9%87%87%E5%8F%96%E8%BF%9B%E4%B8%80%E6%AD%A5%E5%86%9B%E4%BA%8B%E8%A1%8C%E5%8A%A8-%E5%93%88%E7%93%A6%E9%82%A3%E5%AE%A3%E5%B8%83%E4%B8%8E%E7%BE%8E%E5%9B%BD%E6%96%AD%E4%BA%A4",
+        "published_at": "2026-12-28T21:23:47+00:00",
+        "source": "RFI",
+        "via": "RFI",
+        "category": "全球",
+        "cached": false
+      },
       {
         "title": "俄导弹被芬兰击落：普京承认有责，并称是“技术故障”",
         "link": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261228-%E4%BF%84%E5%AF%BC%E5%BC%B9%E8%A2%AB%E8%8A%AC%E5%85%B0%E5%87%BB%E8%90%BD-%E6%99%AE%E4%BA%AC%E6%89%BF%E8%AE%A4%E6%9C%89%E8%B4%A3%EF%BC%8C%E5%B9%B6%E7%A7%B0%E6%98%AF-%E6%8A%80%E6%9C%AF%E6%95%85%E9%9A%9C",
@@ -60,14 +115,176 @@
         "cached": false
       }
     ],
-    "last_success": "2026-12-28T20:59:20.310533+00:00"
+    "last_success": "2026-12-29T03:36:15.451332+00:00"
   },
   "DW中文": {
     "items": [],
-    "last_success": "2026-12-28T20:59:20.310533+00:00"
+    "last_success": "2026-12-29T03:36:15.451332+00:00"
   },
   "中央社国际": {
     "items": [
+      {
+        "title": "美军空袭古巴 菲律宾表关切吁遵守国际法",
+        "link": "https://www.cna.com.tw/news/aopl/202612290044.aspx",
+        "published_at": "2026-12-29T02:38:02+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "美袭古巴不只为无人机 美媒曝背后藏美中俄三方角力",
+        "link": "https://www.cna.com.tw/news/aopl/202612290043.aspx",
+        "published_at": "2026-12-29T02:33:00+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "从燃料封锁到32枚精准炸弹 川普对古巴施压1年时间轴",
+        "link": "https://www.cna.com.tw/news/aopl/202612290041.aspx",
+        "published_at": "2026-12-29T02:22:55+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "河内空污全球前5 祭假日免费大众运输推减碳转型",
+        "link": "https://www.cna.com.tw/news/aopl/202612290038.aspx",
+        "published_at": "2026-12-29T02:16:49+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "澳洲南部面临灾难性野火威胁 当局吁高风险区民众撤离",
+        "link": "https://www.cna.com.tw/news/aopl/202612290037.aspx",
+        "published_at": "2026-12-29T02:10:47+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "川普宣称国安威胁 专家：古巴无人机体积小且阳春",
+        "link": "https://www.cna.com.tw/news/aopl/202612290035.aspx",
+        "published_at": "2026-12-29T02:06:42+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "捷克多家金融机构遭网攻 专家：骇客用AI、企业传统防御跟不上",
+        "link": "https://www.cna.com.tw/news/aopl/202612290032.aspx",
+        "published_at": "2026-12-29T01:49:36+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "美空袭哈瓦那引反弹 欧洲多国民众上街高喊「别碰古巴」",
+        "link": "https://www.cna.com.tw/news/aopl/202612290027.aspx",
+        "published_at": "2026-12-29T01:11:25+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "美袭古巴川普称因应直接威胁 法律争议解析一次看",
+        "link": "https://www.cna.com.tw/news/aopl/202612290026.aspx",
+        "published_at": "2026-12-29T01:09:22+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "防堵AI破解加密机制 Google推Gemini防护措施",
+        "link": "https://www.cna.com.tw/news/aopl/202612290022.aspx",
+        "published_at": "2026-12-29T00:46:14+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "科技",
+        "cached": false
+      },
+      {
+        "title": "美投资移民门槛修法后首度调升 明年起一般投资须4129万元增幅约19%",
+        "link": "https://www.cna.com.tw/news/aopl/202612290021.aspx",
+        "published_at": "2026-12-29T00:42:11+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "美国空袭古巴 捷克外长：愿以自家经验助哈瓦那民主转型",
+        "link": "https://www.cna.com.tw/news/aopl/202612290020.aspx",
+        "published_at": "2026-12-29T00:41:09+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "俄罗斯飞弹闯芬兰领空遭击落 普丁认责致歉称故障",
+        "link": "https://www.cna.com.tw/news/aopl/202612290018.aspx",
+        "published_at": "2026-12-29T00:16:05+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "安理会29日将开会讨论美国攻击古巴 欧盟吁局势降温尊重国际法",
+        "link": "https://www.cna.com.tw/news/aopl/202612290017.aspx",
+        "published_at": "2026-12-29T00:07:02+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "美民主党将主导国会 引用战争权力法限制古巴与中东战事",
+        "link": "https://www.cna.com.tw/news/aopl/202612290015.aspx",
+        "published_at": "2026-12-28T23:48:58+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "美军攻击古巴 巴西总统忧冲突波及拉美拟致函联合国",
+        "link": "https://www.cna.com.tw/news/aopl/202612290014.aspx",
+        "published_at": "2026-12-28T23:42:56+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "中国DRAM大厂长鑫存储 被美国防部移出黑名单",
+        "link": "https://www.cna.com.tw/news/aopl/202612290011.aspx",
+        "published_at": "2026-12-28T21:19:45+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "美军空袭哈瓦那 古巴要求联合国安理会开紧急会议",
+        "link": "https://www.cna.com.tw/news/aopl/202612290010.aspx",
+        "published_at": "2026-12-28T20:47:42+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
       {
         "title": "古巴总统首度在空袭后于电视露面 称无意攻击美国",
         "link": "https://www.cna.com.tw/news/aopl/202612290009.aspx",
@@ -85,39 +302,120 @@
         "via": "中央社",
         "category": "全球",
         "cached": false
-      },
-      {
-        "title": "日圆贬至7月以来新低 美袭古巴引发避险潮",
-        "link": "https://www.cna.com.tw/news/aopl/202612290006.aspx",
-        "published_at": "2026-12-28T17:44:31+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "全球",
-        "cached": false
-      },
-      {
-        "title": "川普称空袭哈瓦那为首阶段 未设古巴政权更迭期限",
-        "link": "https://www.cna.com.tw/news/aopl/202612290004.aspx",
-        "published_at": "2026-12-28T17:22:26+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "全球",
-        "cached": false
-      },
-      {
-        "title": "美军攻击古巴 川普：确保美国在西半球不受威胁",
-        "link": "https://www.cna.com.tw/news/aopl/202612290002.aspx",
-        "published_at": "2026-12-28T16:02:17+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "全球",
-        "cached": false
       }
     ],
-    "last_success": "2026-12-28T20:59:20.310533+00:00"
+    "last_success": "2026-12-29T03:36:15.451332+00:00"
   },
   "中央社财经": {
     "items": [
+      {
+        "title": "台股盘中涨逾800点 PCB与CPO股走强",
+        "link": "https://www.cna.com.tw/news/afe/202612290051.aspx",
+        "published_at": "2026-12-29T03:02:17+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "卓荣泰：台湾就是台湾 盼国际正视科技实力与区域和平贡献",
+        "link": "https://www.cna.com.tw/news/afe/202612290049.aspx",
+        "published_at": "2026-12-29T02:50:13+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "传明年先进制程涨价 台积电：与客户合作提供价值",
+        "link": "https://www.cna.com.tw/news/afe/202612290042.aspx",
+        "published_at": "2026-12-29T02:24:58+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "美晶片出口管制法案将生效 经长：AI趋势不变、订单持续",
+        "link": "https://www.cna.com.tw/news/afe/202612290033.aspx",
+        "published_at": "2026-12-29T01:54:38+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "捷克多家金融机构遭网攻 专家：骇客用AI、企业传统防御跟不上",
+        "link": "https://www.cna.com.tw/news/aopl/202612290032.aspx",
+        "published_at": "2026-12-29T01:49:36+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "台股早盘涨近600点 站上38000点",
+        "link": "https://www.cna.com.tw/news/afe/202612290029.aspx",
+        "published_at": "2026-12-29T01:16:29+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "新台币开盘贬1.9分 为33.05元",
+        "link": "https://www.cna.com.tw/news/afe/202612290025.aspx",
+        "published_at": "2026-12-29T01:06:20+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "台股开盘涨359.99点",
+        "link": "https://www.cna.com.tw/news/afe/202612290024.aspx",
+        "published_at": "2026-12-29T01:03:18+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "美投资移民门槛修法后首度调升 明年起一般投资须4129万元",
+        "link": "https://www.cna.com.tw/news/aopl/202612290021.aspx",
+        "published_at": "2026-12-29T00:42:11+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "费半涨0.84%台指期夜盘扬 投顾：台股观察反弹力道",
+        "link": "https://www.cna.com.tw/news/afe/202612290016.aspx",
+        "published_at": "2026-12-28T23:55:00+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "古巴遭空袭加剧地缘政治不确定性 美股多小幅收低",
+        "link": "https://www.cna.com.tw/news/afe/202612290013.aspx",
+        "published_at": "2026-12-28T22:14:50+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "美元走强压过地缘政治风险 国际油价下滑",
+        "link": "https://www.cna.com.tw/news/afe/202612290012.aspx",
+        "published_at": "2026-12-28T21:40:47+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
       {
         "title": "日圆贬至7月以来新低 美袭古巴引发避险潮",
         "link": "https://www.cna.com.tw/news/aopl/202612290006.aspx",
@@ -137,22 +435,42 @@
         "cached": false
       }
     ],
-    "last_success": "2026-12-28T20:59:20.310533+00:00"
+    "last_success": "2026-12-29T03:36:15.451332+00:00"
   },
   "中央社科技": {
-    "items": [],
-    "last_success": "2026-12-28T20:59:20.310533+00:00"
+    "items": [
+      {
+        "title": "防堵AI破解加密机制 Google推Gemini防护措施",
+        "link": "https://www.cna.com.tw/news/aopl/202612290022.aspx",
+        "published_at": "2026-12-29T00:46:14+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "科技",
+        "cached": false
+      }
+    ],
+    "last_success": "2026-12-29T03:36:15.451332+00:00"
   },
   "中央社健康": {
-    "items": [],
-    "last_success": "2026-12-28T20:59:20.310533+00:00"
+    "items": [
+      {
+        "title": "肺癌连4年登10大癌症榜首 113年近14万人罹癌",
+        "link": "https://www.cna.com.tw/news/ahel/202612290034.aspx",
+        "published_at": "2026-12-29T02:01:40+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "医疗",
+        "cached": false
+      }
+    ],
+    "last_success": "2026-12-29T03:36:15.451332+00:00"
   },
   "联合国健康": {
     "items": [],
-    "last_success": "2026-12-28T20:59:20.310533+00:00"
+    "last_success": "2026-12-29T03:36:15.451332+00:00"
   },
   "Bing中文国际": {
     "items": [],
-    "last_success": "2026-12-28T20:59:20.310533+00:00"
+    "last_success": "2026-12-29T03:36:15.451332+00:00"
   }
 }
