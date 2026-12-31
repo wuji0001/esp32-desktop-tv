@@ -2,6 +2,60 @@
   "BBC中文": {
     "items": [
       {
+        "title": "特朗普签署法律禁止中国电动车进口美国15年",
+        "link": "https://www.bbc.com/zhongwen/articles/cx4gg2dnn8e2o/trad?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-31T07:27:38+00:00",
+        "source": "BBC",
+        "via": "BBC",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "美国领导层如何解释对古巴的空袭？",
+        "link": "https://www.bbc.com/zhongwen/articles/ckreeq9wlpe4o/trad?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-31T06:02:32+00:00",
+        "source": "BBC",
+        "via": "BBC",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "泄露录音称人类「愚蠢」并使用侮辱性言辞 Meta AI 主管致歉",
+        "link": "https://www.bbc.com/zhongwen/articles/cwdrrg3dd2leo/trad?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-31T05:41:10+00:00",
+        "source": "BBC",
+        "via": "BBC",
+        "category": "科技",
+        "cached": false
+      },
+      {
+        "title": "Gucci母公司老板为「把大户当挤乳牛般榨取」言论道歉",
+        "link": "https://www.bbc.com/zhongwen/articles/c6y00yj1rxxyo/trad?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-31T03:56:48+00:00",
+        "source": "BBC",
+        "via": "BBC",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "李敖故居清拆前 走进台北书房阅读他的争议人生",
+        "link": "https://www.bbc.com/zhongwen/articles/c38xx40y7nwzo/trad?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-31T02:46:05+00:00",
+        "source": "BBC",
+        "via": "BBC",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "《沙丘3》中国首映礼取消后获准上映",
+        "link": "https://www.bbc.com/zhongwen/articles/cwlyy1g572xro/trad?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-31T02:25:00+00:00",
+        "source": "BBC",
+        "via": "BBC",
+        "category": "全球",
+        "cached": false
+      },
+      {
         "title": "跨年烟火为何如此缤纷？揭开绚丽色彩背后的化学原理",
         "link": "https://www.bbc.com/zhongwen/articles/cwdddyl5nmzeo/trad?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-31T00:23:43+00:00",
@@ -29,10 +83,28 @@
         "cached": false
       }
     ],
-    "last_success": "2026-12-31T01:49:29.781551+00:00"
+    "last_success": "2026-12-31T08:42:55.549868+00:00"
   },
   "RFI中文": {
     "items": [
+      {
+        "title": "专家警告特朗普空袭古巴恐被北京用来合理化对台施压",
+        "link": "https://www.rfi.fr/cn/%E6%B8%AF%E6%BE%B3%E5%8F%B0/20261231-%E4%B8%93%E5%AE%B6%E8%AD%A6%E5%91%8A%E7%89%B9%E6%9C%97%E6%99%AE%E7%A9%BA%E8%A2%AD%E5%8F%A4%E5%B7%B4%E6%81%90%E8%A2%AB%E5%8C%97%E4%BA%AC%E7%94%A8%E6%9D%A5%E5%90%88%E7%90%86%E5%8C%96%E5%AF%B9%E5%8F%B0%E6%96%BD%E5%8E%8B",
+        "published_at": "2026-12-31T08:34:28+00:00",
+        "source": "RFI",
+        "via": "RFI",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "港府称与缅甸加强打击电骗 惟「黑工」命案揭电骗网络在港活跃多年却未被发现",
+        "link": "https://www.rfi.fr/cn/%E6%B8%AF%E6%BE%B3%E5%8F%B0/20261231-%E6%B8%AF%E5%BA%9C%E7%A7%B0%E4%B8%8E%E7%BC%85%E7%94%B8%E5%8A%A0%E5%BC%BA%E6%89%93%E5%87%BB%E7%94%B5%E9%AA%97-%E6%83%9F-%E9%BB%91%E5%B7%A5-%E5%91%BD%E6%A1%88%E6%8F%AD%E7%94%B5%E9%AA%97%E7%BD%91%E7%BB%9C%E5%9C%A8%E6%B8%AF%E6%B4%BB%E8%B7%83%E5%A4%9A%E5%B9%B4%E5%8D%B4%E6%9C%AA%E8%A2%AB%E5%8F%91%E7%8E%B0",
+        "published_at": "2026-12-31T08:25:46+00:00",
+        "source": "RFI",
+        "via": "RFI",
+        "category": "全球",
+        "cached": false
+      },
       {
         "title": "美国联邦法官认为特朗普旗下Truth Social付费访问服务可能违宪",
         "link": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261230-%E7%BE%8E%E5%9B%BD%E8%81%94%E9%82%A6%E6%B3%95%E5%AE%98%E8%AE%A4%E4%B8%BA%E7%89%B9%E6%9C%97%E6%99%AE%E6%97%97%E4%B8%8Btruth-social%E4%BB%98%E8%B4%B9%E8%AE%BF%E9%97%AE%E6%9C%8D%E5%8A%A1%E5%8F%AF%E8%83%BD%E8%BF%9D%E5%AE%AA",
@@ -133,204 +205,393 @@
         "cached": false
       }
     ],
-    "last_success": "2026-12-31T01:49:29.781551+00:00"
+    "last_success": "2026-12-31T08:42:55.549868+00:00"
   },
   "DW中文": {
     "items": [],
-    "last_success": "2026-12-31T01:49:29.781551+00:00"
+    "last_success": "2026-12-31T08:42:55.549868+00:00"
   },
   "中央社国际": {
     "items": [
       {
-        "title": "联准会官员忧通膨压力持续 2027年可能再升息两次",
-        "link": "https://www.cna.com.tw/news/aopl/202612310022.aspx",
-        "published_at": "2026-12-31T00:13:13+00:00",
+        "title": "谁流亡谁坐牢？黄台仰回望香港抗争世代",
+        "link": "https://www.cna.com.tw/news/aopl/202612310179.aspx",
+        "published_at": "2026-12-31T07:35:51+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "控Meta裁员纳AI评分 前员工提告歧视求复职遭驳回",
+        "link": "https://www.cna.com.tw/news/aopl/202612310159.aspx",
+        "published_at": "2026-12-31T06:33:08+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "印尼爪哇岛外海强震建筑受损 峇里岛有感",
+        "link": "https://www.cna.com.tw/news/aopl/202612310154.aspx",
+        "published_at": "2026-12-31T06:23:58+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "中国公务船频在钓鱼台邻接区现踪 航行天数创新高",
+        "link": "https://www.cna.com.tw/news/aopl/202612310150.aspx",
+        "published_at": "2026-12-31T06:17:49+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "川普签法案 美将禁止中国汽车进口至少到2042年",
+        "link": "https://www.cna.com.tw/news/aopl/202612310149.aspx",
+        "published_at": "2026-12-31T06:17:47+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "印尼能源补贴支出暴增 政府检讨燃油价格",
+        "link": "https://www.cna.com.tw/news/aopl/202612310146.aspx",
+        "published_at": "2026-12-31T06:08:40+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "战火、AI威胁与气候灾难交织 全球告别动荡2026年",
+        "link": "https://www.cna.com.tw/news/aopl/202612310135.aspx",
+        "published_at": "2026-12-31T05:47:17+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "俄乌跨年停火生效 克宫称最快可能1月阿布达比谈判",
+        "link": "https://www.cna.com.tw/news/aopl/202612310131.aspx",
+        "published_at": "2026-12-31T05:37:10+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "马来西亚内阁改组延烧 巫统2027年1月9日决定党籍阁员去留",
+        "link": "https://www.cna.com.tw/news/aopl/202612310125.aspx",
+        "published_at": "2026-12-31T05:22:57+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "保护儿少 Snapchat与美多州达协议、和解金上看165亿",
+        "link": "https://www.cna.com.tw/news/aopl/202612310114.aspx",
+        "published_at": "2026-12-31T04:41:31+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "外国游客增与物价涨 熊本观光消费额创新高",
+        "link": "https://www.cna.com.tw/news/aopl/202612310106.aspx",
+        "published_at": "2026-12-31T04:20:14+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "中国南海再扩建羚羊礁跑道 专家揭胁迫施压越南意图",
+        "link": "https://www.cna.com.tw/news/aopl/202612310097.aspx",
+        "published_at": "2026-12-31T03:57:55+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "印尼爪哇岛外海地震 规模6.1未触发海啸警报",
+        "link": "https://www.cna.com.tw/news/aopl/202612310094.aspx",
+        "published_at": "2026-12-31T03:51:48+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "美超微晶片走私案爆内幕 诉状指辉达员工遭收买",
+        "link": "https://www.cna.com.tw/news/aopl/202612310091.aspx",
+        "published_at": "2026-12-31T03:47:42+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "伊朗官媒发AI暗杀川普影片 再掀两国敌对交锋",
+        "link": "https://www.cna.com.tw/news/aopl/202612310086.aspx",
+        "published_at": "2026-12-31T03:39:31+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "日本提防风雪乱新年交通 新潟1天降雪恐达1公尺",
+        "link": "https://www.cna.com.tw/news/aopl/202612310082.aspx",
+        "published_at": "2026-12-31T03:31:23+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "川普签法轮功保护法案 美将制裁涉中国强摘器官人士",
+        "link": "https://www.cna.com.tw/news/aopl/202612310062.aspx",
+        "published_at": "2026-12-31T03:01:40+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "金正恩：2027年要更重视对中关系 是北韩对外首要战略任务",
+        "link": "https://www.cna.com.tw/news/acn/202612310050.aspx",
+        "published_at": "2026-12-31T02:44:15+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "96岁索罗斯规划交棒 280亿美元家族办公室纳基金会",
+        "link": "https://www.cna.com.tw/news/aopl/202612310046.aspx",
+        "published_at": "2026-12-31T02:35:06+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "川普正式知会国会 称对古巴军事行动有限审慎减平民伤亡",
+        "link": "https://www.cna.com.tw/news/aopl/202612310036.aspx",
+        "published_at": "2026-12-31T02:18:45+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      }
+    ],
+    "last_success": "2026-12-31T08:42:55.549868+00:00"
+  },
+  "中央社财经": {
+    "items": [
+      {
+        "title": "台新银、新光银元旦合并 赖进渊勉励员工续创辉煌",
+        "link": "https://www.cna.com.tw/news/afe/202612310195.aspx",
+        "published_at": "2026-12-31T08:03:26+00:00",
         "source": "中央社",
         "via": "中央社",
         "category": "金融",
         "cached": false
       },
       {
-        "title": "加州将遇强烈风暴 CNN：玫瑰花车游行史上首度延期",
-        "link": "https://www.cna.com.tw/news/aopl/202612310021.aspx",
-        "published_at": "2026-12-31T00:06:11+00:00",
+        "title": "台股2026年涨点市值等创纪录 平均每户股民大赚222万元",
+        "link": "https://www.cna.com.tw/news/afe/202612310193.aspx",
+        "published_at": "2026-12-31T07:59:22+00:00",
         "source": "中央社",
         "via": "中央社",
-        "category": "全球",
+        "category": "金融",
         "cached": false
       },
       {
-        "title": "美国西岸豪雨大雪打乱新年假期 洛杉矶取消跨年晚会",
-        "link": "https://www.cna.com.tw/news/aopl/202612310019.aspx",
-        "published_at": "2026-12-30T23:57:07+00:00",
+        "title": "AI需求续强、传产订单回温 龚明鑫看好2027年经济成长",
+        "link": "https://www.cna.com.tw/news/afe/202612310188.aspx",
+        "published_at": "2026-12-31T07:47:11+00:00",
         "source": "中央社",
         "via": "中央社",
-        "category": "全球",
+        "category": "金融",
         "cached": false
       },
       {
-        "title": "法国蝉联全球最悲观国家 95%民众叹今年不好过",
-        "link": "https://www.cna.com.tw/news/aopl/202612310018.aspx",
-        "published_at": "2026-12-30T22:17:01+00:00",
+        "title": "瑞昱将前进CES 展示边缘装置至资料中心AI布局",
+        "link": "https://www.cna.com.tw/news/afe/202612310183.aspx",
+        "published_at": "2026-12-31T07:39:00+00:00",
         "source": "中央社",
         "via": "中央社",
-        "category": "全球",
+        "category": "金融",
         "cached": false
       },
       {
-        "title": "纽时：美人计疑云 北京利用律师接近美外交官",
-        "link": "https://www.cna.com.tw/news/aopl/202612310014.aspx",
-        "published_at": "2026-12-30T21:36:52+00:00",
+        "title": "精诚资讯董事会全面改选 林隆奋续任董事长",
+        "link": "https://www.cna.com.tw/news/afe/202612310178.aspx",
+        "published_at": "2026-12-31T07:34:49+00:00",
         "source": "中央社",
         "via": "中央社",
-        "category": "全球",
+        "category": "金融",
         "cached": false
       },
       {
-        "title": "乌克兰战俘遭囚逾2年获释 镜头前向家乡女友求婚",
-        "link": "https://www.cna.com.tw/news/aopl/202612310011.aspx",
-        "published_at": "2026-12-30T20:43:44+00:00",
+        "title": "日月光高雄厂深化资安治理 再获国际流程认证",
+        "link": "https://www.cna.com.tw/news/afe/202612310176.aspx",
+        "published_at": "2026-12-31T07:21:45+00:00",
         "source": "中央社",
         "via": "中央社",
-        "category": "全球",
+        "category": "金融",
         "cached": false
       },
       {
-        "title": "美空袭古巴前获无人机情资 传为政权内部异议者提供",
-        "link": "https://www.cna.com.tw/news/aopl/202612310010.aspx",
-        "published_at": "2026-12-30T20:42:42+00:00",
+        "title": "台股千金股今年增6档至33档 创意大涨220%最强",
+        "link": "https://www.cna.com.tw/news/afe/202612310172.aspx",
+        "published_at": "2026-12-31T07:16:36+00:00",
         "source": "中央社",
         "via": "中央社",
-        "category": "全球",
+        "category": "金融",
         "cached": false
       },
       {
-        "title": "尼坦雅胡拒搬出总理官邸 以色列新总理艾森科特被迫住饭店",
-        "link": "https://www.cna.com.tw/news/aopl/202612310009.aspx",
-        "published_at": "2026-12-30T18:56:38+00:00",
+        "title": "中华电市值破兆元 员工加薪3200元创历年新高",
+        "link": "https://www.cna.com.tw/news/afe/202612310169.aspx",
+        "published_at": "2026-12-31T07:12:30+00:00",
         "source": "中央社",
         "via": "中央社",
-        "category": "全球",
+        "category": "金融",
         "cached": false
       },
       {
-        "title": "川普下令攻击古巴 华邮民调：近6成美国人反对",
-        "link": "https://www.cna.com.tw/news/aopl/202612310008.aspx",
-        "published_at": "2026-12-30T18:55:36+00:00",
+        "title": "三大法人卖超台股214.14亿元",
+        "link": "https://www.cna.com.tw/news/afe/202612310168.aspx",
+        "published_at": "2026-12-31T07:09:28+00:00",
         "source": "中央社",
         "via": "中央社",
-        "category": "全球",
+        "category": "金融",
         "cached": false
       },
       {
-        "title": "纽时：SpaceX暗中用Anthropic AI训练Grok",
-        "link": "https://www.cna.com.tw/news/aopl/202612310005.aspx",
-        "published_at": "2026-12-30T17:32:29+00:00",
+        "title": "国税局：LINE诈骗税务通知压缩档藏木马 勿下载防个资外泄",
+        "link": "https://www.cna.com.tw/news/ahel/202612310166.aspx",
+        "published_at": "2026-12-31T07:02:24+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "台达电创办人郑崇华辞世 享寿92岁",
+        "link": "https://www.cna.com.tw/news/afe/202612310156.aspx",
+        "published_at": "2026-12-31T06:27:02+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "台股全年大涨9871点连3年涨点创高 连4年涨幅逾2成",
+        "link": "https://www.cna.com.tw/news/afe/202612310151.aspx",
+        "published_at": "2026-12-31T06:20:51+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "印尼能源补贴支出暴增 政府检讨燃油价格",
+        "link": "https://www.cna.com.tw/news/aopl/202612310146.aspx",
+        "published_at": "2026-12-31T06:08:40+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "1月电子期金融期齐跌",
+        "link": "https://www.cna.com.tw/news/afe/202612310143.aspx",
+        "published_at": "2026-12-31T06:05:34+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "1月台股期指跌320点",
+        "link": "https://www.cna.com.tw/news/afe/202612310142.aspx",
+        "published_at": "2026-12-31T06:01:32+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "台股跌240.64点",
+        "link": "https://www.cna.com.tw/news/afe/202612310139.aspx",
+        "published_at": "2026-12-31T05:53:25+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "经贸关系回暖 中国对加拿大部分农渔产品取消加征关税2年",
+        "link": "https://www.cna.com.tw/news/acn/202612310138.aspx",
+        "published_at": "2026-12-31T05:50:23+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "台泥：张安平明年续任董事长 将在台建置AI算力中心",
+        "link": "https://www.cna.com.tw/news/afe/202612310137.aspx",
+        "published_at": "2026-12-31T05:49:21+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "台股封关日下跌240点收38835点 全年大涨近万点创纪录",
+        "link": "https://www.cna.com.tw/news/afe/202612310136.aspx",
+        "published_at": "2026-12-31T05:47:19+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "台湾自制水下遥控无人载具突破千米海深 明年挑战1500公尺",
+        "link": "https://www.cna.com.tw/news/afe/202612310118.aspx",
+        "published_at": "2026-12-31T04:50:40+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      }
+    ],
+    "last_success": "2026-12-31T08:42:55.549868+00:00"
+  },
+  "中央社科技": {
+    "items": [
+      {
+        "title": "领先全球 斯里兰卡预计开放空中计程车载客观光",
+        "link": "https://www.cna.com.tw/news/ait/202612310085.aspx",
+        "published_at": "2026-12-31T03:38:29+00:00",
         "source": "中央社",
         "via": "中央社",
         "category": "科技",
         "cached": false
       },
-      {
-        "title": "古巴局势成契机 美媒：共和党金主劝进卢比欧问鼎白宫",
-        "link": "https://www.cna.com.tw/news/aopl/202612310004.aspx",
-        "published_at": "2026-12-30T17:01:26+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "全球",
-        "cached": false
-      },
-      {
-        "title": "川普称普丁希望结束战争 俄乌互控发动新一波攻击",
-        "link": "https://www.cna.com.tw/news/aopl/202612310003.aspx",
-        "published_at": "2026-12-30T16:22:23+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "全球",
-        "cached": false
-      }
-    ],
-    "last_success": "2026-12-31T01:49:29.781551+00:00"
-  },
-  "中央社财经": {
-    "items": [
-      {
-        "title": "新台币开盘贬1分 为33.06元",
-        "link": "https://www.cna.com.tw/news/afe/202612310025.aspx",
-        "published_at": "2026-12-31T01:07:21+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "金融",
-        "cached": false
-      },
-      {
-        "title": "台股开盘跌171.97点",
-        "link": "https://www.cna.com.tw/news/afe/202612310024.aspx",
-        "published_at": "2026-12-31T01:05:18+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "金融",
-        "cached": false
-      },
-      {
-        "title": "联准会官员忧通膨压力持续 2027年可能再升息两次",
-        "link": "https://www.cna.com.tw/news/aopl/202612310022.aspx",
-        "published_at": "2026-12-31T00:13:13+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "金融",
-        "cached": false
-      },
-      {
-        "title": "美股收黑台指期夜盘挫720点 法人：台股震荡筑底",
-        "link": "https://www.cna.com.tw/news/afe/202612310020.aspx",
-        "published_at": "2026-12-31T00:03:09+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "金融",
-        "cached": false
-      },
-      {
-        "title": "AI疑虑升温 美股收黑",
-        "link": "https://www.cna.com.tw/news/afe/202612310017.aspx",
-        "published_at": "2026-12-30T21:53:58+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "金融",
-        "cached": false
-      },
-      {
-        "title": "美原油库存大增 国际油价续跌",
-        "link": "https://www.cna.com.tw/news/afe/202612310012.aspx",
-        "published_at": "2026-12-30T21:05:47+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "金融",
-        "cached": false
-      },
-      {
-        "title": "市场关注美国利率走向 欧股收高",
-        "link": "https://www.cna.com.tw/news/afe/202612310006.aspx",
-        "published_at": "2026-12-30T17:42:31+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "金融",
-        "cached": false
-      },
-      {
-        "title": "纽时：SpaceX暗中用Anthropic AI训练Grok",
-        "link": "https://www.cna.com.tw/news/aopl/202612310005.aspx",
-        "published_at": "2026-12-30T17:32:29+00:00",
-        "source": "中央社",
-        "via": "中央社",
-        "category": "金融",
-        "cached": false
-      }
-    ],
-    "last_success": "2026-12-31T01:49:29.781551+00:00"
-  },
-  "中央社科技": {
-    "items": [
       {
         "title": "微软人工智慧主管预测：2027年恐发生严重AI失控事件",
         "link": "https://www.cna.com.tw/news/ait/202612310013.aspx",
@@ -341,21 +602,66 @@
         "cached": false
       }
     ],
-    "last_success": "2026-12-31T01:49:29.781551+00:00"
+    "last_success": "2026-12-31T08:42:55.549868+00:00"
   },
   "中央社健康": {
     "items": [],
-    "last_success": "2026-12-31T01:49:29.781551+00:00"
+    "last_success": "2026-12-31T08:42:55.549868+00:00"
   },
   "联合国健康": {
     "items": [],
-    "last_success": "2026-12-31T01:49:29.781551+00:00"
+    "last_success": "2026-12-31T08:42:55.549868+00:00"
   },
   "Bing中文国际": {
     "items": [
       {
+        "title": "泄露录音称人类“愚蠢”并使用侮辱性言辞 Meta AI主管致歉",
+        "link": "https://www.bbc.com/zhongwen/articles/cwdrrg3dd2leo/simp",
+        "published_at": "2026-12-30T16:00:00+00:00",
+        "source": "BBC",
+        "via": "Bing News",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "《沙丘3》中国首映礼取消后获准上映",
+        "link": "https://www.bbc.com/zhongwen/articles/cwlyy1g572xro/simp",
+        "published_at": "2026-12-30T16:00:00+00:00",
+        "source": "BBC",
+        "via": "Bing News",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "李敖故居清拆前 走进台北书房阅读他的争议人生",
+        "link": "https://www.bbc.com/zhongwen/articles/c38xx40y7nwzo/simp",
+        "published_at": "2026-12-30T16:00:00+00:00",
+        "source": "BBC",
+        "via": "Bing News",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "特朗普言论引发疑虑后 赖清德指“台湾就是台湾”",
+        "link": "https://www.bbc.com/zhongwen/articles/cklyyqrvyr9po/simp",
+        "published_at": "2026-12-30T16:00:00+00:00",
+        "source": "BBC",
+        "via": "Bing News",
+        "category": "全球",
+        "cached": false
+      },
+      {
         "title": "跨年烟火为何如此缤纷？揭开绚丽色彩背后的化学原理",
         "link": "https://www.bbc.com/zhongwen/articles/cwdddyl5nmzeo/simp",
+        "published_at": "2026-12-30T16:00:00+00:00",
+        "source": "BBC",
+        "via": "Bing News",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "台北故居清拆前 走进李敖书房",
+        "link": "https://www.bbc.com/zhongwen/articles/cm622zpjv6d3o/simp",
         "published_at": "2026-12-30T16:00:00+00:00",
         "source": "BBC",
         "via": "Bing News",
@@ -372,6 +678,6 @@
         "cached": false
       }
     ],
-    "last_success": "2026-12-31T01:49:29.781551+00:00"
+    "last_success": "2026-12-31T08:42:55.549868+00:00"
   }
 }
