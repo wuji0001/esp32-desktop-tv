@@ -1,10 +1,56 @@
 {
   "BBC中文": {
-    "items": [],
-    "last_success": "2026-12-31T22:22:29.790520+00:00"
+    "items": [
+      {
+        "title": "印控克什米尔雪崩造成严重伤亡",
+        "link": "https://www.bbc.com/zhongwen/articles/cmqll6np17zgo/trad?at_medium=RSS&at_campaign=rss",
+        "published_at": "2027-01-01T02:36:29+00:00",
+        "source": "BBC",
+        "via": "BBC",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "中风重生的苏珊大妈：「我想演唱007电影主题曲」",
+        "link": "https://www.bbc.com/zhongwen/articles/ckg55qvd9062o/trad?at_medium=RSS&at_campaign=rss",
+        "published_at": "2027-01-01T01:33:20+00:00",
+        "source": "BBC",
+        "via": "BBC",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "饮食与情绪的科学：吃对东西真的能让我们更开心吗？",
+        "link": "https://www.bbc.com/zhongwen/articles/c9gkkg3n2z54o/trad?at_medium=RSS&at_campaign=rss",
+        "published_at": "2027-01-01T01:33:18+00:00",
+        "source": "BBC",
+        "via": "BBC",
+        "category": "全球",
+        "cached": false
+      }
+    ],
+    "last_success": "2027-01-01T02:57:48.722877+00:00"
   },
   "RFI中文": {
     "items": [
+      {
+        "title": "加沙：以色列要求和平委员会4月中旬前解除哈马斯的武装",
+        "link": "https://www.rfi.fr/cn/%E4%B8%AD%E4%B8%9C/20261231-%E5%8A%A0%E6%B2%99-%E4%BB%A5%E8%89%B2%E5%88%97%E8%A6%81%E6%B1%82%E5%92%8C%E5%B9%B3%E5%A7%94%E5%91%98%E4%BC%9A4%E6%9C%88%E4%B8%AD%E6%97%AC%E5%89%8D%E8%A7%A3%E9%99%A4%E5%93%88%E9%A9%AC%E6%96%AF%E7%9A%84%E6%AD%A6%E8%A3%85",
+        "published_at": "2026-12-31T23:21:07+00:00",
+        "source": "RFI",
+        "via": "RFI",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "古巴国家主席：愿与美方通过“相互尊重的对话”解决分歧",
+        "link": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261231-%E5%8F%A4%E5%B7%B4%E5%9B%BD%E5%AE%B6%E4%B8%BB%E5%B8%AD-%E6%84%BF%E4%B8%8E%E7%BE%8E%E6%96%B9%E9%80%9A%E8%BF%87-%E7%9B%B8%E4%BA%92%E5%B0%8A%E9%87%8D%E7%9A%84%E5%AF%B9%E8%AF%9D-%E8%A7%A3%E5%86%B3%E5%88%86%E6%AD%A7",
+        "published_at": "2026-12-31T22:43:05+00:00",
+        "source": "RFI",
+        "via": "RFI",
+        "category": "全球",
+        "cached": false
+      },
       {
         "title": "以数据说话 菲律宾政府劝戒民众避免新年爆竹伤害",
         "link": "https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20261231-%E4%BB%A5%E6%95%B0%E6%8D%AE%E8%AF%B4%E8%AF%9D-%E8%8F%B2%E5%BE%8B%E5%AE%BE%E6%94%BF%E5%BA%9C%E5%8A%9D%E6%88%92%E6%B0%91%E4%BC%97%E9%81%BF%E5%85%8D%E6%96%B0%E5%B9%B4%E7%88%86%E7%AB%B9%E4%BC%A4%E5%AE%B3",
@@ -87,14 +133,68 @@
         "cached": false
       }
     ],
-    "last_success": "2026-12-31T22:22:29.790520+00:00"
+    "last_success": "2027-01-01T02:57:48.722877+00:00"
   },
   "DW中文": {
     "items": [],
-    "last_success": "2026-12-31T22:22:29.790520+00:00"
+    "last_success": "2027-01-01T02:57:48.722877+00:00"
   },
   "中央社国际": {
     "items": [
+      {
+        "title": "加总理批美提高汽车关税「毫无正当理由」 扬言反制",
+        "link": "https://www.cna.com.tw/news/aopl/202701010043.aspx",
+        "published_at": "2027-01-01T01:30:46+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "川普对进口精炼铜课征15%关税 全球铜价飙涨供应恐更吃紧",
+        "link": "https://www.cna.com.tw/news/aopl/202701010025.aspx",
+        "published_at": "2027-01-01T00:16:07+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "驻联合国大使转任白宫发言人 川普派环保署长代理",
+        "link": "https://www.cna.com.tw/news/aopl/202701010023.aspx",
+        "published_at": "2027-01-01T00:11:03+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "马克宏任内最后新年演说 坦言10年执政并非事事顺利",
+        "link": "https://www.cna.com.tw/news/aopl/202701010022.aspx",
+        "published_at": "2026-12-31T23:35:00+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "美国「人口时钟」新年1月倒著走 估每154秒减少1人",
+        "link": "https://www.cna.com.tw/news/aopl/202701010021.aspx",
+        "published_at": "2026-12-31T23:26:58+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "全球",
+        "cached": false
+      },
+      {
+        "title": "白宫：对加拿大汽车及零组件关税将提高至35%",
+        "link": "https://www.cna.com.tw/news/aopl/202701010019.aspx",
+        "published_at": "2026-12-31T22:38:51+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
       {
         "title": "马来西亚拉曼大学跨年夜遭炸弹恐吓 警方未发现可疑物品",
         "link": "https://www.cna.com.tw/news/aopl/202701010016.aspx",
@@ -141,10 +241,37 @@
         "cached": false
       }
     ],
-    "last_success": "2026-12-31T22:22:29.790520+00:00"
+    "last_success": "2027-01-01T02:57:48.722877+00:00"
   },
   "中央社财经": {
     "items": [
+      {
+        "title": "美股2026涨幅不如欧股 AI热潮与地缘风险成市场焦点",
+        "link": "https://www.cna.com.tw/news/afe/202701010024.aspx",
+        "published_at": "2027-01-01T00:13:05+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "白宫：对加拿大汽车及零组件关税将提高至35%",
+        "link": "https://www.cna.com.tw/news/aopl/202701010019.aspx",
+        "published_at": "2026-12-31T22:38:51+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
+      {
+        "title": "美股封关日收黑 标普500全年涨幅收敛至6%",
+        "link": "https://www.cna.com.tw/news/afe/202701010018.aspx",
+        "published_at": "2026-12-31T21:51:48+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "金融",
+        "cached": false
+      },
       {
         "title": "美伊战争推升油价 全年涨幅逾40%创2021年以来最大",
         "link": "https://www.cna.com.tw/news/afe/202701010017.aspx",
@@ -173,22 +300,32 @@
         "cached": false
       }
     ],
-    "last_success": "2026-12-31T22:22:29.790520+00:00"
+    "last_success": "2027-01-01T02:57:48.722877+00:00"
   },
   "中央社科技": {
-    "items": [],
-    "last_success": "2026-12-31T22:22:29.790520+00:00"
+    "items": [
+      {
+        "title": "OpenAI晶片主管谈垂直整合 不排除自建晶圆厂",
+        "link": "https://www.cna.com.tw/news/ait/202701010032.aspx",
+        "published_at": "2027-01-01T01:00:22+00:00",
+        "source": "中央社",
+        "via": "中央社",
+        "category": "科技",
+        "cached": false
+      }
+    ],
+    "last_success": "2027-01-01T02:57:48.722877+00:00"
   },
   "中央社健康": {
     "items": [],
-    "last_success": "2026-12-31T22:22:29.790520+00:00"
+    "last_success": "2027-01-01T02:57:48.722877+00:00"
   },
   "联合国健康": {
     "items": [],
-    "last_success": "2026-12-31T22:22:29.790520+00:00"
+    "last_success": "2027-01-01T02:57:48.722877+00:00"
   },
   "Bing中文国际": {
     "items": [],
-    "last_success": "2026-12-31T22:22:29.790520+00:00"
+    "last_success": "2027-01-01T02:57:48.722877+00:00"
   }
 }
